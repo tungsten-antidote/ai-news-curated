@@ -24,4 +24,4 @@ Default to `null`. Only add an image when its publication/embedding rights are v
 
 ## Scope
 
-Version 0.1 is a static responsive web frontend. RSS and installable PWA are future extensions. The existing five approved news items were migrated from the first edition unchanged; categories, types and tags are editorial metadata.
+Version 0.2 is a responsive, installable PWA with a compact mobile layout, optional offline cache and an unchanged feed schema. RSS is a future extension. Do not edit the manifest, service worker, icons or frontend when publishing articles. The existing five approved news items were migrated from the first edition unchanged; categories, types and tags are editorial metadata.
