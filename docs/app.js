@@ -1,6 +1,7 @@
 'use strict';
 const $=id=>document.getElementById(id);
 const state={articles:[],category:'',query:'',month:'',sort:'desc'};
+const panel=$('filter-panel');if(panel)panel.open=matchMedia('(min-width:681px)').matches;
 const formatter=new Intl.DateTimeFormat('de-DE',{dateStyle:'long',timeZone:'UTC'});
 const monthFormatter=new Intl.DateTimeFormat('de-DE',{month:'long',year:'numeric',timeZone:'UTC'});
 const dateText=(value,format=formatter)=>{const date=new Date(value+'T00:00:00Z');return Number.isNaN(date.valueOf())?value:format.format(date)};
@@ -22,7 +23,9 @@ function renderCategories(){const choices=[['','Alle Themen'],...[...new Set(sta
 function renderArchive(){const months=[...new Set(state.articles.map(a=>a.publishedAt.slice(0,7)))].sort().reverse();$('archive').replaceChildren(new Option('Alle Monate',''),...months.map(m=>new Option(dateText(m+'-01',monthFormatter),m)))}
 function render(){const q=state.query.toLocaleLowerCase('de-DE').trim().split(/\s+/).filter(Boolean);const rows=state.articles.filter(a=>(!state.category||a.category===state.category)&&(!state.month||a.publishedAt.startsWith(state.month))&&q.every(s=>[a.title,a.summary,a.source,a.category,a.type,...(Array.isArray(a.tags)?a.tags:[])].join(' ').toLocaleLowerCase('de-DE').includes(s))).sort((a,b)=>(state.sort==='desc'?-1:1)*a.publishedAt.localeCompare(b.publishedAt));
  $('count').textContent=rows.length+' '+(rows.length===1?'Meldung':'Meldungen')+(rows.length===state.articles.length?'':' von '+state.articles.length);
- $('reset').hidden=!state.category&&!state.query&&!state.month&&state.sort==='desc';
+ const filterCount=[state.category,state.query.trim(),state.month,state.sort!=='desc'].filter(Boolean).length;
+ $('reset').hidden=!filterCount;
+ if($('filter-state'))$('filter-state').textContent=filterCount?filterCount+' aktiv':'';
  const frag=document.createDocumentFragment();let day='',group;
  for(const a of rows){if(a.publishedAt!==day){day=a.publishedAt;const section=el('section','day');const h=el('h2','day-label');const t=el('time','',dateText(day));t.dateTime=day;h.append(t);group=el('div','articles');section.append(h,group);frag.append(section)}group.append(card(a))}
  if(!rows.length)frag.append(el('p','empty','Keine passenden Meldungen gefunden.'));
@@ -34,5 +37,14 @@ $('theme').addEventListener('click',()=>{const modes=['auto','light','dark'];set
 $('search').addEventListener('input',e=>{state.query=e.target.value;render()});
 $('archive').addEventListener('change',e=>{state.month=e.target.value;render()});
 $('sort').addEventListener('change',e=>{state.sort=e.target.value;render()});
-$('reset').addEventListener('click',()=>{Object.assign(state,{query:'',category:'',month:'',sort:'desc'});$('search').value='';$('archive').value='';$('sort').value='desc';renderCategories();render();$('search').focus()});
-(async()=>{try{const result=await fetch('./feed.json',{cache:'no-cache'});if(!result.ok)throw Error('HTTP '+result.status);const data=await result.json();if(data.schemaVersion!==1||!Array.isArray(data.articles))throw Error('Ungültiges Datenformat');const unique=new Set();state.articles=data.articles.filter(a=>valid(a)&&!unique.has(a.id)&&unique.add(a.id));$('updated').textContent=dateText(data.updatedAt||'');$('updated').dateTime=data.updatedAt||'';renderCategories();renderArchive();render()}catch(error){$('count').textContent='Feed nicht verfügbar';$('news').replaceChildren(el('p','empty','Der Feed konnte nicht geladen werden. Bitte aktualisiere die Seite.'));console.error(error)}})();
+$('reset').addEventListener('click',()=>{Object.assign(state,{query:'',category:'',month:'',sort:'desc'});$('search').value='';$('archive').value='';$('sort').value='desc';renderCategories();render();if(panel&&!panel.open)panel.querySelector('summary').focus();else $('search').focus()});
+(async()=>{try{const result=await fetch('./feed.json',{cache:'no-cache'});if(!result.ok)throw Error('HTTP '+result.status);const data=await result.json();if($('offline'))$('offline').hidden=result.headers.get('X-ANC-Offline')!=='1'&&navigator.onLine!==false;if(data.schemaVersion!==1||!Array.isArray(data.articles))throw Error('Ungültiges Datenformat');const unique=new Set();state.articles=data.articles.filter(a=>valid(a)&&!unique.has(a.id)&&unique.add(a.id));$('updated').textContent=dateText(data.updatedAt||'');$('updated').dateTime=data.updatedAt||'';renderCategories();renderArchive();render()}catch(error){$('count').textContent='Feed nicht verfügbar';$('news').replaceChildren(el('p','empty','Der Feed konnte nicht geladen werden. Bitte aktualisiere die Seite.'));console.error(error)}})();
+
+if('serviceWorker' in navigator){window.addEventListener('load',()=>navigator.serviceWorker.register('./sw.js').catch(error=>console.warn('Offline cache unavailable',error)),{once:true})}
+let installPrompt;
+const installButton=$('install');
+if(installButton){
+ window.addEventListener('beforeinstallprompt',event=>{event.preventDefault();installPrompt=event;installButton.hidden=false});
+ installButton.addEventListener('click',async()=>{if(!installPrompt)return;const prompt=installPrompt;installPrompt=null;installButton.hidden=true;try{await prompt.prompt();await prompt.userChoice}catch(error){console.warn('Installation could not be started',error)}});
+ window.addEventListener('appinstalled',()=>{installPrompt=null;installButton.hidden=true});
+}
