@@ -1,0 +1,27 @@
+{
+  "id": "./",
+  "name": "AI News Curated",
+  "short_name": "AI News",
+  "lang": "de",
+  "description": "Sachliche KI- und Technologienachrichten ohne Clickbait.",
+  "start_url": "./",
+  "scope": "./",
+  "display": "standalone",
+  "background_color": "#172c25",
+  "theme_color": "#172c25",
+  "icons": [
+    {
+      "src": "./icon-192.svg",
+      "sizes": "192x192",
+      "type": "image/svg+xml",
+      "purpose": "any"
+    },
+    {
+      "src": "./icon-512.svg",
+      "sizes": "512x512",
+      "type": "image/svg+xml",
+      "purpose": "any maskable"
+    }
+  ],
+  "prefer_related_applications": false
+}
