@@ -6,8 +6,10 @@
   <meta name="theme-color" content="#172c25">
   <meta name="description" content="Sachliche KI- und Technologienachrichten mit Links zu Originalquellen.">
   <title>AI News Curated</title>
-  <link rel="stylesheet" href="./style.css">
-  <script defer src="./app.js"></script>
+  <link rel="manifest" href="./manifest.webmanifest">
+  <link rel="icon" type="image/svg+xml" href="./icon-192.svg">
+  <link rel="stylesheet" href="./style.css?v=2">
+  <script defer src="./app.js?v=2"></script>
 </head>
 <body>
   <a class="skip" href="#news">Zum Nachrichtenfeed</a>
@@ -19,20 +21,24 @@
   </header>
   <main class="shell">
     <section class="intro">
-      <div><p class="eyebrow">KI &amp; Technologie</p><h1>Nachrichten.<br>Ohne Clickbait.</h1><p class="intro-copy">Sachliche Überschriften, präzise Zusammenfassungen und direkte Links zu den Originalquellen.</p></div>
+      <div class="intro-text"><p class="eyebrow">KI &amp; Technologie</p><h1>Nachrichten.<br>Ohne Clickbait.</h1><p class="intro-copy">Sachliche Überschriften, präzise Zusammenfassungen und direkte Links zu den Originalquellen.</p></div>
       <div class="edition"><span>Stand</span><time id="updated">–</time></div>
     </section>
     <section class="controls" aria-label="Nachrichten filtern">
-      <div class="search-row">
+      <details id="filter-panel" class="filter-panel">
+        <summary><span class="filter-title">Suchen &amp; filtern</span><span id="filter-state" class="filter-state"></span></summary>
+        <div class="filter-content"><div class="search-row">
         <label class="search-wrap"><span aria-hidden="true" class="search-icon">⌕</span><input id="search" type="search" placeholder="Nachrichten durchsuchen…" aria-label="Nachrichten durchsuchen" autocomplete="off"></label>
         <label class="select-wrap"><span>Archiv</span><select id="archive" aria-label="Monat auswählen"><option value="">Alle Monate</option></select></label>
         <label class="select-wrap"><span>Sortierung</span><select id="sort" aria-label="Sortierreihenfolge"><option value="desc">Neueste zuerst</option><option value="asc">Älteste zuerst</option></select></label>
       </div>
-      <div id="categories" class="categories" aria-label="Themenfilter"></div>
+      <div id="categories" class="categories" aria-label="Themenfilter"></div></div>
+      </details>
       <div class="results-bar"><p id="count" role="status" aria-live="polite">Nachrichten werden geladen…</p><button id="reset" type="button" class="text-button" hidden>Filter zurücksetzen</button></div>
     </section>
+    <p id="offline" class="offline-notice" role="status" hidden>Offline: Du siehst den zuletzt gespeicherten Feed.</p>
     <section id="news" aria-label="Nachrichtenfeed" tabindex="-1"><p class="empty">Feed wird geladen…</p></section>
     <noscript><p class="empty">Für den interaktiven Feed ist JavaScript erforderlich. <a href="./feed.json">Nachrichten als JSON öffnen.</a></p></noscript>
   </main>
-  <footer class="shell footer"><span>AI News Curated</span><span>KI-kuratierte Zusammenfassungen · Originalquellen bleiben maßgeblich.</span><a href="./feed.json">JSON</a></footer>
+  <footer class="shell footer"><span>AI News Curated</span><span>KI-kuratierte Zusammenfassungen · Originalquellen bleiben maßgeblich.</span><button id="install" type="button" class="text-button" hidden>App installieren</button><a href="./feed.json">JSON</a></footer>
 </body></html>
