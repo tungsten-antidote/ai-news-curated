@@ -1,46 +1,38 @@
 <!doctype html>
-<html lang="de">
+<html lang="de" data-theme="auto">
 <head>
-<meta charset="utf-8">
-<meta name="viewport" content="width=device-width, initial-scale=1">
-<title>AI News Curated · Ausgabe 1</title>
-<style>
-:root{color-scheme:light dark;--bg:#f4f3ef;--ink:#172521;--muted:#4b5e56;--line:#c5cec8;--link:#075d48}
-@media(prefers-color-scheme:dark){:root{--bg:#13211d;--ink:#f2f5ef;--muted:#c0cdc4;--line:#41574d;--link:#a3e6cd}}
-*{box-sizing:border-box}body{margin:0;background:var(--bg);color:var(--ink);font:1rem/1.6 system-ui,sans-serif}
-main{width:min(calc(100% - 2rem),46rem);margin:auto;padding:clamp(2rem,8vw,5rem) 0}
-header{margin-bottom:2rem}h1{font-size:clamp(2.4rem,8vw,4.5rem);line-height:1.04;letter-spacing:-.05em;margin:.45rem 0 1rem}
-h2{font-size:clamp(1.25rem,4vw,1.65rem);line-height:1.25;margin:.45rem 0 .6rem}
-.meta{color:var(--muted);font-size:.875rem}article{border-top:1px solid var(--line);padding:1.2rem 0}article p{margin:.45rem 0}a{color:var(--link);text-underline-offset:.2em}
-</style>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <meta name="theme-color" content="#172c25">
+  <meta name="description" content="Sachliche KI- und Technologienachrichten mit Links zu Originalquellen.">
+  <title>AI News Curated</title>
+  <link rel="stylesheet" href="./style.css">
+  <script defer src="./app.js"></script>
 </head>
-<body><main>
-<header><p class="meta">Ausgabe 1 · <time datetime="2026-12-18">18. Dezember 2026</time></p>
-<h1>AI News Curated</h1><p>Fünf Meldungen zu KI und Entwicklertools, kompakt zusammengefasst und mit Originalquellen.</p></header>
-<article>
-<time class="meta" datetime="2026-12-17">17. Dezember 2026</time>
-<h2>Mistral veröffentlicht Mistral 5 Nano und Flash mit verfügbaren Gewichten</h2><p>Mistral bietet beide Modelle als Vorschau per API und mit herunterladbaren Gewichten an. Nano hat 95 Milliarden Parameter, davon 7 Milliarden aktiv; Flash hat 422 Milliarden, davon 24 Milliarden aktiv. Für beide gilt eine modifizierte MIT-Lizenz.</p>
-<p><a href="https://mistral.ai/news/mistral-5/">Originalquelle: Mistral</a></p>
-</article>
-<article>
-<time class="meta" datetime="2026-12-17">17. Dezember 2026</time>
-<h2>OpenCode Desktop 2.6.0 wechselt von Electron zu Rune</h2><p>OpenCode stellt die Desktop-App und die eingebettete Weboberfläche auf die Rust-basierte Laufzeit Rune um. Bestehende GUI-Plug-ins müssen für die neue Laufzeit angepasst werden.</p>
-<p><a href="https://github.com/anomalyco/opencode/releases/tag/v2.6.0">Originalquelle: OpenCode</a></p>
-</article>
-<article>
-<time class="meta" datetime="2026-12-16">16. Dezember 2026</time>
-<h2>Google stellt Gemini Live 1 und Gemini Live Duplex 1 vor</h2><p>Gemini Live Duplex 1 kann in einem Echtzeitgespräch gleichzeitig zuhören, sprechen und Video verarbeiten. Das Modell ist vor allem für Englisch optimiert. Das breiter mehrsprachige Gemini Live 1 ist auch in der mobilen Gemini-App verfügbar.</p>
-<p><a href="https://blog.google/innovation-and-ai/models-and-research/gemini-models/gemini-live-duplex-1/">Originalquelle: Google</a></p>
-</article>
-<article>
-<time class="meta" datetime="2026-12-15">15. Dezember 2026</time>
-<h2>NVIDIA veröffentlicht Nemotron 3.5 Decision 8B für Auswahlentscheidungen</h2><p>Das Modell vergibt Wahrscheinlichkeiten für vorgegebene Antwortoptionen, statt Freitext zu erzeugen. Es bietet einen schnellen Modus für mehrere Fragen zum gleichen Kontext und einen genaueren Modus, der Kontext und Frage gemeinsam auswertet.</p>
-<p><a href="https://developer.nvidia.com/blog/nvidia-nemotron-3-5-decision-brings-fast-accurate-decisions-to-ai-agents/">Originalquelle: NVIDIA</a></p>
-</article>
-<article>
-<time class="meta" datetime="2026-12-14">14. Dezember 2026</time>
-<h2>DeepSeek aktualisiert V4.1 Flash auf den Checkpoint 1214</h2><p>DeepSeek-V4.1-Flash-1214 ist im Web, in der App und per API verfügbar; die Gewichte stehen unter MIT-Lizenz. DeepSeek berichtet, dass parallele Werkzeugaufrufe die Gesamtdauer bestimmter Aufgaben bei vergleichbarer Antwortlänge verkürzen.</p>
-<p><a href="https://api-docs.deepseek.com/news/news261214/">Originalquelle: DeepSeek</a></p>
-</article>
-</main></body>
-</html>
+<body>
+  <a class="skip" href="#news">Zum Nachrichtenfeed</a>
+  <header class="masthead">
+    <div class="shell masthead-inner">
+      <a class="brand" href="./" aria-label="AI News Curated Startseite"><span class="brand-icon" aria-hidden="true">A<span>.</span></span><span>AI News Curated</span></a>
+      <button id="theme" class="theme-button" type="button" aria-label="Farbschema wechseln"><span id="theme-icon" aria-hidden="true">◐</span><span id="theme-label">System</span></button>
+    </div>
+  </header>
+  <main class="shell">
+    <section class="intro">
+      <div><p class="eyebrow">KI &amp; Technologie</p><h1>Nachrichten.<br>Ohne Clickbait.</h1><p class="intro-copy">Sachliche Überschriften, präzise Zusammenfassungen und direkte Links zu den Originalquellen.</p></div>
+      <div class="edition"><span>Stand</span><time id="updated">–</time></div>
+    </section>
+    <section class="controls" aria-label="Nachrichten filtern">
+      <div class="search-row">
+        <label class="search-wrap"><span aria-hidden="true" class="search-icon">⌕</span><input id="search" type="search" placeholder="Nachrichten durchsuchen…" aria-label="Nachrichten durchsuchen" autocomplete="off"></label>
+        <label class="select-wrap"><span>Archiv</span><select id="archive" aria-label="Monat auswählen"><option value="">Alle Monate</option></select></label>
+        <label class="select-wrap"><span>Sortierung</span><select id="sort" aria-label="Sortierreihenfolge"><option value="desc">Neueste zuerst</option><option value="asc">Älteste zuerst</option></select></label>
+      </div>
+      <div id="categories" class="categories" aria-label="Themenfilter"></div>
+      <div class="results-bar"><p id="count" role="status" aria-live="polite">Nachrichten werden geladen…</p><button id="reset" type="button" class="text-button" hidden>Filter zurücksetzen</button></div>
+    </section>
+    <section id="news" aria-label="Nachrichtenfeed" tabindex="-1"><p class="empty">Feed wird geladen…</p></section>
+    <noscript><p class="empty">Für den interaktiven Feed ist JavaScript erforderlich. <a href="./feed.json">Nachrichten als JSON öffnen.</a></p></noscript>
+  </main>
+  <footer class="shell footer"><span>AI News Curated</span><span>KI-kuratierte Zusammenfassungen · Originalquellen bleiben maßgeblich.</span><a href="./feed.json">JSON</a></footer>
+</body></html>
