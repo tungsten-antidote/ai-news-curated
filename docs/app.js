@@ -1,0 +1,38 @@
+'use strict';
+const $=id=>document.getElementById(id);
+const state={articles:[],category:'',query:'',month:'',sort:'desc'};
+const formatter=new Intl.DateTimeFormat('de-DE',{dateStyle:'long',timeZone:'UTC'});
+const monthFormatter=new Intl.DateTimeFormat('de-DE',{month:'long',year:'numeric',timeZone:'UTC'});
+const dateText=(value,format=formatter)=>{const date=new Date(value+'T00:00:00Z');return Number.isNaN(date.valueOf())?value:format.format(date)};
+function el(tag,cls,text){const node=document.createElement(tag);if(cls)node.className=cls;if(text!==undefined)node.textContent=text;return node;}
+function webUrl(value){try{const u=new URL(value);return u.protocol==='https:'||u.protocol==='http:'?u.href:null}catch{return null}}
+function imageUrl(value){if(typeof value!=='string')return null;try{const u=new URL(value,location.href);return u.protocol==='https:'||(u.origin===location.origin&&u.protocol==='http:')?u.href:null}catch{return null}}
+function valid(a){return a&&['id','title','summary','source','url','category','type','publishedAt'].every(k=>typeof a[k]==='string'&&a[k].trim())&&/^\d{4}-\d{2}-\d{2}$/.test(a.publishedAt)&&!!webUrl(a.url)}
+function linked(text,url,cls){const node=el('a',cls,text);node.href=url;node.target='_blank';node.rel='noopener noreferrer';return node}
+function card(a){
+  const n=el('article','article');
+  if(a.image?.rightsApproved===true&&typeof a.image.credit==='string'&&a.image.credit.trim()&&imageUrl(a.image.url)){
+    const fig=el('figure','article-image');const img=el('img');img.src=imageUrl(a.image.url);img.alt=a.image.alt||'';img.loading='lazy';img.decoding='async';img.referrerPolicy='no-referrer';img.addEventListener('error',()=>fig.remove(),{once:true});fig.append(img,el('figcaption','',a.image.credit));n.append(fig);
+  }
+  const body=el('div','article-body'),meta=el('div','article-meta');meta.append(el('span','',a.category),el('span','type',a.type));const heading=el('h2');heading.append(linked(a.title,webUrl(a.url)));body.append(meta,heading,el('p','',a.summary));
+  const tags=el('div','tag-list');for(const t of Array.isArray(a.tags)?a.tags:[])if(typeof t==='string') tags.append(el('span','tag',t));if(tags.childElementCount)body.append(tags);
+  const source=el('div','source-row');source.append(el('span','source-name',a.source),linked('Original lesen ↗',webUrl(a.url),'original'));body.append(source);n.append(body);return n;
+}
+function renderCategories(){const choices=[['','Alle Themen'],...[...new Set(state.articles.map(a=>a.category))].sort().map(c=>[c,c])];const frag=document.createDocumentFragment();for(const [v,label] of choices){const b=el('button','chip',label);b.type='button';b.setAttribute('aria-pressed',String(state.category===v));b.addEventListener('click',()=>{state.category=v;for(const c of $('categories').children)c.setAttribute('aria-pressed',String(c===b));render()});frag.append(b)}$('categories').replaceChildren(frag)}
+function renderArchive(){const months=[...new Set(state.articles.map(a=>a.publishedAt.slice(0,7)))].sort().reverse();$('archive').replaceChildren(new Option('Alle Monate',''),...months.map(m=>new Option(dateText(m+'-01',monthFormatter),m)))}
+function render(){const q=state.query.toLocaleLowerCase('de-DE').trim().split(/\s+/).filter(Boolean);const rows=state.articles.filter(a=>(!state.category||a.category===state.category)&&(!state.month||a.publishedAt.startsWith(state.month))&&q.every(s=>[a.title,a.summary,a.source,a.category,a.type,...(Array.isArray(a.tags)?a.tags:[])].join(' ').toLocaleLowerCase('de-DE').includes(s))).sort((a,b)=>(state.sort==='desc'?-1:1)*a.publishedAt.localeCompare(b.publishedAt));
+ $('count').textContent=rows.length+' '+(rows.length===1?'Meldung':'Meldungen')+(rows.length===state.articles.length?'':' von '+state.articles.length);
+ $('reset').hidden=!state.category&&!state.query&&!state.month&&state.sort==='desc';
+ const frag=document.createDocumentFragment();let day='',group;
+ for(const a of rows){if(a.publishedAt!==day){day=a.publishedAt;const section=el('section','day');const h=el('h2','day-label');const t=el('time','',dateText(day));t.dateTime=day;h.append(t);group=el('div','articles');section.append(h,group);frag.append(section)}group.append(card(a))}
+ if(!rows.length)frag.append(el('p','empty','Keine passenden Meldungen gefunden.'));
+ $('news').replaceChildren(frag);
+}
+function setTheme(theme){document.documentElement.dataset.theme=theme;$('theme-label').textContent={auto:'System',light:'Hell',dark:'Dunkel'}[theme];$('theme-icon').textContent={auto:'◐',light:'☼',dark:'☾'}[theme];$('theme').setAttribute('aria-label','Farbschema: '+$('theme-label').textContent+'. Wechseln');try{localStorage.setItem('anc-theme',theme)}catch{}}
+let theme='auto';try{const saved=localStorage.getItem('anc-theme');if(['auto','light','dark'].includes(saved))theme=saved}catch{}setTheme(theme);
+$('theme').addEventListener('click',()=>{const modes=['auto','light','dark'];setTheme(modes[(modes.indexOf(document.documentElement.dataset.theme)+1)%3])});
+$('search').addEventListener('input',e=>{state.query=e.target.value;render()});
+$('archive').addEventListener('change',e=>{state.month=e.target.value;render()});
+$('sort').addEventListener('change',e=>{state.sort=e.target.value;render()});
+$('reset').addEventListener('click',()=>{Object.assign(state,{query:'',category:'',month:'',sort:'desc'});$('search').value='';$('archive').value='';$('sort').value='desc';renderCategories();render();$('search').focus()});
+(async()=>{try{const result=await fetch('./feed.json',{cache:'no-cache'});if(!result.ok)throw Error('HTTP '+result.status);const data=await result.json();if(data.schemaVersion!==1||!Array.isArray(data.articles))throw Error('Ungültiges Datenformat');const unique=new Set();state.articles=data.articles.filter(a=>valid(a)&&!unique.has(a.id)&&unique.add(a.id));$('updated').textContent=dateText(data.updatedAt||'');$('updated').dateTime=data.updatedAt||'';renderCategories();renderArchive();render()}catch(error){$('count').textContent='Feed nicht verfügbar';$('news').replaceChildren(el('p','empty','Der Feed konnte nicht geladen werden. Bitte aktualisiere die Seite.'));console.error(error)}})();
