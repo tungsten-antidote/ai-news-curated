@@ -82,6 +82,118 @@
         "Tool Calling"
       ],
       "image": null
+    },
+    {
+      "id": "youtube-q8Hdh2QSkiU",
+      "publishedAt": "2026-12-18",
+      "title": "Lenovo AI Host P7: Was die 80 GB für lokale KI bedeuten",
+      "summary": "Kai erklärt, warum sich die 80 GB des Mini-PCs nicht wie ein gemeinsamer Speicher nutzen lassen: 32 GB sitzen am CIX P1, 48 GB an der Houmo M50. Zur Einordnung zieht er Messungen des ähnlich aufgebauten Tiiny Pocket heran, keine eigenen Messungen des Lenovo-Geräts.",
+      "source": "Kai",
+      "url": "https://www.youtube.com/watch?v=q8Hdh2QSkiU",
+      "category": "Hardware",
+      "type": "Video",
+      "tags": [
+        "Lenovo AI Host P7",
+        "Houmo M50",
+        "Lokale Inferenz"
+      ],
+      "image": null
+    },
+    {
+      "id": "youtube-Q9-Jvsr2iJk",
+      "publishedAt": "2026-12-18",
+      "title": "SmolSwarm-9B: Trainierte Agententeams auf einer GPU",
+      "summary": "Sam Witteveen erklärt, wie Hugging Face SmolSwarm-9B auf Zusammenarbeit trainiert. Er ordnet einen Versuch ein, in dem vier trainierte Agenten besser abschnitten als 16 untrainierte, und bespricht die lokale Ausführung auf einer GPU.",
+      "source": "Sam Witteveen",
+      "url": "https://www.youtube.com/watch?v=Q9-Jvsr2iJk",
+      "category": "Modelle",
+      "type": "Video",
+      "tags": [
+        "SmolSwarm-9B",
+        "Hugging Face",
+        "Agenten"
+      ],
+      "image": null
+    },
+    {
+      "id": "youtube-HSxOa5A0Fds",
+      "publishedAt": "2026-12-15",
+      "title": "Fünf Beispiele für wiederverwendbare Skills in Microsoft 365 Copilot",
+      "summary": "Das Tutorial zeigt, wie sich wiederkehrende Aufgaben als Skills in Copilot Chat und Cowork abbilden lassen. Beispiele sind ein Wochenbericht, eine Abweichungsanalyse in Excel, eine Entscheidungsvorlage in PowerPoint und die Vorbereitung und Nachbereitung von Meetings.",
+      "source": "M365 Copilot Connection",
+      "url": "https://www.youtube.com/watch?v=HSxOa5A0Fds",
+      "category": "Anwendungen",
+      "type": "Video",
+      "tags": [
+        "Microsoft 365 Copilot",
+        "Copilot Skills",
+        "Cowork"
+      ],
+      "image": null
+    },
+    {
+      "id": "youtube--bL153t2U1M",
+      "publishedAt": "2026-12-16",
+      "title": "Echtzeit-Avatar mit Gemini 4 Live und LiveKit",
+      "summary": "Das von LiveKit unterstützte Tutorial zeigt einen Avatar, der auf Kamerabilder und Sprache reagiert und Bewegungen nachahmt. Der Kanal erläutert die Architektur, die Steuerung des Avatars und die Bereitstellung des Agenten.",
+      "source": "Prompt Engineering",
+      "url": "https://www.youtube.com/watch?v=-bL153t2U1M",
+      "category": "Entwicklertools",
+      "type": "Video",
+      "tags": [
+        "Gemini 4 Live",
+        "LiveKit",
+        "Echtzeit-Avatar"
+      ],
+      "image": null
+    },
+    {
+      "id": "youtube-e04DVI2iDjQ",
+      "publishedAt": "2026-12-18",
+      "title": "KI-Rundschau zu Mistral 5 und Spekulationen über Gemini und GPT",
+      "summary": "WorldofAI bespricht die veröffentlichten Mistral-5-Modelle Nano und Flash. Die Folge greift daneben Spekulationen über Gemini 4.5 Neon und GPT-6.3 Luna auf; sie sind hier keine bestätigten Releases.",
+      "source": "WorldofAI",
+      "url": "https://www.youtube.com/watch?v=e04DVI2iDjQ",
+      "category": "Modelle",
+      "type": "Video",
+      "tags": [
+        "Mistral 5",
+        "Gemini",
+        "GPT"
+      ],
+      "image": null
+    },
+    {
+      "id": "youtube-6W3FUlPMqfw",
+      "publishedAt": "2026-12-13",
+      "title": "Lokale KI messen: Zeit bis zur richtigen Antwort statt Tokens pro Sekunde",
+      "summary": "Alex Ziskind vergleicht auf einem Mac Studio mit M5 Ultra zwei Varianten desselben Modells. Bei Mathematik- und Programmieraufgaben schaut er darauf, wie lange es bis zur richtigen Antwort dauert, statt nur die Ausgabegeschwindigkeit zu messen.",
+      "source": "Alex Ziskind",
+      "url": "https://www.youtube.com/watch?v=6W3FUlPMqfw",
+      "category": "Hardware",
+      "type": "Video",
+      "tags": [
+        "Apple M5 Ultra",
+        "Lokale Inferenz",
+        "Benchmark"
+      ],
+      "image": null
+    },
+    {
+      "id": "youtube-StqeCi879GQ",
+      "publishedAt": "2026-12-16",
+      "title": "Hermes Mobile einrichten und mit einem Hermes-Gateway verbinden",
+      "summary": "Wanderloots zeigt zwei Verbindungswege für die offizielle Hermes-Mobile-App. Das Tutorial erklärt den Zugriff auf Agenten und Chats über das Gateway sowie die Einstellungen für Benachrichtigungen.",
+      "source": "Wanderloots",
+      "url": "https://www.youtube.com/watch?v=StqeCi879GQ",
+      "category": "Anwendungen",
+      "type": "Video",
+      "tags": [
+        "Hermes Agent",
+        "Hermes Mobile",
+        "Gateway"
+      ],
+      "image": null
     }
   ]
 }
