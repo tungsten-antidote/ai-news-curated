@@ -1,6 +1,6 @@
 {
   "schemaVersion": 1,
-  "updatedAt": "2026-12-18",
+  "updatedAt": "2026-12-19",
   "articles": [
     {
       "id": "mistral-5",
@@ -192,6 +192,70 @@
         "Hermes Agent",
         "Hermes Mobile",
         "Gateway"
+      ],
+      "image": null
+    },
+    {
+      "id": "gemini-helium",
+      "publishedAt": "2026-12-18",
+      "title": "Google veröffentlicht Gemini Helium für häufige Agenten- und API-Aufrufe",
+      "summary": "Google führt Gemini Helium als schnelleres Modell für Aufgaben mit vielen Aufrufen ein. Der Rollout umfasst unter anderem die Gemini API, AI Studio und Antigravity. Die API hat ein Kontextfenster von einer Million Tokens und kostet 1,50 US-Dollar je Million Eingabe- und 7,50 US-Dollar je Million Ausgabetokens.",
+      "source": "Google",
+      "url": "https://blog.google/innovation-and-ai/models-and-research/gemini-models/introducing-gemini-helium/",
+      "category": "Modelle",
+      "type": "Release",
+      "tags": [
+        "Gemini Helium",
+        "Antigravity",
+        "Agenten"
+      ],
+      "image": null
+    },
+    {
+      "id": "gpt-live-1-2",
+      "publishedAt": "2026-12-18",
+      "title": "OpenAI veröffentlicht GPT-Live-1.2 mit gleichzeitigem Zuhören, Sprechen und Sehen",
+      "summary": "GPT-Live-1.2 kann während eines laufenden Gesprächs Live-Bilder verarbeiten, zuhören und sprechen. Live-Video ist über die OpenAI API verfügbar; in ChatGPT erhalten Plus, Pro, Business und Enterprise das Modell mit Live-Video und Bildschirmfreigabe auf iOS und Android. Free und Go nutzen standardmäßig GPT-Live-1.2 Quip.",
+      "source": "OpenAI",
+      "url": "https://openai.com/index/introducing-gpt-live-1-2/",
+      "category": "Modelle",
+      "type": "Release",
+      "tags": [
+        "GPT-Live-1.2",
+        "Voice",
+        "Multimodal"
+      ],
+      "image": null
+    },
+    {
+      "id": "perplexity-hydra-1-flash",
+      "publishedAt": "2026-12-16",
+      "title": "Perplexity veröffentlicht Hydra 1 Flash für Einzel- und Teamrecherche",
+      "summary": "Hydra 1 Flash baut auf GLM-5.3-Flash auf und wurde mit asynchronem Reinforcement Learning für Webrecherche trainiert. Perplexity stellt die Gewichte des 321-Milliarden-Parameter-Modells und die Software zur Agentenkoordination bereit. In zwei separaten Vals-AI-Tests war auch der Einzelagent genauer und günstiger als das Basismodell.",
+      "source": "Perplexity",
+      "url": "https://huggingface.co/perplexity-ai/hydra-1-flash",
+      "category": "Modelle",
+      "type": "Release",
+      "tags": [
+        "Hydra 1 Flash",
+        "Open Weights",
+        "Agenten"
+      ],
+      "image": null
+    },
+    {
+      "id": "youtube-T-I-0FJLRnE",
+      "publishedAt": "2026-12-18",
+      "title": "Lokale KI: Ein Mac Studio mit 512 GB gegen zwei mit je 256 GB",
+      "summary": "Alex Ziskind vergleicht einen Mac Studio mit M5 Ultra und 512 GB gemeinsamem Speicher mit zwei M5-Ultra-Rechnern mit je 256 GB. Das Video untersucht, warum dieselbe Gesamtspeichermenge in einem Rechner und in einem Verbund unterschiedliche Ergebnisse liefern kann.",
+      "source": "Alex Ziskind",
+      "url": "https://www.youtube.com/watch?v=T-I-0FJLRnE",
+      "category": "Hardware",
+      "type": "Video",
+      "tags": [
+        "Apple M5 Ultra",
+        "Lokale Inferenz",
+        "Cluster"
       ],
       "image": null
     }
