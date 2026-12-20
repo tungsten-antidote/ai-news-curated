@@ -1,6 +1,6 @@
 {
   "schemaVersion": 1,
-  "updatedAt": "2026-12-19",
+  "updatedAt": "2026-12-20",
   "articles": [
     {
       "id": "mistral-5",
@@ -387,6 +387,58 @@
         "Gemini",
         "Claude",
         "GPT-Live"
+      ],
+      "image": null
+    },
+    {
+      "id": "xda-fastflowlm-ryzen-npu-gpt-oss",
+      "publishedAt": "2026-12-19",
+      "title": "Praxistest: gpt-oss:20b läuft per FastFlowLM auf der Ryzen-NPU",
+      "summary": "Auf einem Asus ROG Flow Z13 mit Ryzen AI Max+ 395 und 128 GB gemeinsamem Speicher erreichte gpt-oss:20b auf der NPU 18,5 Ausgabetokens pro Sekunde und 2,49 Sekunden bis zum ersten Token. Als gpt-oss-120b parallel auf der Radeon 8060S mit hoher Reasoning-Stufe lief, fiel die Ausgaberate des kleinen Modells auf 14,7 Tokens pro Sekunde und die Zeit bis zum ersten Token stieg auf 5,77 Sekunden. Das zeigt, was die NPU in dieser Konfiguration leisten kann und wie sich parallele Last bemerkbar macht.",
+      "source": "XDA",
+      "url": "https://www.xda-developers.com/run-local-llms-laptop-npu-fastflowlm/",
+      "category": "Hardware",
+      "type": "Praxistest",
+      "tags": [
+        "FastFlowLM",
+        "AMD Ryzen AI",
+        "NPU",
+        "gpt-oss",
+        "Lokale Inferenz"
+      ],
+      "image": null
+    },
+    {
+      "id": "thinking-machines-tinkerbench",
+      "publishedAt": "2026-12-18",
+      "title": "TinkerBench misst, wie gut KI-Agenten Modelle selbst feinabstimmen",
+      "summary": "Thinking Machines Lab lässt Agenten für 20 Aufgaben ein Modell auswählen, Trainingsdaten aufbereiten und über Tinker einen trainierten Checkpoint abgeben. Bewertet werden Ergebnisqualität und Inferenzkosten; zehn Aufgaben sind öffentlich. Damit lässt sich prüfen, welche Agenten ein brauchbares spezialisiertes Modell liefern, statt nur Trainingscode zu schreiben.",
+      "source": "Thinking Machines Lab",
+      "url": "https://thinkingmachines.ai/news/tinkerbench/",
+      "category": "Entwicklertools",
+      "type": "Benchmark",
+      "tags": [
+        "Tinker",
+        "TinkerBench",
+        "Fine-Tuning",
+        "Agenten"
+      ],
+      "image": null
+    },
+    {
+      "id": "opencode-web-2-6-4",
+      "publishedAt": "2026-12-18",
+      "title": "OpenCode 2.6.4 erweitert die Browser-Unterstützung auf iOS und Firefox",
+      "summary": "OpenCode Web unterstützt Safari und iOS ab 17.4, Firefox ab 112 sowie Chrome und Edge ab 114. Das Update bringt außerdem eine optionale Sitzungsseitenleiste zurück und verbindet sichtbare Web-Terminals nach einem WebSocket-Abbruch automatisch neu.",
+      "source": "OpenCode",
+      "url": "https://github.com/anomalyco/opencode/releases/tag/v2.6.4",
+      "category": "Entwicklertools",
+      "type": "Update",
+      "tags": [
+        "OpenCode",
+        "iOS",
+        "Firefox",
+        "Rune"
       ],
       "image": null
     }
