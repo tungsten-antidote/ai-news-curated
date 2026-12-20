@@ -441,6 +441,88 @@
         "Rune"
       ],
       "image": null
+    },
+    {
+      "id": "google-spannercg-mcp",
+      "publishedAt": "2026-12-19",
+      "title": "Google veröffentlicht SpannerCG zur Code-Navigation für KI-Agenten",
+      "summary": "SpannerCG indexiert Symbole, Aufrufpfade und Abhängigkeiten und macht sie über MCP für Claude Code, Google Antigravity und OpenAI Codex abfragbar. Die Quelldateien bleiben laut Google in der eigenen Umgebung, die Graph-Metadaten liegen in Google Cloud Spanner. In internen Tests meldet Google bis zu 50 % weniger Tokens und 65 % weniger Werkzeugaufrufe; das sind Spitzenwerte, keine garantierten Einsparungen.",
+      "source": "Google Cloud",
+      "url": "https://cloud.google.com/blog/products/databases/cut-ai-coding-agent-token-costs-with-code-graphs-on-spanner",
+      "category": "Entwicklertools",
+      "type": "Release",
+      "tags": [
+        "MCP",
+        "SpannerCG",
+        "Coding-Agenten"
+      ],
+      "image": null
+    },
+    {
+      "id": "youtube-3J3ExNrq1cg",
+      "publishedAt": "2026-12-20",
+      "title": "Qwen4-35B-A3B: Warum lokale Inferenz je nach Aufgabe unterschiedlich schnell ist",
+      "summary": "Kai vergleicht laut Videobeschreibung Laufzeiten mit llama.cpp, Strata und Basalt und erklärt den Einfluss von Texttyp, Kontextlänge und Speicher. Der Leitfaden unterscheidet Spitzenwerte von typischem Durchsatz und zeigt, warum weniger Reasoning-Tokens eine Aufgabe auch bei unveränderter Ausgaberate beschleunigen können.",
+      "source": "Kai",
+      "url": "https://www.youtube.com/watch?v=3J3ExNrq1cg",
+      "category": "Hardware",
+      "type": "Video",
+      "tags": [
+        "Qwen4-35B-A3B",
+        "llama.cpp",
+        "Lokale Inferenz"
+      ],
+      "image": null
+    },
+    {
+      "id": "youtube-N5BlCkiw7HQ",
+      "publishedAt": "2026-12-20",
+      "title": "Prompt Engineering testet agentengestützte Laufzeitoptimierung für Gemma 4",
+      "summary": "Der Kanal beschreibt einen Versuch mit Gemini 4 Neon, der die Inferenz von Gemma 4 in SGLang auf einer NVIDIA DGX Spark schrittweise optimiert. Der Autor berichtet für seinen Gemma-4-12B-Test einen mehr als siebenfachen Geschwindigkeitsgewinn ohne neues Modelltraining und nennt lange Eingaben als Grenze seines Versuchs.",
+      "source": "Prompt Engineering",
+      "url": "https://www.youtube.com/watch?v=N5BlCkiw7HQ",
+      "category": "Entwicklertools",
+      "type": "Video",
+      "tags": [
+        "Gemma 4",
+        "SGLang",
+        "DGX Spark",
+        "Gemini 4 Neon"
+      ],
+      "image": null
+    },
+    {
+      "id": "youtube-Dq2AO0RrYPc",
+      "publishedAt": "2026-12-20",
+      "title": "WorldofAI vergleicht Muse Glimmer 1.5 und Qwen4 auf einer RTX 4090",
+      "summary": "Der Kanal testet Muse Glimmer 1.5 30B und Qwen4-35B-A3B unter anderem auf Coding und Befolgen von Anweisungen. Laut Videobeschreibung erzeugte Qwen im Basistest auf dieser RTX 4090 rund 2,7-mal so viele Tokens pro Sekunde; das ist kein allgemeiner Qualitätsvergleich.",
+      "source": "WorldofAI",
+      "url": "https://www.youtube.com/watch?v=Dq2AO0RrYPc",
+      "category": "Hardware",
+      "type": "Video",
+      "tags": [
+        "Muse Glimmer 1.5",
+        "Qwen4-35B-A3B",
+        "RTX 4090"
+      ],
+      "image": null
+    },
+    {
+      "id": "youtube-xS8Ff7uLJTE",
+      "publishedAt": "2026-12-20",
+      "title": "Sam Witteveen zeigt Cohere Transcribe 2 Nano auf dem Mac",
+      "summary": "Das Video zeigt laut Beschreibung, wie das offene 450-Millionen-Parameter-Modell Cohere Transcribe 2 Nano lokal auf dem Mac läuft. Witteveen ordnet ein, wann die größere 2B-Variante auf einer GPU sinnvoll ist und wo beide Modelle gegenüber anderen Transkriptionsmodellen zurückliegen.",
+      "source": "Sam Witteveen",
+      "url": "https://www.youtube.com/watch?v=xS8Ff7uLJTE",
+      "category": "Modelle",
+      "type": "Video",
+      "tags": [
+        "Cohere",
+        "Transcribe 2 Nano",
+        "Spracherkennung",
+        "Lokale Inferenz"
+      ],
+      "image": null
     }
   ]
 }
