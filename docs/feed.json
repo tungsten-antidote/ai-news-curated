@@ -670,6 +670,120 @@
         "Gemini Hydrogen"
       ],
       "image": null
+    },
+    {
+      "id": "openai-voyager-gpt-ada",
+      "publishedAt": "2026-12-21",
+      "title": "OpenAI gibt ausgewählten Voyager-Partnern Zugang zu GPT-Ada",
+      "summary": "OpenAI bietet GPT-Ada zunächst ausgewählten Unternehmen und Forschungseinrichtungen an. Das Modell ist nicht allgemein verfügbar. Als Beispiel nennt OpenAI einen internen Test, in dem mit GPT-Ada optimierte GPU-Software den Durchsatz von GPT-6.3 Astra in Codex bei vergleichbarer Latenz um mehr als 30 Prozent erhöhte.",
+      "source": "OpenAI",
+      "url": "https://openai.com/index/voyager/",
+      "category": "Modelle",
+      "type": "Vorschau",
+      "tags": [
+        "GPT-Ada",
+        "Voyager",
+        "Codex",
+        "GPU-Inferenz"
+      ],
+      "image": null
+    },
+    {
+      "id": "llama-cpp-b13561-opencl-iq-moe",
+      "publishedAt": "2026-12-21",
+      "title": "llama.cpp b13561 verlagert quantisierte Modell-Experten auf OpenCL-GPUs",
+      "summary": "Das Update verlagert die Experten einiger IQ-quantisierter MoE-Modelle von der CPU auf die OpenCL-GPU. Im Entwicklertest mit Qwen4-35B-A3B in UD-IQ1_M auf Adreno 850 stieg der Median von 51 auf 127 Token/s bei der Verarbeitung von 128 Eingabetokens und von 6,2 auf 21,7 Token/s bei der Ausgabe von 32 Tokens. Die Zahlen gelten für dieses Setup.",
+      "source": "llama.cpp",
+      "url": "https://github.com/ggml-org/llama.cpp/pull/34622",
+      "category": "Hardware",
+      "type": "Update",
+      "tags": [
+        "llama.cpp",
+        "OpenCL",
+        "Adreno 850",
+        "Qwen4-35B-A3B"
+      ],
+      "image": null
+    },
+    {
+      "id": "qwen-code-0-30-9-warm-workers",
+      "publishedAt": "2026-12-20",
+      "title": "Qwen Code 0.30.9 kann lokale Agentenprozesse vorab starten",
+      "summary": "Qwen Code hält auf Wunsch lokale Agentenprozesse für neue Aufträge bereit. Im Projekttest dauerte die Übergabe im Median 13,2 ms statt 780 ms bei einem Kaltstart; das misst nicht die Modellantwort. Die Web Shell zeigt außerdem Diskussion und Änderungen eines Pull Requests direkt neben dem Chat.",
+      "source": "Qwen Code",
+      "url": "https://github.com/QwenLM/qwen-code/releases/tag/v0.30.9",
+      "category": "Entwicklertools",
+      "type": "Update",
+      "tags": [
+        "Qwen Code",
+        "Coding-Agenten",
+        "Web Shell"
+      ],
+      "image": null
+    },
+    {
+      "id": "hips-coding-agent-compatibility-dec20",
+      "publishedAt": "2026-12-20",
+      "title": "HIPS prüft Werkzeugaufrufe mit Claude Code, Codex und OpenCode",
+      "summary": "Im veröffentlichten HIPS-Teststand bestanden 16 Modelle einen vollständigen Werkzeugaufruf in allen drei Coding-Clients. Dazu zählen DeepSeek V4.1 Flash 1214, gpt-oss-20b und Granite 4.2 8B. Der Test prüft die technische Kompatibilität in der HIPS-Umgebung, nicht die Qualität des erzeugten Codes.",
+      "source": "HIPS",
+      "url": "https://hips.com/coding/best-models",
+      "category": "Entwicklertools",
+      "type": "Vergleich",
+      "tags": [
+        "Claude Code",
+        "Codex",
+        "OpenCode",
+        "Tool Calling"
+      ],
+      "image": null
+    },
+    {
+      "id": "youtube-Kk25mhGvTsU",
+      "publishedAt": "2026-12-21",
+      "title": "Kai ordnet JEPA-Vergleiche für Robotersteuerung ein",
+      "summary": "Kai stellt veröffentlichte Ergebnisse zu V-JEPA 2, LeWorldModel und INTACT gegenüber. Er trennt diese Messungen von der unbelegten Behauptung, JEPA sei generell gelöst, und erklärt, warum sich Laufzeiten für Roboterentscheidungen nicht direkt mit allgemeinen Sprachmodell-Benchmarks vergleichen lassen.",
+      "source": "Kai",
+      "url": "https://www.youtube.com/watch?v=Kk25mhGvTsU",
+      "category": "Modelle",
+      "type": "Video",
+      "tags": [
+        "JEPA",
+        "Weltmodelle",
+        "Robotik"
+      ],
+      "image": null
+    },
+    {
+      "id": "youtube-ewlVaxIgn8s",
+      "publishedAt": "2026-12-21",
+      "title": "Sam Witteveen veröffentlicht ein Video mit Qwen4-35B im Titel",
+      "summary": "Upload-Hinweis: Der Videotitel nennt eine verkleinerte Variante von Qwen4-35B. Die Beschreibung nennt dagegen NVIDIA Nemotron Labs Image. Der Inhalt lässt sich aus diesen Angaben nicht eindeutig bestimmen.",
+      "source": "Sam Witteveen",
+      "url": "https://www.youtube.com/watch?v=ewlVaxIgn8s",
+      "category": "Modelle",
+      "type": "Video",
+      "tags": [
+        "Sam Witteveen",
+        "Qwen4"
+      ],
+      "image": null
+    },
+    {
+      "id": "youtube-vTmHKIAgWIw",
+      "publishedAt": "2026-12-21",
+      "title": "Prompt Engineering erklärt INTELLECT-4 und die Laufzeit Prime Agent",
+      "summary": "Das Video erklärt, wie Prime Intellect INTELLECT-4 auf DeepSeek-V4-Flash-Base aufbaut und für die Ausführung in Prime Agent nachtrainiert. Es ordnet ein, welche Schlüsse die veröffentlichten Herstellerbenchmarks über das Zusammenspiel von Modell und Laufzeit zulassen.",
+      "source": "Prompt Engineering",
+      "url": "https://www.youtube.com/watch?v=vTmHKIAgWIw",
+      "category": "Modelle",
+      "type": "Video",
+      "tags": [
+        "INTELLECT-4",
+        "Prime Agent",
+        "Recursive Language Models"
+      ],
+      "image": null
     }
   ]
 }
