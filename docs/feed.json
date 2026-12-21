@@ -1,6 +1,6 @@
 {
   "schemaVersion": 1,
-  "updatedAt": "2026-12-20",
+  "updatedAt": "2026-12-21",
   "articles": [
     {
       "id": "mistral-5",
@@ -520,6 +520,57 @@
         "Cohere",
         "Transcribe 2 Nano",
         "Spracherkennung",
+        "Lokale Inferenz"
+      ],
+      "image": null
+    },
+    {
+      "id": "hermes-agent-1-0-8",
+      "publishedAt": "2026-12-20",
+      "title": "Hermes Agent 1.0.8 teilt Projekte zwischen Agenten",
+      "summary": "Mehrere Hermes-Agenten können nun auf dasselbe Projekt zugreifen. Geplante Aufgaben lassen sich zeitversetzt starten, und unterschiedliche Webhook-Ereignisse können für einen Lauf gesammelt werden. Das stabile Update ist für CLI, Desktop, Docker und Hermes Cloud verfügbar.",
+      "source": "Nous Research",
+      "url": "https://github.com/NousResearch/hermes-agent/releases/tag/v1.0.8",
+      "category": "Entwicklertools",
+      "type": "Update",
+      "tags": [
+        "Hermes Agent",
+        "Automatisierung",
+        "Webhooks"
+      ],
+      "image": null
+    },
+    {
+      "id": "localai-5-3-0",
+      "publishedAt": "2026-12-18",
+      "title": "LocalAI 5.3 beschleunigt die Eingabeverarbeitung auf ausgewählten GPUs",
+      "summary": "LocalAI ergänzt sein llama.cpp-Backend um schnellere CUDA-Kernels für die Verarbeitung von Prompts. Der neue INT8-Pfad benötigt laut Projekt auf NVIDIA GB10, Jetson Thor und RTX 5090 rund 1 GiB zusätzlichen GPU-Speicher; die unveränderte llama.cpp-Variante bleibt auswählbar. Die Worker-Ansicht zeigt unter anderem die Zeit bis zum ersten Token und die Ausgaberate.",
+      "source": "LocalAI",
+      "url": "https://github.com/mudler/LocalAI/releases/tag/v5.3.0",
+      "category": "Entwicklertools",
+      "type": "Update",
+      "tags": [
+        "LocalAI",
+        "llama.cpp",
+        "Lokale Inferenz",
+        "Prefill"
+      ],
+      "image": null
+    },
+    {
+      "id": "xchips-local-llm-benchmarks",
+      "publishedAt": "2026-12-19",
+      "title": "XChips vergleicht lokale LLM-Inferenz auf Mini-PCs und Edge-Chips",
+      "summary": "Die offene Datenbank führt Laufzeit, Quantisierung und Ausgaberate je Messung auf und trennt Messungen von Modellschätzungen. Ein Beispiel: Mit Gemma 4 E2B in Q4_K_M und llama.cpp/CUDA meldet das Projekt 21,3 Token/s auf dem Jetson Orin Nano 8 GB und 59,3 Token/s auf dem Jetson AGX Thor. Das sind Ausgaberaten für dieses Setup, keine Aussagen über die Antwortqualität oder die gesamte Wartezeit.",
+      "source": "XChips",
+      "url": "https://github.com/ggml-org/llama.cpp/discussions/35242",
+      "category": "Hardware",
+      "type": "Vergleich",
+      "tags": [
+        "XChips",
+        "llama.cpp",
+        "Gemma 4 E2B",
+        "NVIDIA Jetson",
         "Lokale Inferenz"
       ],
       "image": null
