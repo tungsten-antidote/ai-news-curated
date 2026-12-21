@@ -574,6 +574,102 @@
         "Lokale Inferenz"
       ],
       "image": null
+    },
+    {
+      "id": "forasoft-fsbench-qwen4-m4-max",
+      "publishedAt": "2026-12-20",
+      "title": "Qwen4-35B-A3B besteht 31 von 36 Multimedia-Coding-Versuchen",
+      "summary": "Im Test von Fora Soft erzielte Qwen4-35B-A3B in 4-Bit-NVFP4 das beste Ergebnis unter acht getesteten Modellen. Das Team prüfte zwölf Aufgaben zu WebRTC, HLS und Kameracode mit je drei Versuchen auf einem MacBook mit M4 Max und 128 GB. Ollama meldete 22,9 GB für das geladene Modell bei einem 16K-Kontext.",
+      "source": "Fora Soft",
+      "url": "https://www.forasoft.com/blog/article/best-local-llm-for-coding",
+      "category": "Modelle",
+      "type": "Praxistest",
+      "tags": [
+        "Qwen4-35B-A3B",
+        "Ollama",
+        "Apple M4 Max",
+        "NVFP4"
+      ],
+      "image": null
+    },
+    {
+      "id": "opencode-2-6-6-gui-plugins",
+      "publishedAt": "2026-12-20",
+      "title": "OpenCode 2.6.6 bringt experimentelle GUI-Plug-ins in die Weboberfläche",
+      "summary": "OpenCode Web kann experimentelle GUI-Plug-ins laden. Die Desktop-App unterstützt sie jetzt auch an verbundenen Remote-Servern und verwaltet sie getrennt je Server.",
+      "source": "OpenCode",
+      "url": "https://github.com/anomalyco/opencode/releases/tag/v2.6.6",
+      "category": "Entwicklertools",
+      "type": "Update",
+      "tags": [
+        "OpenCode",
+        "Plug-ins"
+      ],
+      "image": null
+    },
+    {
+      "id": "openrouter-mcp-async-tasks",
+      "publishedAt": "2026-12-20",
+      "title": "OpenRouter MCP startet Medien- und Batch-Jobs im Hintergrund",
+      "summary": "Der MCP-Server von OpenRouter gibt für Bild-, Sprach-, Video- und Batch-Jobs sofort eine Aufgaben-ID zurück. Ein kompatibler Client wie Claude Code fragt später das Ergebnis ab. Ältere Clients ohne MCP-Tasks-Unterstützung behalten die bisherige synchrone Schnittstelle.",
+      "source": "OpenRouter",
+      "url": "https://openrouter.ai/docs/guides/overview/mcp-server",
+      "category": "Entwicklertools",
+      "type": "Update",
+      "tags": [
+        "OpenRouter",
+        "MCP",
+        "Claude Code"
+      ],
+      "image": null
+    },
+    {
+      "id": "localix-llx-startup-benchmark",
+      "publishedAt": "2026-12-20",
+      "title": "Localix misst 17 ms Startzeit für den Coding-Agenten llx",
+      "summary": "Localix Lab misst für llx 0.10.0 auf einem Apple M5 im Median 17 ms bis zur Eingabebereitschaft. Der Anbieter startete das Tool zehnmal kalt und rief dabei kein KI-Modell auf. Der Test misst den Start des Terminals, nicht die Dauer oder Qualität einer Coding-Aufgabe.",
+      "source": "Localix Lab",
+      "url": "https://github.com/localixai/localix-cli#measured",
+      "category": "Entwicklertools",
+      "type": "Praxistest",
+      "tags": [
+        "llx",
+        "Coding-Agent",
+        "Apple M5"
+      ],
+      "image": null
+    },
+    {
+      "id": "youtube-hm7VqjDkLXA",
+      "publishedAt": "2026-12-21",
+      "title": "WorldofAI bespricht lernende Roboter und Gerüchte zu neuen KI-Modellen",
+      "summary": "Die KI-Rundschau greift Skylark Labs’ CFAM-Ansatz auf. Er soll Robotern helfen, sich nach der Inbetriebnahme an Varianten bekannter Aufgaben anzupassen. Die Folge spricht auch über mögliche neue Modelle; die Spekulationen sind keine bestätigten Releases.",
+      "source": "WorldofAI",
+      "url": "https://www.youtube.com/watch?v=hm7VqjDkLXA",
+      "category": "Anwendungen",
+      "type": "Video",
+      "tags": [
+        "WorldofAI",
+        "Robotik",
+        "CFAM"
+      ],
+      "image": null
+    },
+    {
+      "id": "youtube-uuG2Jw5yYAg",
+      "publishedAt": "2026-12-18",
+      "title": "Prompt Engineering erklärt Gemini Helium als Nachfolger von Hydrogen",
+      "summary": "Der Kurzclip fasst Googles Ankündigung zu Gemini Helium zusammen. Er greift den Herstellervergleich zum geringeren Verbrauch von Ausgabetokens auf; der Clip liefert keine eigene Messung.",
+      "source": "Prompt Engineering",
+      "url": "https://www.youtube.com/watch?v=uuG2Jw5yYAg",
+      "category": "Modelle",
+      "type": "Video",
+      "tags": [
+        "Prompt Engineering",
+        "Gemini Helium",
+        "Gemini Hydrogen"
+      ],
+      "image": null
     }
   ]
 }
