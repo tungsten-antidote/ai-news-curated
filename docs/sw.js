@@ -1,8 +1,8 @@
 'use strict';
-const CACHE='ai-news-curated-v02';
+const CACHE='ai-news-curated-v03';
 const base=self.registration.scope;
 const url=path=>new URL(path,base).href;
-const shell=['./','./index.html','./style.css?v=2','./app.js?v=2','./manifest.webmanifest','./icon-192.svg','./icon-512.svg','./feed.json'];
+const shell=['./','./index.html','./style.css?v=3','./app.js?v=3','./manifest.webmanifest','./icon-192.svg','./icon-512.svg','./feed.json'];
 const assets=new Set(shell.map(url));
 self.addEventListener('install',event=>event.waitUntil((async()=>{
  const cache=await caches.open(CACHE);

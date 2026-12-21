@@ -8,8 +8,8 @@
   <title>AI News Curated</title>
   <link rel="manifest" href="./manifest.webmanifest">
   <link rel="icon" type="image/svg+xml" href="./icon-192.svg">
-  <link rel="stylesheet" href="./style.css?v=2">
-  <script defer src="./app.js?v=2"></script>
+  <link rel="stylesheet" href="./style.css?v=3">
+  <script defer src="./app.js?v=3"></script>
 </head>
 <body>
   <a class="skip" href="#news">Zum Nachrichtenfeed</a>
@@ -24,6 +24,11 @@
       <div class="intro-text"><p class="eyebrow">KI &amp; Technologie</p><h1>Nachrichten.<br>Ohne Clickbait.</h1><p class="intro-copy">Sachliche Überschriften, präzise Zusammenfassungen und direkte Links zu den Originalquellen.</p></div>
       <div class="edition"><span>Stand</span><time id="updated">–</time></div>
     </section>
+    <div id="feed-tabs" class="feed-tabs" role="tablist" aria-label="Art der Meldungen" hidden>
+      <button id="tab-web" type="button" role="tab" aria-selected="true" aria-controls="feed-panel">Web</button>
+      <button id="tab-youtube" type="button" role="tab" aria-selected="false" aria-controls="feed-panel" tabindex="-1">YouTube</button>
+    </div>
+    <div id="feed-panel" role="tabpanel" aria-labelledby="tab-web">
     <section class="controls" aria-label="Nachrichten filtern">
       <details id="filter-panel" class="filter-panel">
         <summary><span class="filter-title">Suchen &amp; filtern</span><span id="filter-state" class="filter-state"></span></summary>
@@ -38,6 +43,7 @@
     </section>
     <p id="offline" class="offline-notice" role="status" hidden>Offline: Du siehst den zuletzt gespeicherten Feed.</p>
     <section id="news" aria-label="Nachrichtenfeed" tabindex="-1"><p class="empty">Feed wird geladen…</p></section>
+    </div>
     <noscript><p class="empty">Für den interaktiven Feed ist JavaScript erforderlich. <a href="./feed.json">Nachrichten als JSON öffnen.</a></p></noscript>
   </main>
   <footer class="shell footer"><span>AI News Curated</span><span>KI-kuratierte Zusammenfassungen · Originalquellen bleiben maßgeblich.</span><button id="install" type="button" class="text-button" hidden>App installieren</button><a href="./feed.json">JSON</a></footer>

@@ -54,3 +54,8 @@
 .footer{margin-top:24px;padding-bottom:24px}
 }
 @media(max-width:350px){.brand{font-size:14px}.theme-button{padding:5px 7px}.select-wrap{flex-direction:column;align-items:flex-start}}
+
+.feed-tabs{display:grid;grid-template-columns:repeat(2,minmax(0,1fr));gap:4px;padding:4px;border:1px solid var(--line);border-radius:11px;background:var(--surface);max-width:320px;margin-top:18px}
+.feed-tabs button{min-height:44px;padding:6px 12px;border:1px solid transparent;border-radius:7px;background:transparent;color:var(--muted);font-weight:650}
+.feed-tabs button[aria-selected=true]{border-color:var(--accent);background:var(--accentSoft);color:var(--accent)}
+.feed-tabs button:hover{border-color:var(--accent)}
