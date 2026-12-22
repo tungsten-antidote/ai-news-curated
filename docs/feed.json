@@ -1009,6 +1009,127 @@
         "llama.cpp"
       ],
       "image": null
+    },
+    {
+      "id": "google-a2ui-decision-format",
+      "publishedAt": "2026-12-21",
+      "title": "Google erweitert A2UI um Decision Models zur Auswahl von UI-Vorlagen",
+      "summary": "Das experimentelle Python-Paket a2ui-agent-experimental lässt Decision Models vorgegebene UI-Vorlagen und Komponenten auswählen. Bei unsicherer Entscheidung übernimmt ein generatives LLM oder die Antwort bleibt Text; Google meldet in einem Test mit 16 strukturierten Ansichten 93,8 % erfolgreiche Durchläufe und nur ein Zwölftel der Eingabetokens gegenüber A2UI Express. In einem separaten Test dauerten etwa fünf Entscheidungen im Median 113 ms mit Jev und 317 ms mit Gemini Decision 2.",
+      "source": "Google Developers Blog",
+      "url": "https://developers.googleblog.com/using-decision-models-with-a2ui/",
+      "category": "Entwicklertools",
+      "type": "Vorschau",
+      "tags": [
+        "A2UI",
+        "Decision Models",
+        "Jev",
+        "Gemini Decision 2",
+        "Generative UI"
+      ],
+      "image": null
+    },
+    {
+      "id": "mistral-voxtral-3-1-preview",
+      "publishedAt": "2026-12-21",
+      "title": "Mistral stellt vier Voxtral-3.1-Audiomodelle als öffentliche API-Vorschau bereit",
+      "summary": "Voxtral Mini Transcribe 3.1 und Small Transcribe 3.1 unterstützen 54 Sprachen und Sprecherzuordnung; Mini Transcribe Realtime 3.1 erkennt Gesprächsenden und verarbeitet Audio laut Mistral mit unter 500 ms Latenz. Mini TTS 3.1 bietet Sprachsynthese in 39 Sprachen sowie 43 fertige Stimmen. Alle vier Modelle sind über Mistrals gehostete API und AI Studio in der öffentlichen Vorschau verfügbar.",
+      "source": "Mistral AI",
+      "url": "https://docs.mistral.ai/resources/release-notes/2026-12-21-voxtral-3-1-audio-family",
+      "category": "Modelle",
+      "type": "Vorschau",
+      "tags": [
+        "Voxtral 3.1",
+        "TTS",
+        "STT",
+        "Diarization",
+        "Sprache"
+      ],
+      "image": null
+    },
+    {
+      "id": "llama-cpp-b13576-kv-offload",
+      "publishedAt": "2026-12-21",
+      "title": "llama.cpp b13576 kann den KV-Cache ausgewählter Sparse-Attention-Modelle auf SSD auslagern",
+      "summary": "Die Vorabversion ergänzt unter Linux und macOS die Option --kv-offload-dir. Der Betriebssystem-Cache hält häufig verwendete Einträge im RAM; eine speicherabgebildete Datei hält den Rest, etwa bei kompatiblen Qwen4-, GLM-, DeepSeek- und Mistral-Architekturen mit Sparse Attention. Dichte Modelle wie Muse Glimmer sind ausgeschlossen; das Verfahren verspricht keinen pauschalen Geschwindigkeitsgewinn.",
+      "source": "llama.cpp",
+      "url": "https://github.com/ggml-org/llama.cpp/pull/34174",
+      "category": "Entwicklertools",
+      "type": "Vorschau",
+      "tags": [
+        "llama.cpp",
+        "KV-Cache",
+        "SSD",
+        "Sparse Attention"
+      ],
+      "image": null
+    },
+    {
+      "id": "betelgeuse-glimmer-1-5-3060",
+      "publishedAt": "2026-12-21",
+      "title": "Betelgeuse stellt Muse Glimmer 1.5 INT4 für RTX 3060 mit 12 GB bereit",
+      "summary": "Betelgeuse 0.10.1 nutzt eine eigene verlustfreie Packung der INT4-Gewichte, Host-RAM und DFlash-2; das textbasierte GGUF-Paket benötigt die spezielle Linux-CUDA-Laufzeitumgebung. Im Entwicklertest auf RTX 3060 mit 12 GB VRAM und 16 GB RAM dauert ein kleiner Pi-Replay 24,4 statt 109,6 Sekunden ohne spekulative Dekodierung. Ein KV-Cache mit einer Million Tokens wurde ebenfalls getestet, aber allein die zweite Hälfte der Eingabe dauerte rund 612 Sekunden.",
+      "source": "Betelgeuse AI",
+      "url": "https://huggingface.co/Betelgeuse-AI/Muse-Glimmer-1.5-30B-Betelgeuse-GGUF",
+      "category": "Hardware",
+      "type": "Praxistest",
+      "tags": [
+        "Betelgeuse",
+        "Muse Glimmer 1.5",
+        "RTX 3060",
+        "DFlash-2",
+        "INT4"
+      ],
+      "image": null
+    },
+    {
+      "id": "youtube-Q7gbuoaPWWM",
+      "publishedAt": "2026-12-22",
+      "title": "Kai vergleicht GPT-Ada aus OpenAI Voyager mit öffentlich verfügbaren Modellen",
+      "summary": "Laut Videobeschreibung ordnet Kai Vergleichstests mit Claude Opus 5.6 und GPT-6.3 Astra ein und diskutiert KI-gestützte Optimierung von GPU-Kernels. GPT-Ada bleibt auf zugelassene Voyager-Partner beschränkt; die Beschreibung nennt auch lokale Inferenz mit Qwen4-35B auf einer RTX 5060 Ti. Die einzelnen Testergebnisse wurden nicht unabhängig geprüft.",
+      "source": "Kai Explains",
+      "url": "https://www.youtube.com/watch?v=Q7gbuoaPWWM",
+      "category": "Modelle",
+      "type": "Video",
+      "tags": [
+        "GPT-Ada",
+        "OpenAI Voyager",
+        "Claude Opus 5.6",
+        "Lokale Inferenz"
+      ],
+      "image": null
+    },
+    {
+      "id": "youtube-kh-JRyFcs60",
+      "publishedAt": "2026-12-22",
+      "title": "Sam Witteveen erklärt Rattle und formale Verifikation bei KI-generiertem Code",
+      "summary": "Laut Videobeschreibung stellt Witteveen Anthropics Rust-ähnliche Sprache Rattle und deren Verträge sowie die Beweisumgebung AnTT vor. Er diskutiert, wie formale Prüfschritte in Coding-Agenten eingesetzt werden können. Rattle selbst ist eine Forschungsvorschau ohne Sicherheitsaudit.",
+      "source": "Sam Witteveen",
+      "url": "https://www.youtube.com/watch?v=kh-JRyFcs60",
+      "category": "Entwicklertools",
+      "type": "Video",
+      "tags": [
+        "Rattle",
+        "Anthropic",
+        "AnTT",
+        "Formale Verifikation"
+      ],
+      "image": null
+    },
+    {
+      "id": "youtube-QxkLR58FY0U",
+      "publishedAt": "2026-12-22",
+      "title": "M365 Copilot Connection: Einführung in Microsoft 365 Copilot und Agent Builder",
+      "summary": "Die Videobeschreibung nennt Beispiele für Copilot Chat, Word, PowerPoint, Excel, Outlook und Teams sowie Prompt Coach. Der Kanal zeigt laut Beschreibung auch das Erstellen eines einfachen Agenten und betont die Prüfung der KI-Ergebnisse; der Funktionsumfang hängt von der jeweiligen Lizenz ab.",
+      "source": "M365 Copilot Connection",
+      "url": "https://www.youtube.com/watch?v=QxkLR58FY0U",
+      "category": "Anwendungen",
+      "type": "Video",
+      "tags": [
+        "Microsoft 365 Copilot",
+        "Agent Builder",
+        "Prompt Coach"
+      ],
+      "image": null
     }
   ]
 }
