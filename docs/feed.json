@@ -921,6 +921,94 @@
         "WorldofAI"
       ],
       "image": null
+    },
+    {
+      "id": "kimi-k3-2-flash-app-rollout",
+      "publishedAt": "2026-12-22",
+      "title": "Moonshot startet Kimi K3.2 Flash in Kimi Work und Kimi Code",
+      "summary": "Kimi K3.2 Flash verarbeitet Text, Bilder und Videos mit bis zu einer Million Kontexttokens und ist für häufige Agentenaufgaben gedacht. Die angekündigte API kostet 0,30 US-Dollar pro Million Eingabetokens und 1,20 US-Dollar pro Million Ausgabetokens. API und Modellgewichte sollen erst in den kommenden Wochen verfügbar werden.",
+      "source": "Moonshot AI",
+      "url": "https://www.kimi.ai/blog/kimi-k3-2-flash",
+      "category": "Modelle",
+      "type": "Release",
+      "tags": [
+        "Kimi K3.2 Flash",
+        "Moonshot AI",
+        "Agenten",
+        "Multimodal"
+      ],
+      "image": null
+    },
+    {
+      "id": "antigravity-mobile-android-ios",
+      "publishedAt": "2026-12-21",
+      "title": "Google veröffentlicht Antigravity Mobile für Android und iOS, zunächst ohne EWR",
+      "summary": "Antigravity Mobile steuert lokale Antigravity-Sitzungen und Google-Cloud-Agenten, zeigt Codeänderungen an und meldet Abschluss oder nötige Freigaben per Push. Lokale Rechner verbindet die App über verschlüsseltes WebRTC; für Cloud-Aufgaben muss der eigene PC nicht laufen. Die App startet außerhalb des EWR, Großbritanniens und der Schweiz.",
+      "source": "Google Antigravity",
+      "url": "https://antigravity.google/blog/antigravity-mobile/",
+      "category": "Entwicklertools",
+      "type": "Release",
+      "tags": [
+        "Antigravity",
+        "Android",
+        "iOS",
+        "Remote Control",
+        "WebRTC"
+      ],
+      "image": null
+    },
+    {
+      "id": "opencode-dev-azure-vertex-decisions",
+      "publishedAt": "2026-12-21",
+      "title": "OpenCode ergänzt Decision-API-Routen für Azure und Vertex AI im Entwicklungsbranch",
+      "summary": "Eine Änderung im Entwicklungsbranch ergänzt die Schnittstellen für Decision Models in TypeScript und Rust. Der Entwickler meldet erfolgreiche Testaufrufe mit Gemini Decision 2 auf Vertex AI und GPT-6 Luna auf Azure; eine bestehende Azure-Authentifizierungsvariante scheiterte weiterhin. Die Änderung ist noch keine bestätigte stabile Veröffentlichung.",
+      "source": "OpenCode",
+      "url": "https://github.com/anomalyco/opencode/pull/74378",
+      "category": "Entwicklertools",
+      "type": "Vorschau",
+      "tags": [
+        "OpenCode",
+        "Decision Models",
+        "Azure OpenAI",
+        "Google Vertex AI"
+      ],
+      "image": null
+    },
+    {
+      "id": "llama-cpp-b13578-dflash2-graph",
+      "publishedAt": "2026-12-21",
+      "title": "llama.cpp b13578 reduziert zusätzliche Speicheroperationen in DFlash-2",
+      "summary": "Die Vorabversion vermeidet unnötige Tensorkopien und Wiederholungen bei der spekulativen Dekodierung. Ein Entwicklertest mit Muse Glimmer 1.5 auf Intel Arc Pro B70 misst je nach Kontext und Sampling Veränderungen der Ausgaberate zwischen −10,8 % und +15,2 %. Ein verlässlicher allgemeiner Geschwindigkeitsgewinn ist damit nicht belegt.",
+      "source": "llama.cpp",
+      "url": "https://github.com/ggml-org/llama.cpp/pull/35371",
+      "category": "Entwicklertools",
+      "type": "Vorschau",
+      "tags": [
+        "llama.cpp",
+        "DFlash-2",
+        "Muse Glimmer 1.5",
+        "Intel Arc Pro B70"
+      ],
+      "image": null
+    },
+    {
+      "id": "tensorsharp-glimmer-a5000-m5pro",
+      "publishedAt": "2026-12-22",
+      "title": "Muse Glimmer 1.5: TensorSharp im Vergleich mit llama.cpp und muse-inference auf RTX A5000 und M5 Pro",
+      "summary": "Der TensorSharp-Entwickler meldet für Muse Glimmer 1.5 INT4 mit DFlash-2 auf einer RTX A5000 (24 GB) 113,9 Ausgabetokens/s gegenüber 87,8 bei llama.cpp und 84,9 bei muse-inference. Auf einem M5 Pro mit 48 GB meldet er 44,6 bei TensorSharp, 31,0 bei llama.cpp und 37,9 bei muse-inference. Der Entwicklertest nutzt auf dem Mac unterschiedliche Draft-Blocklängen; auf der RTX benötigt TensorSharp in der Spitze 22,4 GiB VRAM.",
+      "source": "TensorSharp (Entwicklertest)",
+      "url": "https://www.reddit.com/r/LowEndLocalAI/comments/1yqt6d5/running_museglimmer_15_30b_on_macbook_pro_m5_pro/",
+      "category": "Hardware",
+      "type": "Vergleich",
+      "tags": [
+        "Muse Glimmer 1.5",
+        "TensorSharp",
+        "RTX A5000",
+        "M5 Pro",
+        "DFlash-2",
+        "llama.cpp"
+      ],
+      "image": null
     }
   ]
 }
