@@ -1,6 +1,6 @@
 {
   "schemaVersion": 1,
-  "updatedAt": "2026-12-21",
+  "updatedAt": "2026-12-22",
   "articles": [
     {
       "id": "mistral-5",
@@ -782,6 +782,143 @@
         "INTELLECT-4",
         "Prime Agent",
         "Recursive Language Models"
+      ],
+      "image": null
+    },
+    {
+      "id": "anthropic-claude-opus-sonnet-5-6",
+      "publishedAt": "2026-12-21",
+      "title": "Anthropic veröffentlicht Claude Opus 5.6 und Sonnet 5.6 zu unveränderten Tokenpreisen",
+      "summary": "Die neuen Modelle sind in der API, den Claude-Apps und Claude Code verfügbar; Sonnet auch im kostenlosen Claude-Chat. Opus kostet weiterhin 4/20 US-Dollar und Sonnet 2/10 US-Dollar pro Million Eingabe-/Ausgabetokens; Enterprise-Kunden müssen sie zunächst aktivieren. Beide Modelle verbessern laut Anthropic Coding und Analyse, garantieren bei strukturierten Ausgaben aber keine Schemaübereinstimmung mehr.",
+      "source": "Anthropic",
+      "url": "https://claude.com/changelog/claude-opus-5-6-and-sonnet-5-6",
+      "category": "Modelle",
+      "type": "Release",
+      "tags": [
+        "Claude Opus 5.6",
+        "Claude Sonnet 5.6",
+        "Claude Code",
+        "API"
+      ],
+      "image": null
+    },
+    {
+      "id": "inclusionai-finerich-weights",
+      "publishedAt": "2026-12-21",
+      "title": "inclusionAI veröffentlicht FineRich-Modelle mit 4B, 8B und 27B Parametern",
+      "summary": "FineRich liest kleine Texte in Bildern, findet passende Bildregionen und rekonstruiert Tabellen. Am 21. Dezember wurden Gewichte für alle drei Modellgrößen bei Hugging Face hochgeladen; das Forscherteam stellt auch 2.190 Testbeispiele in FRBench bereit. Die aktuelle Modellkarte nennt keine eindeutige Lizenz für die Gewichte.",
+      "source": "inclusionAI",
+      "url": "https://huggingface.co/inclusionAI/finerich_27B",
+      "category": "Modelle",
+      "type": "Release",
+      "tags": [
+        "FineRich",
+        "OCR",
+        "VLM",
+        "Dokumentenverarbeitung"
+      ],
+      "image": null
+    },
+    {
+      "id": "maincode-matilda-quokka-prediction-head",
+      "publishedAt": "2026-12-21",
+      "title": "Maincode ergänzt Matilda Quokka 1 40B um spekulative Dekodierung",
+      "summary": "Maincode stellt einen rund 0,85 GB großen Zusatz für beschleunigte Textgenerierung bereit; die Hauptgewichte bleiben unverändert. Matilda Quokka 1 kombiniert Schichten zweier vortrainierter 27B-Qwen-Modelle und unterstützt Text sowie Bilder. Die neue Funktion benötigt das passende vLLM-Plug-in und wird in SGLang nicht genutzt.",
+      "source": "Maincode",
+      "url": "https://huggingface.co/Maincode/Matilda-Quokka-1-40B",
+      "category": "Modelle",
+      "type": "Update",
+      "tags": [
+        "Matilda Quokka 1",
+        "Open Weights",
+        "Speculative Decoding",
+        "vLLM"
+      ],
+      "image": null
+    },
+    {
+      "id": "meta-actionmeshv2-weights",
+      "publishedAt": "2026-12-21",
+      "title": "Meta ActionMeshV2 animiert vorhandene 3D-Modelle anhand eines Videos",
+      "summary": "ActionMeshV2 überträgt Bewegungen aus einem Video auf ein 3D-Mesh oder eine Gaussian-Splatting-Repräsentation. Das Modell erzeugt Bewegungen für 128 Verformungspunkte und belässt bei einem vorhandenen Mesh dessen Topologie, UV-Koordinaten und Texturen. Die Gewichte sind unter einer nichtkommerziellen Forschungslizenz verfügbar.",
+      "source": "Meta",
+      "url": "https://huggingface.co/facebook/ActionMeshV2",
+      "category": "Anwendungen",
+      "type": "Release",
+      "tags": [
+        "ActionMeshV2",
+        "3D",
+        "Animation",
+        "Open Weights"
+      ],
+      "image": null
+    },
+    {
+      "id": "opencode-native-preview-7",
+      "publishedAt": "2026-12-21",
+      "title": "OpenCode Native Preview 7 erweitert den Rust-Terminalclient um Agentenübersicht",
+      "summary": "Der native Terminalclient zeigt jetzt laufende Unteragenten, Medienaufträge und deren Fortschritt sowie Treffer der Prompt-Zwischenspeicherung an. Er enthält OpenCode Server 2.6.6 und unterstützt native TypeScript-Skript-Plug-ins. Linux x64 wurde getestet; für Windows, macOS und ARM-Linux gibt es Builds, aber noch keine bestätigten Tests dieser Vorschau.",
+      "source": "OpenCode",
+      "url": "https://github.com/anomalyco/opencode/releases/tag/cli-rs-v0.1.0-preview.7",
+      "category": "Entwicklertools",
+      "type": "Vorschau",
+      "tags": [
+        "OpenCode Native",
+        "Rust",
+        "Terminal",
+        "Subagenten"
+      ],
+      "image": null
+    },
+    {
+      "id": "raschka-dgx-spark-glimmer-dflash2-qwen4",
+      "publishedAt": "2026-12-20",
+      "title": "DGX-Spark-Test: DFlash-2 beschleunigt Muse Glimmer 1.5 um Faktor 2,4 bis 3,7",
+      "summary": "Sebastian Raschka misst mit llama.cpp auf einem DGX Spark bei 512 Eingabetokens 11,7 ohne und 43,4 Ausgabetokens/s mit DFlash-2. Der Speicherbedarf steigt dabei von 19,4 auf 22,0 GiB über dem Leerlauf. Bei 4.096 Eingabetokens erreicht Glimmer 27,9 gegenüber 88,7 Token/s bei Qwen4-35B-A3B mit MTP; die Medianwerte stammen aus je fünf Läufen, nicht aus einem Coding-Qualitätstest.",
+      "source": "Sebastian Raschka",
+      "url": "https://sebastianraschka.com/blog/2026/muse-glimmer-1-5-vs-qwen4.html",
+      "category": "Hardware",
+      "type": "Praxistest",
+      "tags": [
+        "DGX Spark",
+        "Muse Glimmer 1.5",
+        "Qwen4-35B-A3B",
+        "DFlash-2",
+        "llama.cpp"
+      ],
+      "image": null
+    },
+    {
+      "id": "localllama-rtx3090-coding-glimmer-comparison",
+      "publishedAt": "2026-12-21",
+      "title": "RTX-3090-Praxistest: Glimmer 1.5 und Qwen3.8-27B lösen ähnlich viele Fehler, aber unterschiedlich schnell",
+      "summary": "Ein LocalLLaMA-Nutzer prüft alte Softwarefehler aus fünf eigenen Repositories auf einer RTX 3090 mit 24 GB. Glimmer 1.5 INT4 mit DFlash-2 erreicht laut Bericht im Mittel 77 % gelöste Fälle, Qwen3.8-27B mit MTP 76 %; die gemeldeten Laufzeiten betragen 85 und 248 Minuten. Unterschiedliche Reasoning-Stufen und Kontextgrößen begrenzen die Vergleichbarkeit.",
+      "source": "LocalLLaMA (Nutzertest)",
+      "url": "https://www.reddit.com/r/LocalLLaMA/comments/1yptgaf/144_coding_runs_on_a_single_3090_glimmer_15_vs/",
+      "category": "Hardware",
+      "type": "Praxistest",
+      "tags": [
+        "RTX 3090",
+        "Muse Glimmer 1.5",
+        "Qwen3.8-27B",
+        "llama.cpp",
+        "Coding"
+      ],
+      "image": null
+    },
+    {
+      "id": "youtube-87XY6g1I0is",
+      "publishedAt": "2026-12-21",
+      "title": "WorldofAI zeigt Claude Opus 5.6 und Sonnet 5.6 in praktischen Aufgaben",
+      "summary": "Die Videobeschreibung nennt Benchmarks, Kosten pro Aufgabe sowie Beispiele für Coding, Gestaltung und Computersteuerung. Der Kanal bespricht auch die neuen Einschränkungen der Modelle; seine Einordnung ist keine unabhängige Bestätigung sämtlicher Leistungsangaben.",
+      "source": "WorldofAI",
+      "url": "https://www.youtube.com/watch?v=87XY6g1I0is",
+      "category": "Modelle",
+      "type": "Video",
+      "tags": [
+        "Claude Opus 5.6",
+        "Claude Sonnet 5.6",
+        "WorldofAI"
       ],
       "image": null
     }
