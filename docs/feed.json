@@ -1254,6 +1254,80 @@
         "Coding-Agent"
       ],
       "image": null
+    },
+    {
+      "id": "huggingface-local-llm-leaderboard",
+      "publishedAt": "2026-12-22",
+      "title": "Hugging Face startet einen Vergleich für quantisierte lokale Sprachmodelle",
+      "summary": "Das Local LLM Leaderboard vergleicht konkrete Modellgewichte und Laufzeitumgebungen anhand von Qualität, Speicherbedarf und Zeit pro Aufgabe. Der Local AI Intelligence Index v0.1 setzt sich zu gleichen Teilen aus DeepSWE (113 Aufgaben) und Terminal-Bench 2.1 (88 Aufgaben) zusammen; der Speicherbedarf ist für 262.144 Kontexttokens berechnet. Selbst betriebene Modelle werden auf NVIDIA H200 oder RTX PRO 6000 getestet, einige Ergebnisse sind noch vorläufig.",
+      "source": "Hugging Face OpenEvals",
+      "url": "https://huggingface.co/spaces/OpenEvals/local-llm-leaderboard",
+      "category": "Modelle",
+      "type": "Benchmark",
+      "tags": [
+        "Local LLM Leaderboard",
+        "Quantisierung",
+        "DeepSWE",
+        "Terminal-Bench",
+        "VRAM"
+      ],
+      "image": null
+    },
+    {
+      "id": "m5max-glimmer-1-5-q8-dflash2-coding-test",
+      "publishedAt": "2026-12-23",
+      "title": "Mac Studio M5 Max: DFlash-2 verkürzt die Inferenzzeit von Muse Glimmer 1.5 Q8",
+      "summary": "Ein Nutzertest auf einem M5 Max mit 64 GB vergleicht Muse Glimmer 1.5 Q8 mit und ohne DFlash-2 an 14 Aufgaben aus einem bestehenden Softwareprojekt. Die Inferenzzeit sinkt von 165,8 auf 92,3 Minuten, doch das Modell löst 12 statt 13 Aufgaben vollständig und verursacht vier statt einer Regression. Qwen4-35B-A3B 8bpw löst ebenfalls 12 Aufgaben bei 47,1 Minuten Inferenzzeit; die Ergebnisse gelten nur für diesen Test.",
+      "source": "LocalLLM (Nutzertest)",
+      "url": "https://www.reddit.com/r/LocalLLM/comments/1yrkfzy/muse_glimmer_15_surprised_me_64gb_mac_studio_m5/",
+      "category": "Hardware",
+      "type": "Vergleich",
+      "tags": [
+        "M5 Max",
+        "Muse Glimmer 1.5",
+        "DFlash-2",
+        "Qwen4-35B-A3B",
+        "Coding"
+      ],
+      "image": null
+    },
+    {
+      "id": "intel-arc-pro-b60-qwen4-sycl-windows",
+      "publishedAt": "2026-12-23",
+      "title": "Intel Arc Pro B60: Qwen4-35B-A3B erreicht im Nutzertest 50 Tokens/s bei rund 100K Kontext",
+      "summary": "Der Nutzer meldet mit einer Arc Pro B60 (24 GB), 128 GB RAM, Windows 11 und angepasstem llama.cpp b12977 über SYCL rund 50 Ausgabetokens/s in einer Coding-Sitzung mit etwa 100.000 Kontexttokens. Das Modell nutzt UD-IQ4_XS, einen Q4-KV-Cache und MTP; ein Einbettungstensor liegt im Hauptspeicher. Die Zahlen stammen aus Anwendungsprotokollen, nicht aus einem kontrollierten Vergleich mit anderen GPUs.",
+      "source": "IntelArc (Nutzertest)",
+      "url": "https://www.reddit.com/r/IntelArc/comments/1yrl4tp/intel_arc_pro_b60_qwen4_35ba3b_1333_ts_prefill_50/",
+      "category": "Hardware",
+      "type": "Praxistest",
+      "tags": [
+        "Intel Arc Pro B60",
+        "Qwen4-35B-A3B",
+        "SYCL",
+        "Windows",
+        "llama.cpp",
+        "MTP"
+      ],
+      "image": null
+    },
+    {
+      "id": "llama-cpp-b13639-hip-fp8-decode",
+      "publishedAt": "2026-12-23",
+      "title": "llama.cpp b13639 optimiert die Umrechnung von FP8- und NVFP4-Werten auf AMD-GPUs",
+      "summary": "Die Vorabversion vereinfacht die Umrechnung quantisierter Werte für das HIP-Backend. Im Entwicklertest auf Radeon RX 7800 XT mit Inkling 2 Mini UD-Q3_K_XL und Q8-KV-Cache steigt die Eingabeverarbeitung von 859 auf 967 Tokens/s, die Ausgabe von 54,4 auf 55,2 Tokens/s. Einzelne Matrixoperationen profitieren stärker, diese Werte sind aber kein Maß für die gesamte Antwortzeit.",
+      "source": "llama.cpp",
+      "url": "https://github.com/ggml-org/llama.cpp/pull/33149",
+      "category": "Entwicklertools",
+      "type": "Vorschau",
+      "tags": [
+        "llama.cpp",
+        "ROCm",
+        "FP8",
+        "NVFP4",
+        "Radeon RX 7800 XT",
+        "Inkling 2 Mini"
+      ],
+      "image": null
     }
   ]
 }
