@@ -1,6 +1,6 @@
 {
   "schemaVersion": 1,
-  "updatedAt": "2026-12-22",
+  "updatedAt": "2026-12-23",
   "articles": [
     {
       "id": "mistral-5",
@@ -1128,6 +1128,130 @@
         "Microsoft 365 Copilot",
         "Agent Builder",
         "Prompt Coach"
+      ],
+      "image": null
+    },
+    {
+      "id": "zyphra-zonos3-small",
+      "publishedAt": "2026-12-22",
+      "title": "Zyphra veröffentlicht ZONOS3-Small für Sprachsynthese, Transkription und Audioanalyse",
+      "summary": "Das Modell kombiniert drei Audioaufgaben in einem Mixture-of-Experts-Modell mit 61 Milliarden Parametern, davon 3,9 Milliarden aktiv pro Token. Die Gewichte stehen unter Apache 2.0 bereit; laut Modellkarte benötigt die NVFP4-Variante rund 40 GiB GPU-Speicher. Bei 8-Bit-Experten auf einer H100 meldet Zyphra 70 ms bis zum ersten Audiostück für einen einzelnen Stream mit bereits registrierter Stimme (95. Perzentil).",
+      "source": "Zyphra",
+      "url": "https://huggingface.co/Zyphra/ZONOS3-Small",
+      "category": "Modelle",
+      "type": "Release",
+      "tags": [
+        "ZONOS3-Small",
+        "TTS",
+        "ASR",
+        "Audio",
+        "MoE"
+      ],
+      "image": null
+    },
+    {
+      "id": "neuphonic-neutts-mini-1",
+      "publishedAt": "2026-12-22",
+      "title": "NeuTTS Mini 1 erzeugt Sprache lokal auf CPUs und Smartphones",
+      "summary": "Neuphonic veröffentlicht ein Sprachsynthesemodell mit rund 47 Millionen Parametern inklusive Audiodecoder, Streaming und Wortzeitmarken in neun Sprachen, darunter Deutsch. Der Anbieter misst auf 43 Android-Geräten bei kurzen englischen Sätzen im Median 47 ms bis zum ersten hörbaren Ton und 206 MB Spitzen-RAM; der Test nutzt einen früheren Decoder. Der rund 80 MB große Basisdownload erfordert die Zustimmung zur NeuTTS Open License 1.1.",
+      "source": "Neuphonic",
+      "url": "https://huggingface.co/neuphonic/neutts-mini-1",
+      "category": "Modelle",
+      "type": "Release",
+      "tags": [
+        "NeuTTS Mini 1",
+        "TTS",
+        "Android",
+        "CPU",
+        "Lokale Inferenz"
+      ],
+      "image": null
+    },
+    {
+      "id": "opencode-2-6-7-export-persistent",
+      "publishedAt": "2026-12-22",
+      "title": "OpenCode 2.6.7 exportiert Sitzungen als Markdown und erweitert Persistent Mode",
+      "summary": "Auf Desktop und Web lassen sich Sitzungsverläufe jetzt als Markdown oder JSON exportieren. Persistent Mode steht für weitere kompatible Modelle der Responses API zur Verfügung; lokale HTML-Dateien erhalten eine Vorschau im Dateipanel. Die zuvor im Entwicklungsbranch integrierten Decision-API-Routen für Azure und Vertex AI sind ebenfalls Teil dieses Releases.",
+      "source": "OpenCode",
+      "url": "https://github.com/anomalyco/opencode/releases/tag/v2.6.7",
+      "category": "Entwicklertools",
+      "type": "Update",
+      "tags": [
+        "OpenCode",
+        "Markdown",
+        "Persistent Mode",
+        "Decision Models"
+      ],
+      "image": null
+    },
+    {
+      "id": "llama-cpp-b13608-draft-memory-fit",
+      "publishedAt": "2026-12-22",
+      "title": "llama.cpp b13608 berücksichtigt DFlash-Draft-Modelle bei der automatischen VRAM-Aufteilung",
+      "summary": "Die Optionen --fit und --moe-cache-fit berechnen den Speicherbedarf von Ziel- und Draft-Modell nun gemeinsam und halten die Draft-Microbatch kleiner, wenn die automatische Anpassung sie sonst vergrößern würde. Ein Entwicklertest mit Qwen4-35B-A3B Q4_K_M auf RTX PRO 6000 Blackwell, begrenzt auf 16 GB Gerätespeicher, steigt bei 20 gemischten Prompts von 184 auf 226 Ausgabetokens/s gegenüber der ersten Teilkorrektur. Das ist ein Test dieser Konfiguration, keine allgemeine Leistungszusage.",
+      "source": "llama.cpp",
+      "url": "https://github.com/ggml-org/llama.cpp/pull/35189",
+      "category": "Entwicklertools",
+      "type": "Vorschau",
+      "tags": [
+        "llama.cpp",
+        "DFlash-2",
+        "Qwen4-35B-A3B",
+        "VRAM"
+      ],
+      "image": null
+    },
+    {
+      "id": "llama-cpp-b13636-fp8-kv-vulkan",
+      "publishedAt": "2026-12-22",
+      "title": "llama.cpp b13636 unterstützt FP8-KV-Cache in Vulkan Flash Attention",
+      "summary": "Der Vulkan-Pfad kann FP8-Schlüssel und -Werte für Flash Attention verarbeiten und nutzt auf geeigneter Hardware FP8-Matrixbeschleunigung. Im Entwicklertest steigt auf Radeon AI PRO R9700 die Eingabeverarbeitung von Llama 3.1 8B Q6_K bei 65.536 Kontexttokens von 1.294 auf 1.767 Tokens/s gegenüber F16-KV. Auf NVIDIA GB10 ist der Effekt beim getesteten Modell kleiner; die Messungen belegen keinen generellen Gewinn für alle Modelle.",
+      "source": "llama.cpp",
+      "url": "https://github.com/ggml-org/llama.cpp/pull/35377",
+      "category": "Entwicklertools",
+      "type": "Vorschau",
+      "tags": [
+        "llama.cpp",
+        "Vulkan",
+        "FP8",
+        "KV-Cache",
+        "Radeon AI PRO R9700",
+        "GB10"
+      ],
+      "image": null
+    },
+    {
+      "id": "llama-cpp-b13623-intel-b70-flash-attention",
+      "publishedAt": "2026-12-22",
+      "title": "llama.cpp b13623 beschleunigt Flash Attention auf Intel Arc Pro B70 unter Linux",
+      "summary": "Die Vulkan-Änderung vermeidet das Auslagern von Registerdaten in den Speicher und optimiert die generischen GPU-Kernels für Intel-Treiber ANV. Im Entwicklertest mit Qwen4-35B-A3B Q4_K_M und einem Kontext von 8.192 Tokens steigt die Verarbeitung einer 512-Token-Eingabe von 1.187 auf 1.703 Tokens/s, während die Ausgaberate nahe 66 Tokens/s bleibt. Gemessen wurde mit einer Entwicklungsfassung von Mesa.",
+      "source": "llama.cpp",
+      "url": "https://github.com/ggml-org/llama.cpp/pull/35083",
+      "category": "Entwicklertools",
+      "type": "Vorschau",
+      "tags": [
+        "llama.cpp",
+        "Intel Arc Pro B70",
+        "Vulkan",
+        "Qwen4-35B-A3B",
+        "Prefill"
+      ],
+      "image": null
+    },
+    {
+      "id": "youtube-i3x7ErmNEBU",
+      "publishedAt": "2026-12-22",
+      "title": "Alex Ziskind testet KI-gestützte Optimierung lokaler Inferenz auf AMD-Hardware",
+      "summary": "Laut Videobeschreibung erhält ein KI-Agent das Ziel, die Leistung von llama.cpp auf AMD-Hardware zu verdoppeln. Das Video behandelt Speicherengpässe, eine eigene Inferenz-Engine und GPU-Optimierungen. Ob und unter welchen Bedingungen das Ziel erreicht wurde, geht aus der Beschreibung allein nicht hervor.",
+      "source": "Alex Ziskind",
+      "url": "https://www.youtube.com/watch?v=i3x7ErmNEBU",
+      "category": "Hardware",
+      "type": "Video",
+      "tags": [
+        "AMD",
+        "llama.cpp",
+        "Inferenz-Engine",
+        "Coding-Agent"
       ],
       "image": null
     }
