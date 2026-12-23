@@ -1328,6 +1328,150 @@
         "Inkling 2 Mini"
       ],
       "image": null
+    },
+    {
+      "id": "hermes-rtx5080-five-model-coding-comparison",
+      "publishedAt": "2026-12-22",
+      "title": "Hermes auf RTX 5080: Mistral 5 Nano führt einen Vergleich von fünf lokalen Coding-Modellen an",
+      "summary": "Ein Nutzertest mit RTX 5080 (16 GB) und 128 GB RAM bewertet 35 Ergebnisse aus sieben Programmier- und 3D-Aufgaben mit Hermes. Mistral 5 Nano MXFP4 (Basalt 0.10.0) erreicht 89 von 100 Punkten in 3 h 58 min; Qwen4-35B-A3B erreicht 70,4 Punkte in 2 h 33 min. Die KI-Bewertung erfolgte ohne Modellnamen, aber mit je einem Versuch pro Aufgabe und unterschiedlichen Inferenz-Engines, Quantisierungen und Kontextgrößen.",
+      "source": "Local LLM Benchmark Arena",
+      "url": "https://github.com/redsoul1905/local-llm-benchmark-arena",
+      "category": "Hardware",
+      "type": "Vergleich",
+      "tags": [
+        "Hermes",
+        "RTX 5080",
+        "Mistral 5 Nano",
+        "Qwen4-35B-A3B",
+        "Muse Glimmer 1.5",
+        "Basalt",
+        "llama.cpp"
+      ],
+      "image": null
+    },
+    {
+      "id": "strata-0-2-40-deepseek-1214-setup",
+      "publishedAt": "2026-12-23",
+      "title": "Strata 0.2.40 korrigiert die lokale Einrichtung von DeepSeek V4.1 Flash 1214",
+      "summary": "Strata prüft nun, ob alle fünf Dateien der geteilten GGUF-Modelle IQ1_S, IQ1_M und IQ2_XXS vollständig vorliegen, und lädt passende Zusatzdateien. Auf Apple Silicon und Intel Arc wählt das Programm den vorgesehenen nativen Einrichtungsweg. Die kleinste angebotene Quantisierung belegt 96,7 GiB für die Modellteile; die Inferenz-Engine bleibt unverändert.",
+      "source": "Strata",
+      "url": "https://github.com/Niko1221/Strata/releases/tag/v0.2.40",
+      "category": "Entwicklertools",
+      "type": "Update",
+      "tags": [
+        "Strata",
+        "DeepSeek V4.1 Flash 1214",
+        "GGUF",
+        "Intel Arc",
+        "Apple Silicon"
+      ],
+      "image": null
+    },
+    {
+      "id": "llama-cpp-b13646-openvino-models-npu",
+      "publishedAt": "2026-12-23",
+      "title": "llama.cpp b13646 erweitert OpenVINO für gpt-oss-20b, Qwen und Intel-NPUs",
+      "summary": "Das OpenVINO-Backend kann die Experten von gpt-oss-20b auf der GPU berechnen und erweitert die Audio- und Bildverarbeitung. Für Qwen3.5 und Qwen3.6 nutzt es kompaktere rekurrente Zustände; auf NPUs ändern sich die Aufteilung der Eingabeverarbeitung und die Speicherverwaltung. Die Entwickler nennen für diese Änderungen keinen allgemeinen Geschwindigkeitsgewinn.",
+      "source": "llama.cpp",
+      "url": "https://github.com/ggml-org/llama.cpp/pull/35655",
+      "category": "Entwicklertools",
+      "type": "Update",
+      "tags": [
+        "llama.cpp",
+        "OpenVINO",
+        "gpt-oss-20b",
+        "Qwen3.5",
+        "Qwen3.6",
+        "Intel NPU"
+      ],
+      "image": null
+    },
+    {
+      "id": "mistral-discovery-mathematics-benchmarks",
+      "publishedAt": "2026-12-22",
+      "title": "Mistral Discovery veröffentlicht Vergleichswerte für Mistral 5 bei Mathematikaufgaben",
+      "summary": "Mistral meldet, dass Mistral 5 Flash alle sechs Aufgaben der Mathematik-Olympiade 2026 mit 42 Punkten löst und dabei laut eigener Berechnung weniger als 1 US-Dollar kostet. Flash und Nano lösen laut Mistral zudem je 11 von 12 Putnam-Aufgaben ohne Webzugriff oder Werkzeuge; die Bewertung erfolgte durch ein anderes KI-Modell. Das neue Forschungsteam arbeitet mit CNRS und Inria an einem offenen Mathematik-Datensatz, der noch nicht vorliegt.",
+      "source": "Mistral AI",
+      "url": "https://mistral.ai/news/mistral-discovery/",
+      "category": "Modelle",
+      "type": "Benchmark",
+      "tags": [
+        "Mistral 5 Flash",
+        "Mistral 5 Nano",
+        "Mistral Discovery",
+        "Mathematik"
+      ],
+      "image": null
+    },
+    {
+      "id": "llama-cpp-b13644-qualcomm-vulkan-timeout",
+      "publishedAt": "2026-12-23",
+      "title": "llama.cpp b13644 korrigiert GPU-Zeitüberschreitungen auf Qualcomm Adreno",
+      "summary": "Das Vulkan-Backend verteilt die Berechnungen bei Qualcomm-GPUs auf kleinere Arbeitspakete. Zuvor konnten Eingaben ab 128 Tokens laut Fehlerbericht auf Adreno 840 zum GPU-Reset führen und auf Snapdragon X1 hängen bleiben. Die Änderung zielt auf stabilere Inferenz; ein Geschwindigkeitsvergleich liegt nicht vor.",
+      "source": "llama.cpp",
+      "url": "https://github.com/ggml-org/llama.cpp/pull/35596",
+      "category": "Entwicklertools",
+      "type": "Update",
+      "tags": [
+        "llama.cpp",
+        "Vulkan",
+        "Qualcomm",
+        "Adreno",
+        "Snapdragon"
+      ],
+      "image": null
+    },
+    {
+      "id": "youtube-j0r60lS0BiU",
+      "publishedAt": "2026-12-23",
+      "title": "WorldofAI zeigt Claude Code mit mobiler Sprachsteuerung, Subagenten und Code-Reviews",
+      "summary": "Laut Videobeschreibung fasst der Kanal 40 Ankündigungen aus den vergangenen Monaten zusammen und zeigt Funktionen für Sprachkommunikation, Subagenten, Browserautomatisierung und Code-Reviews. Es handelt sich nicht um den Nachweis einer einzelnen neuen Veröffentlichung; die Beschreibung allein belegt nicht den Erfolg der gezeigten Aufgaben.",
+      "source": "WorldofAI",
+      "url": "https://www.youtube.com/watch?v=j0r60lS0BiU",
+      "category": "Entwicklertools",
+      "type": "Video",
+      "tags": [
+        "Claude Code",
+        "Subagenten",
+        "Sprachsteuerung"
+      ],
+      "image": null
+    },
+    {
+      "id": "youtube-KIadIqLawJs",
+      "publishedAt": "2026-12-23",
+      "title": "Kai vergleicht fünf Coding-Agenten mit Qwen4-35B-A3B",
+      "summary": "Laut Videobeschreibung vergleicht Kai Claude Code, Codex, Pi, OpenCode und Qwen Code anhand öffentlicher Benchmarks und Laufzeitangaben lokaler Nutzer. Der Beitrag diskutiert, wie Kontextverarbeitung und Prompt-Caching die Dauer einer Aufgabe verändern. Die angegebenen Laufzeiten sind aus der Beschreibung allein nicht als direkt gemessener Vergleich belegbar.",
+      "source": "Kai Explains",
+      "url": "https://www.youtube.com/watch?v=KIadIqLawJs",
+      "category": "Entwicklertools",
+      "type": "Video",
+      "tags": [
+        "Qwen4-35B-A3B",
+        "Claude Code",
+        "Codex",
+        "Pi",
+        "OpenCode",
+        "Qwen Code"
+      ],
+      "image": null
+    },
+    {
+      "id": "youtube-Xmwzp6xVEcI",
+      "publishedAt": "2026-12-23",
+      "title": "Kai untersucht Sicherheitsrisiken autonomer KI-Agenten am Beispiel Decepticon",
+      "summary": "Laut Videobeschreibung betrachtet Kai die Risiken von autonomem Handeln bei KI-gestützten Sicherheitstests, insbesondere menschliche Freigaben, Kostenkontrolle und die Begrenzung des erlaubten Aufgabenbereichs. Der Beitrag ordnet Schutzmaßnahmen und die Aussagekraft eines Benchmarks ein; eine unabhängige Sicherheitsprüfung liegt anhand der Beschreibung nicht vor.",
+      "source": "Kai Explains",
+      "url": "https://www.youtube.com/watch?v=Xmwzp6xVEcI",
+      "category": "Anwendungen",
+      "type": "Video",
+      "tags": [
+        "Decepticon AI",
+        "KI-Agenten",
+        "IT-Sicherheit",
+        "Risikokontrolle"
+      ],
+      "image": null
     }
   ]
 }
