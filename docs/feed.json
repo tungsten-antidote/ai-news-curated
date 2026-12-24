@@ -1,6 +1,6 @@
 {
   "schemaVersion": 1,
-  "updatedAt": "2026-12-23",
+  "updatedAt": "2026-12-24",
   "articles": [
     {
       "id": "mistral-5",
@@ -1470,6 +1470,97 @@
         "KI-Agenten",
         "IT-Sicherheit",
         "Risikokontrolle"
+      ],
+      "image": null
+    },
+    {
+      "id": "sensenova-decision-4b",
+      "publishedAt": "2026-12-23",
+      "title": "SenseTime veröffentlicht SenseNova-Decision-4B für Entscheidungen mit Text, Bild und Video",
+      "summary": "Das 4B-Modell liefert Auswahlwahrscheinlichkeiten, Bewertungen sowie Objektpositionen und Zeitintervalle, ohne einen Antworttext zu generieren. Die BF16-Gewichte und der Python-Code stehen unter Apache 2.0 bereit; für die am 24.12. veröffentlichte Q8-GGUF-Version erwartet der Hersteller etwas mehr als 6 GB VRAM. SenseTime meldet 79,02 Punkte im Vision-Teil und 75,80 im Text-Teil des Decision Index; die primär unterstützten Sprachen sind Englisch und Chinesisch.",
+      "source": "SenseTime",
+      "url": "https://huggingface.co/sensenova/SenseNova-Decision-4B",
+      "category": "Modelle",
+      "type": "Release",
+      "tags": [
+        "Decision Models",
+        "SenseNova-Decision-4B",
+        "Qwen3.5",
+        "Tool-Routing",
+        "GGUF"
+      ],
+      "image": null
+    },
+    {
+      "id": "nemotron-labs-dory2-4b",
+      "publishedAt": "2026-12-22",
+      "title": "NVIDIA veröffentlicht Dory 2.0 4B mit einstellbarer Anzahl von internen Schleifen",
+      "summary": "Dory 2.0 wiederholt einen Block aus 24 Schichten pro Token bis zu viermal, ohne zusätzliche Modellgewichte. NVIDIA meldet beim Wechsel von einer auf vier Schleifen einen Anstieg von 47,1 auf 65,5 im SWE-bench Verified sowie über 13 Benchmarks hinweg 44 % weniger Ausgabetokens im geometrischen Mittel. BF16, NVFP4 und GGUF stehen bereit; vLLM und llama.cpp benötigen laut Modellkarte noch spezielle Entwicklungsstände.",
+      "source": "NVIDIA",
+      "url": "https://research.nvidia.com/labs/nemotron/dory2.0/",
+      "category": "Modelle",
+      "type": "Release",
+      "tags": [
+        "Nemotron",
+        "Dory2.0",
+        "Looped Models",
+        "Gated DeltaProduct",
+        "GGUF"
+      ],
+      "image": null
+    },
+    {
+      "id": "glm-5-4-weights-release",
+      "publishedAt": "2026-12-23",
+      "title": "Z.ai stellt die Gewichte von GLM-5.4 mit Loop Transformer bereit",
+      "summary": "Das multimodale MoE-Modell mit insgesamt 754 Milliarden Parametern führt 28 seiner Schichten zweimal pro Token aus und unterstützt laut vLLM einen Kontext bis zu einer Million Tokens. Die MXFP8-Dateien umfassen rund 780 GB, sodass diese Version auf Server-Hardware zielt. Z.ai nennt SGLang, vLLM, TokenSpeed und Transformers als Inferenz-Frameworks; die Gewichte stehen unter einer eigenen GLM-5.4-Lizenz bereit.",
+      "source": "Z.ai",
+      "url": "https://huggingface.co/zai-org/GLM-5.4",
+      "category": "Modelle",
+      "type": "Release",
+      "tags": [
+        "GLM-5.4",
+        "Loop Transformer",
+        "MXFP8",
+        "MoE",
+        "vLLM"
+      ],
+      "image": null
+    },
+    {
+      "id": "loyal-puli-30b-ternary",
+      "publishedAt": "2026-12-22",
+      "title": "Loyal Puli 30B komprimiert Muse Glimmer 1.5 auf 6,9 GB mit ternären Gewichten",
+      "summary": "Loyal Puli 30B speichert die meisten Gewichte als −1, 0 oder +1 und bietet gepackte Inferenz auf Apple Silicon und CUDA, aber noch kein GGUF für llama.cpp. Auf einem M5 Max mit 128 GB meldet der Entwickler bei 300 Ausgabetokens 45 Tokens/s ohne und 66 mit DFlash-2; nach einer 6.000-Token-Eingabe sinken die Werte auf 27 bzw. 21. Der erste Checkpoint ist noch im Training und liegt in acht öffentlichen Tests unter dem BF16-Ausgangsmodell; es gilt eine eigene Lizenz.",
+      "source": "Loyal AI",
+      "url": "https://huggingface.co/LoyalAI/Loyal-Puli-30B",
+      "category": "Modelle",
+      "type": "Release",
+      "tags": [
+        "Loyal Puli 30B",
+        "Muse Glimmer 1.5",
+        "Ternäre Gewichte",
+        "DFlash-2",
+        "MLX",
+        "CUDA"
+      ],
+      "image": null
+    },
+    {
+      "id": "dory2-m5pro-community-gguf",
+      "publishedAt": "2026-12-23",
+      "title": "Dory 2.0 4B im M5-Pro-Test: Mehr Schleifen benötigen mehr Speicher und Rechenzeit",
+      "summary": "Ein Entwickler veröffentlicht zwei GGUF-Quantisierungen von Dory 2.0 mit 2,7 und 3,0 GB Dateigröße. Auf einem M5 Pro mit 48 GB meldet er für die kleinere Variante bei einer statt vier Schleifen 80 statt 34 Ausgabetokens/s und bei einem eingerichteten 32K-Kontext 3,61 statt 4,85 GB GPU-Speicher. Kleine Qualitätstests mit zwei Schleifen zeigen keine belastbare Rangfolge gegenüber Standardquantisierungen; erforderlich ist ein besonderer llama.cpp-Build.",
+      "source": "Hugging Face (Community-Quantisierung)",
+      "url": "https://huggingface.co/Me-Daniel/NVIDIA-Nemotron-Labs-Dory2.0-4B-GGUF",
+      "category": "Hardware",
+      "type": "Praxistest",
+      "tags": [
+        "Dory2.0",
+        "M5 Pro",
+        "GGUF",
+        "llama.cpp",
+        "Quantisierung"
       ],
       "image": null
     }
