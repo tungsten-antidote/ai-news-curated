@@ -59,3 +59,8 @@
 .feed-tabs button{min-height:44px;padding:6px 12px;border:1px solid transparent;border-radius:7px;background:transparent;color:var(--muted);font-weight:650}
 .feed-tabs button[aria-selected=true]{border-color:var(--accent);background:var(--accentSoft);color:var(--accent)}
 .feed-tabs button:hover{border-color:var(--accent)}
+
+/* Keep the compact tab bar reachable throughout the feed. */
+.feed-tabs{position:sticky;top:0;z-index:4;box-shadow:var(--shadow)}
+#news{scroll-margin-top:66px}
+@media(max-width:680px){.feed-tabs{max-width:none;margin-top:6px;margin-bottom:8px}}

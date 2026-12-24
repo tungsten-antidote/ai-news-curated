@@ -24,12 +24,18 @@ function viewArticles(){return state.articles.filter(a=>isYouTube(a)===(state.vi
 const feedTabs=['tab-web','tab-youtube'].map($);
 function switchView(index){
   if(state.view===(index===1?'youtube':'web'))return;
+  const tabs=$('feed-tabs');
+  const pinned=tabs.getBoundingClientRect().top<=1;
   state.view=index===1?'youtube':'web';
   feedTabs.forEach((tab,i)=>{tab.setAttribute('aria-selected',String(index===i));tab.tabIndex=index===i?0:-1});
   $('feed-panel').setAttribute('aria-labelledby',feedTabs[index].id);
   if(!viewArticles().some(a=>a.category===state.category))state.category='';
   if(!viewArticles().some(a=>a.publishedAt.startsWith(state.month)))state.month='';
   renderCategories();renderArchive();render();
+  if(pinned){
+    const panelTop=$('feed-panel').getBoundingClientRect().top+window.scrollY;
+    window.scrollTo({top:Math.max(0,panelTop-tabs.offsetHeight-8),behavior:'instant'});
+  }
 }
 feedTabs.forEach((tab,i)=>{
   tab.addEventListener('click',()=>switchView(i));
