@@ -8,8 +8,8 @@
   <title>AI News Curated</title>
   <link rel="manifest" href="./manifest.webmanifest">
   <link rel="icon" type="image/svg+xml" href="./icon-192.svg">
-  <link rel="stylesheet" href="./style.css?v=4">
-  <script defer src="./app.js?v=4"></script>
+  <link rel="stylesheet" href="./style.css?v=5">
+  <script defer src="./app.js?v=5"></script>
 </head>
 <body>
   <a class="skip" href="#news">Zum Nachrichtenfeed</a>
@@ -30,17 +30,18 @@
     </div>
     <div id="feed-panel" role="tabpanel" aria-labelledby="tab-web">
     <section class="controls" aria-label="Nachrichten filtern">
+      <div class="archive-bar"><label class="select-wrap"><span>Zeitraum</span><select id="archive" aria-label="Zeitraum auswählen"><option value="">Aktueller Feed</option></select></label><span id="archive-info" class="archive-info" role="status"></span></div>
       <details id="filter-panel" class="filter-panel">
         <summary><span class="filter-title">Suchen &amp; filtern</span><span id="filter-state" class="filter-state"></span></summary>
         <div class="filter-content"><div class="search-row">
         <label class="search-wrap"><span aria-hidden="true" class="search-icon">⌕</span><input id="search" type="search" placeholder="Nachrichten durchsuchen…" aria-label="Nachrichten durchsuchen" autocomplete="off"></label>
-        <label class="select-wrap"><span>Archiv</span><select id="archive" aria-label="Monat auswählen"><option value="">Alle Monate</option></select></label>
         <label class="select-wrap"><span>Sortierung</span><select id="sort" aria-label="Sortierreihenfolge"><option value="desc">Neueste zuerst</option><option value="asc">Älteste zuerst</option></select></label>
       </div>
       <div id="categories" class="categories" aria-label="Themenfilter"></div></div>
       </details>
       <div class="results-bar"><p id="count" role="status" aria-live="polite">Nachrichten werden geladen…</p><button id="reset" type="button" class="text-button" hidden>Filter zurücksetzen</button></div>
     </section>
+    <p id="archive-warning" class="offline-notice" role="status" hidden></p>
     <p id="offline" class="offline-notice" role="status" hidden>Offline: Du siehst den zuletzt gespeicherten Feed.</p>
     <section id="news" aria-label="Nachrichtenfeed" tabindex="-1"><p class="empty">Feed wird geladen…</p></section>
     </div>

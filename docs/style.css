@@ -64,3 +64,6 @@
 .feed-tabs{position:sticky;top:0;z-index:4;box-shadow:var(--shadow)}
 #news{scroll-margin-top:66px}
 @media(max-width:680px){.feed-tabs{max-width:none;margin-top:6px;margin-bottom:8px}}
+
+/* Monatsarchiv */
+.archive-bar{display:flex;align-items:center;gap:12px;margin:0 0 8px;min-height:36px;flex-wrap:wrap}.archive-bar .select-wrap{flex:0 1 auto}.archive-bar select{max-width:none;min-width:145px}.archive-info{color:var(--muted);font-size:12px}.archive-bar .select-wrap select{width:auto}.archive-bar .select-wrap{flex-direction:row;align-items:center}@media(max-width:680px){.archive-bar{gap:7px;margin-bottom:6px}.archive-bar select{min-height:34px}.archive-info{font-size:11px}}

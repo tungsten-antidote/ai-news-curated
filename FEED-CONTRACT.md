@@ -1,14 +1,18 @@
-# Feed contract v1
+# Feed contract v1 + monthly archive
 
-The public site renders `docs/feed.json`. This file is the only content source for the web frontend. Do not edit the HTML/CSS/JS when publishing news.
+The public site renders `docs/feed.json`. The active feed is limited to 100 articles (Web and YouTube combined). The monthly archive is stored under `docs/archive/`. Do not edit the HTML/CSS/JS when publishing news.
 
 ## Publication procedure
 
-1. Read the current `docs/feed.json` before editing, retain all existing items unless explicitly corrected, and deduplicate by stable ID and canonical original URL.
+1. Read the current `docs/feed.json` before editing, read `docs/archive/index.json` and every listed monthly file; retain all existing items across active and archived data unless explicitly corrected, and deduplicate globally by stable ID and canonical original URL (YouTube video ID).
 2. Append only explicitly approved, public information. No private inputs, personal rankings, notes, credentials, full third-party articles, or transcripts.
 3. Check title, accurate short summary, date, and source URL against accessible sources. Identify uncertainty in the summary instead of speculating.
-4. Set `updatedAt` to the publication date (YYYY-MM-DD) and commit the validated JSON file. Re-read it after commit.
-5. The frontend sorts and filters by publication date, category, source, tags, and text; no regeneration of HTML is needed.
+4. Combine the active feed and approved new items. Keep the 100 newest by `publishedAt` (ascending date, existing order then append order breaks ties; last 100 remain active). Move older items unchanged to their publication month. Preserve all existing archived entries and their IDs. Set `updatedAt` to the publication date (YYYY-MM-DD); commit the active feed, changed monthly files, and index atomically. Re-read and validate them after commit. Never delete or overwrite an existing article.
+5. The frontend defaults to the active feed. Selecting a month merges its active and archived articles, scoped to Web or YouTube; search and topic filters apply within the selected period. No regeneration of HTML is needed.
+
+## Archive
+
+`docs/archive/index.json`: `{"schemaVersion":1,"months":["2026-12"]}` (unique YYYY-MM strings, newest first; empty list until needed). `docs/archive/YYYY-MM.json` uses the same article schema as the active feed; all its articles must belong to that month. Do not change already stored article objects or create copies across files. The archive index lists every nonempty monthly file. Verify that each ID and canonical URL occurs once across the union, with no missing articles, before updating main. If a read, validation, or branch-head check fails, leave published files unchanged and retry safely.
 
 ## Structure
 
