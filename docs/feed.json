@@ -1,529 +1,7 @@
 {
   "schemaVersion": 1,
-  "updatedAt": "2026-12-24",
+  "updatedAt": "2026-12-26",
   "articles": [
-    {
-      "id": "mistral-5",
-      "publishedAt": "2026-12-17",
-      "title": "Mistral veröffentlicht Mistral 5 Nano und Flash mit verfügbaren Gewichten",
-      "summary": "Mistral bietet beide Modelle als Vorschau per API und mit herunterladbaren Gewichten an. Nano hat 95 Milliarden Parameter, davon 7 Milliarden aktiv; Flash hat 422 Milliarden, davon 24 Milliarden aktiv. Für beide gilt eine modifizierte MIT-Lizenz.",
-      "source": "Mistral",
-      "url": "https://mistral.ai/news/mistral-5/",
-      "category": "Modelle",
-      "type": "Release",
-      "tags": [
-        "Mistral",
-        "Open Weights",
-        "LLM"
-      ],
-      "image": null
-    },
-    {
-      "id": "opencode-desktop-2-6",
-      "publishedAt": "2026-12-17",
-      "title": "OpenCode Desktop 2.6.0 wechselt von Electron zu Rune",
-      "summary": "OpenCode stellt die Desktop-App und die eingebettete Weboberfläche auf die Rust-basierte Laufzeit Rune um. Bestehende GUI-Plug-ins müssen für die neue Laufzeit angepasst werden.",
-      "source": "OpenCode",
-      "url": "https://github.com/anomalyco/opencode/releases/tag/v2.6.0",
-      "category": "Entwicklertools",
-      "type": "Update",
-      "tags": [
-        "OpenCode",
-        "Rust",
-        "Rune"
-      ],
-      "image": null
-    },
-    {
-      "id": "gemini-live-duplex",
-      "publishedAt": "2026-12-16",
-      "title": "Google stellt Gemini Live 1 und Gemini Live Duplex 1 vor",
-      "summary": "Gemini Live Duplex 1 kann in einem Echtzeitgespräch gleichzeitig zuhören, sprechen und Video verarbeiten. Das Modell ist vor allem für Englisch optimiert. Das breiter mehrsprachige Gemini Live 1 ist auch in der mobilen Gemini-App verfügbar.",
-      "source": "Google",
-      "url": "https://blog.google/innovation-and-ai/models-and-research/gemini-models/gemini-live-duplex-1/",
-      "category": "Modelle",
-      "type": "Release",
-      "tags": [
-        "Google",
-        "Gemini",
-        "Voice",
-        "Multimodal"
-      ],
-      "image": null
-    },
-    {
-      "id": "nemotron-decision-8b",
-      "publishedAt": "2026-12-15",
-      "title": "NVIDIA veröffentlicht Nemotron 3.5 Decision 8B für Auswahlentscheidungen",
-      "summary": "Das Modell vergibt Wahrscheinlichkeiten für vorgegebene Antwortoptionen, statt Freitext zu erzeugen. Es bietet einen schnellen Modus für mehrere Fragen zum gleichen Kontext und einen genaueren Modus, der Kontext und Frage gemeinsam auswertet.",
-      "source": "NVIDIA",
-      "url": "https://developer.nvidia.com/blog/nvidia-nemotron-3-5-decision-brings-fast-accurate-decisions-to-ai-agents/",
-      "category": "Modelle",
-      "type": "Release",
-      "tags": [
-        "NVIDIA",
-        "Nemotron",
-        "Agenten"
-      ],
-      "image": null
-    },
-    {
-      "id": "deepseek-v4-1-flash-1214",
-      "publishedAt": "2026-12-14",
-      "title": "DeepSeek aktualisiert V4.1 Flash auf den Checkpoint 1214",
-      "summary": "DeepSeek-V4.1-Flash-1214 ist im Web, in der App und per API verfügbar; die Gewichte stehen unter MIT-Lizenz. DeepSeek berichtet, dass parallele Werkzeugaufrufe die Gesamtdauer bestimmter Aufgaben bei vergleichbarer Antwortlänge verkürzen.",
-      "source": "DeepSeek",
-      "url": "https://api-docs.deepseek.com/news/news261214/",
-      "category": "Modelle",
-      "type": "Update",
-      "tags": [
-        "DeepSeek",
-        "Open Weights",
-        "Tool Calling"
-      ],
-      "image": null
-    },
-    {
-      "id": "youtube-q8Hdh2QSkiU",
-      "publishedAt": "2026-12-18",
-      "title": "Lenovo AI Host P7: Was die 80 GB für lokale KI bedeuten",
-      "summary": "Kai erklärt, warum sich die 80 GB des Mini-PCs nicht wie ein gemeinsamer Speicher nutzen lassen: 32 GB sitzen am CIX P1, 48 GB an der Houmo M50. Zur Einordnung zieht er Messungen des ähnlich aufgebauten Tiiny Pocket heran, keine eigenen Messungen des Lenovo-Geräts.",
-      "source": "Kai",
-      "url": "https://www.youtube.com/watch?v=q8Hdh2QSkiU",
-      "category": "Hardware",
-      "type": "Video",
-      "tags": [
-        "Lenovo AI Host P7",
-        "Houmo M50",
-        "Lokale Inferenz"
-      ],
-      "image": null
-    },
-    {
-      "id": "youtube-Q9-Jvsr2iJk",
-      "publishedAt": "2026-12-18",
-      "title": "SmolSwarm-9B: Trainierte Agententeams auf einer GPU",
-      "summary": "Sam Witteveen erklärt, wie Hugging Face SmolSwarm-9B auf Zusammenarbeit trainiert. Er ordnet einen Versuch ein, in dem vier trainierte Agenten besser abschnitten als 16 untrainierte, und bespricht die lokale Ausführung auf einer GPU.",
-      "source": "Sam Witteveen",
-      "url": "https://www.youtube.com/watch?v=Q9-Jvsr2iJk",
-      "category": "Modelle",
-      "type": "Video",
-      "tags": [
-        "SmolSwarm-9B",
-        "Hugging Face",
-        "Agenten"
-      ],
-      "image": null
-    },
-    {
-      "id": "youtube-HSxOa5A0Fds",
-      "publishedAt": "2026-12-15",
-      "title": "Fünf Beispiele für wiederverwendbare Skills in Microsoft 365 Copilot",
-      "summary": "Das Tutorial zeigt, wie sich wiederkehrende Aufgaben als Skills in Copilot Chat und Cowork abbilden lassen. Beispiele sind ein Wochenbericht, eine Abweichungsanalyse in Excel, eine Entscheidungsvorlage in PowerPoint und die Vorbereitung und Nachbereitung von Meetings.",
-      "source": "M365 Copilot Connection",
-      "url": "https://www.youtube.com/watch?v=HSxOa5A0Fds",
-      "category": "Anwendungen",
-      "type": "Video",
-      "tags": [
-        "Microsoft 365 Copilot",
-        "Copilot Skills",
-        "Cowork"
-      ],
-      "image": null
-    },
-    {
-      "id": "youtube--bL153t2U1M",
-      "publishedAt": "2026-12-16",
-      "title": "Echtzeit-Avatar mit Gemini 4 Live und LiveKit",
-      "summary": "Das von LiveKit unterstützte Tutorial zeigt einen Avatar, der auf Kamerabilder und Sprache reagiert und Bewegungen nachahmt. Der Kanal erläutert die Architektur, die Steuerung des Avatars und die Bereitstellung des Agenten.",
-      "source": "Prompt Engineering",
-      "url": "https://www.youtube.com/watch?v=-bL153t2U1M",
-      "category": "Entwicklertools",
-      "type": "Video",
-      "tags": [
-        "Gemini 4 Live",
-        "LiveKit",
-        "Echtzeit-Avatar"
-      ],
-      "image": null
-    },
-    {
-      "id": "youtube-e04DVI2iDjQ",
-      "publishedAt": "2026-12-18",
-      "title": "KI-Rundschau zu Mistral 5 und Spekulationen über Gemini und GPT",
-      "summary": "WorldofAI bespricht die veröffentlichten Mistral-5-Modelle Nano und Flash. Die Folge greift daneben Spekulationen über Gemini 4.5 Neon und GPT-6.3 Luna auf; sie sind hier keine bestätigten Releases.",
-      "source": "WorldofAI",
-      "url": "https://www.youtube.com/watch?v=e04DVI2iDjQ",
-      "category": "Modelle",
-      "type": "Video",
-      "tags": [
-        "Mistral 5",
-        "Gemini",
-        "GPT"
-      ],
-      "image": null
-    },
-    {
-      "id": "youtube-6W3FUlPMqfw",
-      "publishedAt": "2026-12-13",
-      "title": "Lokale KI messen: Zeit bis zur richtigen Antwort statt Tokens pro Sekunde",
-      "summary": "Alex Ziskind vergleicht auf einem Mac Studio mit M5 Ultra zwei Varianten desselben Modells. Bei Mathematik- und Programmieraufgaben schaut er darauf, wie lange es bis zur richtigen Antwort dauert, statt nur die Ausgabegeschwindigkeit zu messen.",
-      "source": "Alex Ziskind",
-      "url": "https://www.youtube.com/watch?v=6W3FUlPMqfw",
-      "category": "Hardware",
-      "type": "Video",
-      "tags": [
-        "Apple M5 Ultra",
-        "Lokale Inferenz",
-        "Benchmark"
-      ],
-      "image": null
-    },
-    {
-      "id": "youtube-StqeCi879GQ",
-      "publishedAt": "2026-12-16",
-      "title": "Hermes Mobile einrichten und mit einem Hermes-Gateway verbinden",
-      "summary": "Wanderloots zeigt zwei Verbindungswege für die offizielle Hermes-Mobile-App. Das Tutorial erklärt den Zugriff auf Agenten und Chats über das Gateway sowie die Einstellungen für Benachrichtigungen.",
-      "source": "Wanderloots",
-      "url": "https://www.youtube.com/watch?v=StqeCi879GQ",
-      "category": "Anwendungen",
-      "type": "Video",
-      "tags": [
-        "Hermes Agent",
-        "Hermes Mobile",
-        "Gateway"
-      ],
-      "image": null
-    },
-    {
-      "id": "gemini-helium",
-      "publishedAt": "2026-12-18",
-      "title": "Google veröffentlicht Gemini Helium für häufige Agenten- und API-Aufrufe",
-      "summary": "Google führt Gemini Helium als schnelleres Modell für Aufgaben mit vielen Aufrufen ein. Der Rollout umfasst unter anderem die Gemini API, AI Studio und Antigravity. Die API hat ein Kontextfenster von einer Million Tokens und kostet 1,50 US-Dollar je Million Eingabe- und 7,50 US-Dollar je Million Ausgabetokens.",
-      "source": "Google",
-      "url": "https://blog.google/innovation-and-ai/models-and-research/gemini-models/introducing-gemini-helium/",
-      "category": "Modelle",
-      "type": "Release",
-      "tags": [
-        "Gemini Helium",
-        "Antigravity",
-        "Agenten"
-      ],
-      "image": null
-    },
-    {
-      "id": "gpt-live-1-2",
-      "publishedAt": "2026-12-18",
-      "title": "OpenAI veröffentlicht GPT-Live-1.2 mit gleichzeitigem Zuhören, Sprechen und Sehen",
-      "summary": "GPT-Live-1.2 kann während eines laufenden Gesprächs Live-Bilder verarbeiten, zuhören und sprechen. Live-Video ist über die OpenAI API verfügbar; in ChatGPT erhalten Plus, Pro, Business und Enterprise das Modell mit Live-Video und Bildschirmfreigabe auf iOS und Android. Free und Go nutzen standardmäßig GPT-Live-1.2 Quip.",
-      "source": "OpenAI",
-      "url": "https://openai.com/index/introducing-gpt-live-1-2/",
-      "category": "Modelle",
-      "type": "Release",
-      "tags": [
-        "GPT-Live-1.2",
-        "Voice",
-        "Multimodal"
-      ],
-      "image": null
-    },
-    {
-      "id": "perplexity-hydra-1-flash",
-      "publishedAt": "2026-12-16",
-      "title": "Perplexity veröffentlicht Hydra 1 Flash für Einzel- und Teamrecherche",
-      "summary": "Hydra 1 Flash baut auf GLM-5.3-Flash auf und wurde mit asynchronem Reinforcement Learning für Webrecherche trainiert. Perplexity stellt die Gewichte des 321-Milliarden-Parameter-Modells und die Software zur Agentenkoordination bereit. In zwei separaten Vals-AI-Tests war auch der Einzelagent genauer und günstiger als das Basismodell.",
-      "source": "Perplexity",
-      "url": "https://huggingface.co/perplexity-ai/hydra-1-flash",
-      "category": "Modelle",
-      "type": "Release",
-      "tags": [
-        "Hydra 1 Flash",
-        "Open Weights",
-        "Agenten"
-      ],
-      "image": null
-    },
-    {
-      "id": "youtube-T-I-0FJLRnE",
-      "publishedAt": "2026-12-18",
-      "title": "Lokale KI: Ein Mac Studio mit 512 GB gegen zwei mit je 256 GB",
-      "summary": "Alex Ziskind vergleicht einen Mac Studio mit M5 Ultra und 512 GB gemeinsamem Speicher mit zwei M5-Ultra-Rechnern mit je 256 GB. Das Video untersucht, warum dieselbe Gesamtspeichermenge in einem Rechner und in einem Verbund unterschiedliche Ergebnisse liefern kann.",
-      "source": "Alex Ziskind",
-      "url": "https://www.youtube.com/watch?v=T-I-0FJLRnE",
-      "category": "Hardware",
-      "type": "Video",
-      "tags": [
-        "Apple M5 Ultra",
-        "Lokale Inferenz",
-        "Cluster"
-      ],
-      "image": null
-    },
-    {
-      "id": "meta-muse-glimmer-1-5",
-      "publishedAt": "2026-12-18",
-      "title": "Meta veröffentlicht Muse Glimmer 1.5 mit offenen 30B-Gewichten",
-      "summary": "Das multimodale Modell für Coding und Agenten nimmt neben Text auch Bilder und Videos an. Meta veröffentlicht unter Apache 2.0 unquantisierte Gewichte sowie INT4- und NVFP4-Varianten und stellt mit muse-inference eine Laufzeit für lokale Hardware bereit.",
-      "source": "Meta AI",
-      "url": "https://research.meta.ai/blog/muse-glimmer-1-5",
-      "category": "Modelle",
-      "type": "Release",
-      "tags": [
-        "Muse Glimmer",
-        "Open Weights",
-        "Lokale Inferenz"
-      ],
-      "image": null
-    },
-    {
-      "id": "prime-intellect-4",
-      "publishedAt": "2026-12-18",
-      "title": "Prime Intellect veröffentlicht INTELLECT-4 für längere Agentenaufgaben",
-      "summary": "Das auf DeepSeek-V4-Flash-Base aufbauende Modell hat 284 Milliarden Parameter, davon 13 Milliarden aktiv. Es wurde für Prime Agent nachtrainiert, wo es Zwischenergebnisse in einer laufenden Python-Sitzung verarbeitet und den Kontext bei längeren Aufgaben verdichtet. Die Gewichte stehen unter MIT-Lizenz bereit.",
-      "source": "Prime Intellect",
-      "url": "https://www.primeintellect.ai/blog/intellect-4",
-      "category": "Modelle",
-      "type": "Release",
-      "tags": [
-        "INTELLECT-4",
-        "DeepSeek",
-        "Agenten",
-        "Open Weights"
-      ],
-      "image": null
-    },
-    {
-      "id": "inkling-interaction-preview",
-      "publishedAt": "2026-12-17",
-      "title": "Thinking Machines zeigt Inkling Interaction mit parallelen Werkzeugaufrufen",
-      "summary": "Das Sprach- und Videomodell kann in separaten Zweigen Werkzeuge aufrufen, während das eigentliche Gespräch weiterläuft. Zum Start ist der Playground auf volljährige Personen in den USA mit verifizierter Zahlungsmethode beschränkt; die API ist eine Vorschau für ausgewählte Partner.",
-      "source": "Thinking Machines Lab",
-      "url": "https://thinkingmachines.ai/news/inkling-interaction/",
-      "category": "Modelle",
-      "type": "Vorschau",
-      "tags": [
-        "Inkling",
-        "Echtzeit",
-        "Voice AI",
-        "Tool Calling"
-      ],
-      "image": null
-    },
-    {
-      "id": "databricks-decisions-api-ga",
-      "publishedAt": "2026-12-17",
-      "title": "Databricks gibt die Decisions API für Klassifikation und Routing frei",
-      "summary": "Die API ist allgemein verfügbar und unterstützt jetzt multimodale Eingaben. Sie ist auf Einstufungen, Bewertungen und die Auswahl nachgelagerter Modelle ausgelegt. Die Median-Latenz von 70 Millisekunden stammt aus einem Databricks-Benchmark und ist keine allgemeine Laufzeitgarantie.",
-      "source": "Databricks",
-      "url": "https://www.databricks.com/blog/databricks-decisions-api-now-generally-available-28x-faster-and-10x-cheaper-frontier-llms",
-      "category": "Entwicklertools",
-      "type": "Release",
-      "tags": [
-        "Decision Models",
-        "Routing",
-        "Databricks"
-      ],
-      "image": null
-    },
-    {
-      "id": "ai2-molmoweb2-2b",
-      "publishedAt": "2026-12-16",
-      "title": "Ai2 ergänzt MolmoWeb 2 um ein lokal nutzbares 2B-Modell",
-      "summary": "Ai2 veröffentlicht Gewichte für die kleinste Variante seines visuellen Browser-Agenten. Laut Ai2 genügen 8 GB GPU-Speicher; die Chrome-Erweiterung kann das Modell etwa für Recherchen oder Vergleiche über mehrere Websites einsetzen.",
-      "source": "Ai2",
-      "url": "https://allenai.org/blog/molmoweb2",
-      "category": "Modelle",
-      "type": "Update",
-      "tags": [
-        "MolmoWeb",
-        "Open Weights",
-        "Lokale Inferenz"
-      ],
-      "image": null
-    },
-    {
-      "id": "youtube-Dy-Jf_v8HFU",
-      "publishedAt": "2026-12-19",
-      "title": "MiniMax MFlashKV: Was SSDs beim Speichern des KI-Kontexts leisten",
-      "summary": "Kai geht anhand der veröffentlichten Messungen darauf ein, wann ein gemeinsamer SSD-Speicher für den KV-Cache helfen kann. Er unterscheidet den Nutzen vermiedener Neuberechnungen von der Behauptung, SSDs seien grundsätzlich schneller als RAM.",
-      "source": "Kai",
-      "url": "https://www.youtube.com/watch?v=Dy-Jf_v8HFU",
-      "category": "Hardware",
-      "type": "Video",
-      "tags": [
-        "MiniMax",
-        "MFlashKV",
-        "KV-Cache",
-        "SSD"
-      ],
-      "image": null
-    },
-    {
-      "id": "youtube-Q6La0SRb0uA",
-      "publishedAt": "2026-12-19",
-      "title": "Muse Glimmer 1.5 im Vergleich mit Qwen 4 und Inkling 2 Mini",
-      "summary": "Sam Witteveen ordnet Metas neues Open-Weights-Modell ein und stellt dessen Ergebnisse denen von Qwen4-35B und Inkling 2 Mini gegenüber. Thema ist, wie sich Glimmer 1.5 gegenüber anderen Modellen ähnlicher Größe schlägt.",
-      "source": "Sam Witteveen",
-      "url": "https://www.youtube.com/watch?v=Q6La0SRb0uA",
-      "category": "Modelle",
-      "type": "Video",
-      "tags": [
-        "Muse Glimmer",
-        "Qwen",
-        "Inkling"
-      ],
-      "image": null
-    },
-    {
-      "id": "youtube-Ci2hisqi5wE",
-      "publishedAt": "2026-12-19",
-      "title": "KI-Rundschau zu Gemini Helium, GPT-Live 1.2 und möglichen Modellupdates",
-      "summary": "WorldofAI bespricht unter anderem Gemini Helium und GPT-Live 1.2. Das Video spekuliert außerdem über Claude Opus 5.6 und weitere Gemini-Varianten; diese Passagen sind keine bestätigten Veröffentlichungen.",
-      "source": "WorldofAI",
-      "url": "https://www.youtube.com/watch?v=Ci2hisqi5wE",
-      "category": "Modelle",
-      "type": "Video",
-      "tags": [
-        "Gemini",
-        "Claude",
-        "GPT-Live"
-      ],
-      "image": null
-    },
-    {
-      "id": "xda-fastflowlm-ryzen-npu-gpt-oss",
-      "publishedAt": "2026-12-19",
-      "title": "Praxistest: gpt-oss:20b läuft per FastFlowLM auf der Ryzen-NPU",
-      "summary": "Auf einem Asus ROG Flow Z13 mit Ryzen AI Max+ 395 und 128 GB gemeinsamem Speicher erreichte gpt-oss:20b auf der NPU 18,5 Ausgabetokens pro Sekunde und 2,49 Sekunden bis zum ersten Token. Als gpt-oss-120b parallel auf der Radeon 8060S mit hoher Reasoning-Stufe lief, fiel die Ausgaberate des kleinen Modells auf 14,7 Tokens pro Sekunde und die Zeit bis zum ersten Token stieg auf 5,77 Sekunden. Das zeigt, was die NPU in dieser Konfiguration leisten kann und wie sich parallele Last bemerkbar macht.",
-      "source": "XDA",
-      "url": "https://www.xda-developers.com/run-local-llms-laptop-npu-fastflowlm/",
-      "category": "Hardware",
-      "type": "Praxistest",
-      "tags": [
-        "FastFlowLM",
-        "AMD Ryzen AI",
-        "NPU",
-        "gpt-oss",
-        "Lokale Inferenz"
-      ],
-      "image": null
-    },
-    {
-      "id": "thinking-machines-tinkerbench",
-      "publishedAt": "2026-12-18",
-      "title": "TinkerBench misst, wie gut KI-Agenten Modelle selbst feinabstimmen",
-      "summary": "Thinking Machines Lab lässt Agenten für 20 Aufgaben ein Modell auswählen, Trainingsdaten aufbereiten und über Tinker einen trainierten Checkpoint abgeben. Bewertet werden Ergebnisqualität und Inferenzkosten; zehn Aufgaben sind öffentlich. Damit lässt sich prüfen, welche Agenten ein brauchbares spezialisiertes Modell liefern, statt nur Trainingscode zu schreiben.",
-      "source": "Thinking Machines Lab",
-      "url": "https://thinkingmachines.ai/news/tinkerbench/",
-      "category": "Entwicklertools",
-      "type": "Benchmark",
-      "tags": [
-        "Tinker",
-        "TinkerBench",
-        "Fine-Tuning",
-        "Agenten"
-      ],
-      "image": null
-    },
-    {
-      "id": "opencode-web-2-6-4",
-      "publishedAt": "2026-12-18",
-      "title": "OpenCode 2.6.4 erweitert die Browser-Unterstützung auf iOS und Firefox",
-      "summary": "OpenCode Web unterstützt Safari und iOS ab 17.4, Firefox ab 112 sowie Chrome und Edge ab 114. Das Update bringt außerdem eine optionale Sitzungsseitenleiste zurück und verbindet sichtbare Web-Terminals nach einem WebSocket-Abbruch automatisch neu.",
-      "source": "OpenCode",
-      "url": "https://github.com/anomalyco/opencode/releases/tag/v2.6.4",
-      "category": "Entwicklertools",
-      "type": "Update",
-      "tags": [
-        "OpenCode",
-        "iOS",
-        "Firefox",
-        "Rune"
-      ],
-      "image": null
-    },
-    {
-      "id": "google-spannercg-mcp",
-      "publishedAt": "2026-12-19",
-      "title": "Google veröffentlicht SpannerCG zur Code-Navigation für KI-Agenten",
-      "summary": "SpannerCG indexiert Symbole, Aufrufpfade und Abhängigkeiten und macht sie über MCP für Claude Code, Google Antigravity und OpenAI Codex abfragbar. Die Quelldateien bleiben laut Google in der eigenen Umgebung, die Graph-Metadaten liegen in Google Cloud Spanner. In internen Tests meldet Google bis zu 50 % weniger Tokens und 65 % weniger Werkzeugaufrufe; das sind Spitzenwerte, keine garantierten Einsparungen.",
-      "source": "Google Cloud",
-      "url": "https://cloud.google.com/blog/products/databases/cut-ai-coding-agent-token-costs-with-code-graphs-on-spanner",
-      "category": "Entwicklertools",
-      "type": "Release",
-      "tags": [
-        "MCP",
-        "SpannerCG",
-        "Coding-Agenten"
-      ],
-      "image": null
-    },
-    {
-      "id": "youtube-3J3ExNrq1cg",
-      "publishedAt": "2026-12-20",
-      "title": "Qwen4-35B-A3B: Warum lokale Inferenz je nach Aufgabe unterschiedlich schnell ist",
-      "summary": "Kai vergleicht laut Videobeschreibung Laufzeiten mit llama.cpp, Strata und Basalt und erklärt den Einfluss von Texttyp, Kontextlänge und Speicher. Der Leitfaden unterscheidet Spitzenwerte von typischem Durchsatz und zeigt, warum weniger Reasoning-Tokens eine Aufgabe auch bei unveränderter Ausgaberate beschleunigen können.",
-      "source": "Kai",
-      "url": "https://www.youtube.com/watch?v=3J3ExNrq1cg",
-      "category": "Hardware",
-      "type": "Video",
-      "tags": [
-        "Qwen4-35B-A3B",
-        "llama.cpp",
-        "Lokale Inferenz"
-      ],
-      "image": null
-    },
-    {
-      "id": "youtube-N5BlCkiw7HQ",
-      "publishedAt": "2026-12-20",
-      "title": "Prompt Engineering testet agentengestützte Laufzeitoptimierung für Gemma 4",
-      "summary": "Der Kanal beschreibt einen Versuch mit Gemini 4 Neon, der die Inferenz von Gemma 4 in SGLang auf einer NVIDIA DGX Spark schrittweise optimiert. Der Autor berichtet für seinen Gemma-4-12B-Test einen mehr als siebenfachen Geschwindigkeitsgewinn ohne neues Modelltraining und nennt lange Eingaben als Grenze seines Versuchs.",
-      "source": "Prompt Engineering",
-      "url": "https://www.youtube.com/watch?v=N5BlCkiw7HQ",
-      "category": "Entwicklertools",
-      "type": "Video",
-      "tags": [
-        "Gemma 4",
-        "SGLang",
-        "DGX Spark",
-        "Gemini 4 Neon"
-      ],
-      "image": null
-    },
-    {
-      "id": "youtube-Dq2AO0RrYPc",
-      "publishedAt": "2026-12-20",
-      "title": "WorldofAI vergleicht Muse Glimmer 1.5 und Qwen4 auf einer RTX 4090",
-      "summary": "Der Kanal testet Muse Glimmer 1.5 30B und Qwen4-35B-A3B unter anderem auf Coding und Befolgen von Anweisungen. Laut Videobeschreibung erzeugte Qwen im Basistest auf dieser RTX 4090 rund 2,7-mal so viele Tokens pro Sekunde; das ist kein allgemeiner Qualitätsvergleich.",
-      "source": "WorldofAI",
-      "url": "https://www.youtube.com/watch?v=Dq2AO0RrYPc",
-      "category": "Hardware",
-      "type": "Video",
-      "tags": [
-        "Muse Glimmer 1.5",
-        "Qwen4-35B-A3B",
-        "RTX 4090"
-      ],
-      "image": null
-    },
-    {
-      "id": "youtube-xS8Ff7uLJTE",
-      "publishedAt": "2026-12-20",
-      "title": "Sam Witteveen zeigt Cohere Transcribe 2 Nano auf dem Mac",
-      "summary": "Das Video zeigt laut Beschreibung, wie das offene 450-Millionen-Parameter-Modell Cohere Transcribe 2 Nano lokal auf dem Mac läuft. Witteveen ordnet ein, wann die größere 2B-Variante auf einer GPU sinnvoll ist und wo beide Modelle gegenüber anderen Transkriptionsmodellen zurückliegen.",
-      "source": "Sam Witteveen",
-      "url": "https://www.youtube.com/watch?v=xS8Ff7uLJTE",
-      "category": "Modelle",
-      "type": "Video",
-      "tags": [
-        "Cohere",
-        "Transcribe 2 Nano",
-        "Spracherkennung",
-        "Lokale Inferenz"
-      ],
-      "image": null
-    },
     {
       "id": "hermes-agent-1-0-8",
       "publishedAt": "2026-12-20",
@@ -537,41 +15,6 @@
         "Hermes Agent",
         "Automatisierung",
         "Webhooks"
-      ],
-      "image": null
-    },
-    {
-      "id": "localai-5-3-0",
-      "publishedAt": "2026-12-18",
-      "title": "LocalAI 5.3 beschleunigt die Eingabeverarbeitung auf ausgewählten GPUs",
-      "summary": "LocalAI ergänzt sein llama.cpp-Backend um schnellere CUDA-Kernels für die Verarbeitung von Prompts. Der neue INT8-Pfad benötigt laut Projekt auf NVIDIA GB10, Jetson Thor und RTX 5090 rund 1 GiB zusätzlichen GPU-Speicher; die unveränderte llama.cpp-Variante bleibt auswählbar. Die Worker-Ansicht zeigt unter anderem die Zeit bis zum ersten Token und die Ausgaberate.",
-      "source": "LocalAI",
-      "url": "https://github.com/mudler/LocalAI/releases/tag/v5.3.0",
-      "category": "Entwicklertools",
-      "type": "Update",
-      "tags": [
-        "LocalAI",
-        "llama.cpp",
-        "Lokale Inferenz",
-        "Prefill"
-      ],
-      "image": null
-    },
-    {
-      "id": "xchips-local-llm-benchmarks",
-      "publishedAt": "2026-12-19",
-      "title": "XChips vergleicht lokale LLM-Inferenz auf Mini-PCs und Edge-Chips",
-      "summary": "Die offene Datenbank führt Laufzeit, Quantisierung und Ausgaberate je Messung auf und trennt Messungen von Modellschätzungen. Ein Beispiel: Mit Gemma 4 E2B in Q4_K_M und llama.cpp/CUDA meldet das Projekt 21,3 Token/s auf dem Jetson Orin Nano 8 GB und 59,3 Token/s auf dem Jetson AGX Thor. Das sind Ausgaberaten für dieses Setup, keine Aussagen über die Antwortqualität oder die gesamte Wartezeit.",
-      "source": "XChips",
-      "url": "https://github.com/ggml-org/llama.cpp/discussions/35242",
-      "category": "Hardware",
-      "type": "Vergleich",
-      "tags": [
-        "XChips",
-        "llama.cpp",
-        "Gemma 4 E2B",
-        "NVIDIA Jetson",
-        "Lokale Inferenz"
       ],
       "image": null
     },
@@ -652,22 +95,6 @@
         "WorldofAI",
         "Robotik",
         "CFAM"
-      ],
-      "image": null
-    },
-    {
-      "id": "youtube-uuG2Jw5yYAg",
-      "publishedAt": "2026-12-18",
-      "title": "Prompt Engineering erklärt Gemini Helium als Nachfolger von Hydrogen",
-      "summary": "Der Kurzclip fasst Googles Ankündigung zu Gemini Helium zusammen. Er greift den Herstellervergleich zum geringeren Verbrauch von Ausgabetokens auf; der Clip liefert keine eigene Messung.",
-      "source": "Prompt Engineering",
-      "url": "https://www.youtube.com/watch?v=uuG2Jw5yYAg",
-      "category": "Modelle",
-      "type": "Video",
-      "tags": [
-        "Prompt Engineering",
-        "Gemini Helium",
-        "Gemini Hydrogen"
       ],
       "image": null
     },
@@ -1561,6 +988,694 @@
         "GGUF",
         "llama.cpp",
         "Quantisierung"
+      ],
+      "image": null
+    },
+    {
+      "id": "hermes-agent-1-1",
+      "publishedAt": "2026-12-24",
+      "title": "Hermes Agent 1.1.1 erweitert Agenten-Workflows und korrigiert die mobile Anmeldung",
+      "summary": "Hermes Agent 1.1.0 führte ein Python-Plugin-SDK in Beta, SSH-Orchestrierung mehrerer Rechner und die Komprimierung langer Chats im Hintergrund ein. Version 1.1.1 korrigiert die Anmeldung der Mobile-App am neuen Gateway.",
+      "source": "Nous Research",
+      "url": "https://github.com/NousResearch/hermes-agent/releases/tag/v1.1.1",
+      "category": "Entwicklertools",
+      "type": "Update",
+      "tags": [
+        "Hermes Agent",
+        "Mobile",
+        "Agenten"
+      ],
+      "image": null
+    },
+    {
+      "id": "ollama-0-40-26-release",
+      "publishedAt": "2026-12-25",
+      "title": "Ollama 0.40.26 verbessert Tool-Aufrufe und Prompt-Caching",
+      "summary": "Ollama 0.40.26 verbessert Tool-Aufrufe für Muse Glimmer sowie das MLX-Prompt-Caching und die Zuverlässigkeit der Responses-API. Ein eigener experimenteller Agent wurde im Release Candidate beschrieben; die stabilen Release Notes bestätigen seine Verfügbarkeit nicht ausdrücklich.",
+      "source": "Ollama",
+      "url": "https://github.com/ollama/ollama/releases/tag/v0.40.26",
+      "category": "Entwicklertools",
+      "type": "Update",
+      "tags": [
+        "Ollama",
+        "Muse Glimmer",
+        "MLX"
+      ],
+      "image": null
+    },
+    {
+      "id": "unsloth-0-1-942-beta",
+      "publishedAt": "2026-12-24",
+      "title": "Unsloth Studio ergänzt Git-Worktrees, MCP und lokale Transkription",
+      "summary": "Die Beta von Unsloth Studio ergänzt Git-Verwaltung im Chat, Projektverzeichnisse und Worktrees sowie MCP-Anbindung. Die Release Notes nennen zudem lokale Transkription von Aufnahmen bis zu vier Stunden; die angegebenen Beschleunigungen für Muse Glimmer sind nicht unabhängig gemessen.",
+      "source": "Unsloth",
+      "url": "https://github.com/unslothai/unsloth/releases/tag/v0.1.942-beta",
+      "category": "Entwicklertools",
+      "type": "Vorschau",
+      "tags": [
+        "Unsloth",
+        "MCP",
+        "Transkription"
+      ],
+      "image": null
+    },
+    {
+      "id": "localai-5-3-1",
+      "publishedAt": "2026-12-23",
+      "title": "LocalAI 5.3.1 lädt große Embedding-Tabellen aus Dateien",
+      "summary": "LocalAI 5.3.1 kann Embedding-Tabellen von Modellen mit Qwen4-artiger Architektur dateibasiert verwalten, um den RAM-Bedarf zu begrenzen. Der Model Router erhält Quoten und eine Modell-Allowlist; der Anbieter korrigiert auch strukturierte Eingaben für Entscheidungen.",
+      "source": "LocalAI",
+      "url": "https://github.com/mudler/LocalAI/releases/tag/v5.3.1",
+      "category": "Entwicklertools",
+      "type": "Update",
+      "tags": [
+        "LocalAI",
+        "Qwen4",
+        "Model Router"
+      ],
+      "image": null
+    },
+    {
+      "id": "opencode-native-preview-9",
+      "publishedAt": "2026-12-23",
+      "title": "OpenCode Native Preview 9 unterstützt Windows ARM64 und Linux musl",
+      "summary": "Die native CLI-Vorschau von OpenCode stellt Builds für Windows ARM64 und Linux musl bereit und umfasst jetzt acht Zielplattformen. Der enthaltene Server nutzt 2.6.7; der Anbieter weist darauf hin, dass nicht alle interaktiven Funktionen auf allen Plattformen geprüft sind.",
+      "source": "OpenCode",
+      "url": "https://github.com/anomalyco/opencode/releases/tag/cli-rs-v0.1.0-preview.9",
+      "category": "Entwicklertools",
+      "type": "Vorschau",
+      "tags": [
+        "OpenCode",
+        "ARM64",
+        "Linux"
+      ],
+      "image": null
+    },
+    {
+      "id": "llamacpp-b13681-dflash",
+      "publishedAt": "2026-12-24",
+      "title": "llama.cpp reduziert DFlash-Datenübertragungen zwischen GPUs",
+      "summary": "Ein Entwickler verschiebt das Zusammenführen der DFlash-Zielmerkmale auf die Ziel-GPU. Mit RTX 3090 Ti als Hauptkarte und RTX 3080 Ti als Drafter stieg die Prefill-Rate im Test von 1.412 auf 1.605 Tokens/s; Tensor-Split nutzt weiter Kopien über den Host.",
+      "source": "llama.cpp",
+      "url": "https://github.com/ggml-org/llama.cpp/pull/35642",
+      "category": "Entwicklertools",
+      "type": "Update",
+      "tags": [
+        "llama.cpp",
+        "DFlash",
+        "Multi-GPU"
+      ],
+      "image": null
+    },
+    {
+      "id": "nanoclaw-2026-12-beta",
+      "publishedAt": "2026-12-23",
+      "title": "NanoClaw 2026.12 Beta ordnet geplante Nachrichten dem ursprünglichen Chat zu",
+      "summary": "NanoClaw 2026.12.0-beta.1 liefert geplante Nachrichten im ursprünglichen Thread aus und ermöglicht Antworten eines inaktiven Agenten. Die Version korrigiert zudem Zeitzonen und aktualisiert Laufzeitkomponenten; die stabile Version bleibt davon getrennt.",
+      "source": "NanoClaw",
+      "url": "https://github.com/nanocoai/nanoclaw/releases/tag/v2026.12.0-beta.1",
+      "category": "Entwicklertools",
+      "type": "Vorschau",
+      "tags": [
+        "NanoClaw",
+        "Agenten",
+        "Automatisierung"
+      ],
+      "image": null
+    },
+    {
+      "id": "tencent-hy41-flash",
+      "publishedAt": "2026-12-24",
+      "title": "Tencent veröffentlicht Hy4.1 Flash mit 220B Parametern und verfügbaren Gewichten",
+      "summary": "Hy4.1 Flash verarbeitet Text und Bilder, aktiviert laut Tencent etwa 12B von 220B Parametern je Token und unterstützt einen Kontext bis 1M Tokens. Die Gewichte einschließlich einer INT4-Fassung und eines integrierten DFly2.1-Drafters stehen unter der Tencent-Hy-Lizenz bereit; GGUF-Varianten sind ebenfalls verfügbar.",
+      "source": "Tencent",
+      "url": "https://huggingface.co/tencent/Hy4.1-flash",
+      "category": "Modelle",
+      "type": "Release",
+      "tags": [
+        "Hy4.1 Flash",
+        "MoE",
+        "DFly2.1"
+      ],
+      "image": null
+    },
+    {
+      "id": "llamacpp-b13688-glm54",
+      "publishedAt": "2026-12-24",
+      "title": "llama.cpp ergänzt die Textinferenz und GGUF-Konvertierung für GLM-5.4",
+      "summary": "llama.cpp unterstützt die wiederholten Schichten von GLM-5.4 mit gemeinsamen Gewichten und getrennten Attention-Zuständen für die einzelnen Durchläufe. Die Entwickler prüften die Implementierung bisher mit kleinen Checkpoints; die Leistung des vollständigen Modells ist nicht gemessen.",
+      "source": "llama.cpp",
+      "url": "https://github.com/ggml-org/llama.cpp/pull/35707",
+      "category": "Entwicklertools",
+      "type": "Update",
+      "tags": [
+        "llama.cpp",
+        "GLM-5.4",
+        "Loop Transformer"
+      ],
+      "image": null
+    },
+    {
+      "id": "llamacpp-b13687-intel-int8",
+      "publishedAt": "2026-12-24",
+      "title": "llama.cpp beschleunigt INT8-Matrixoperationen auf Intel Xe2 über Vulkan",
+      "summary": "Im Entwicklertest auf Intel Arc Pro B70 mit Qwen4 Q4_K_M steigt der Prefill-Durchsatz bei 512 Tokens von 2.062 auf 2.609 Tokens/s. Bei 2.048 Tokens beträgt der Gewinn etwa 11 Prozent; eine Verbesserung der Ausgabegeschwindigkeit wurde nicht belegt.",
+      "source": "llama.cpp",
+      "url": "https://github.com/ggml-org/llama.cpp/pull/35560",
+      "category": "Entwicklertools",
+      "type": "Update",
+      "tags": [
+        "llama.cpp",
+        "Vulkan",
+        "Intel Arc"
+      ],
+      "image": null
+    },
+    {
+      "id": "llamacpp-b13685-hggc",
+      "publishedAt": "2026-12-24",
+      "title": "llama.cpp integriert den HGGC-Backend für PPU-Hardware",
+      "summary": "Der neue HGGC-Backend unterstützt eine PPU-ZW810. Im Entwicklertest mit Qwen4 Q4_K_M wurden 1.182 Prefill- und 59,1 Ausgabetokens/s erreicht; Flash Attention und virtuelles Speichermanagement sind noch deaktiviert.",
+      "source": "llama.cpp",
+      "url": "https://github.com/ggml-org/llama.cpp/pull/34899",
+      "category": "Entwicklertools",
+      "type": "Update",
+      "tags": [
+        "llama.cpp",
+        "HGGC",
+        "PPU"
+      ],
+      "image": null
+    },
+    {
+      "id": "qwen-code-0-32",
+      "publishedAt": "2026-12-26",
+      "title": "Qwen Code 0.32.0 isoliert Agentensitzungen auf SSH-Rechnern",
+      "summary": "Qwen Code unterstützt pro Agentensitzung eigene Git-Worktrees auf konfigurierten Linux- und macOS-SSH-Rechnern. Die neue Version ergänzt gezielte Freigabe-Hooks für nichtinteraktive Läufe und eine explizit aktivierbare Spracheingabe im Web Shell; die vorherige Version 0.31.1 ergänzte Sitzungsexport und MCP-Ereignisse über ACP.",
+      "source": "QwenLM",
+      "url": "https://github.com/QwenLM/qwen-code/releases/tag/v0.32.0",
+      "category": "Entwicklertools",
+      "type": "Update",
+      "tags": [
+        "Qwen Code",
+        "SSH",
+        "Agenten"
+      ],
+      "image": null
+    },
+    {
+      "id": "openclaw-2026-12-21",
+      "publishedAt": "2026-12-26",
+      "title": "OpenClaw 2026.12.21 erkennt teilweise fehlgeschlagene Automatisierungen",
+      "summary": "Die stabile Version meldet bei geeigneten Automatisierungen Teilausfälle und ermöglicht dem ursprünglichen Agenten einen Reparaturversuch, den ein späterer Lauf prüft. Die vorherige Version erhielt anstehende Befehle und Ergebnisse über Neustarts und Wiederholungen nach Rate Limits hinweg.",
+      "source": "OpenClaw",
+      "url": "https://docs.openclaw.ai/releases/2026.12.21",
+      "category": "Entwicklertools",
+      "type": "Update",
+      "tags": [
+        "OpenClaw",
+        "Agenten",
+        "Automatisierung"
+      ],
+      "image": null
+    },
+    {
+      "id": "dual-3090-coding-comparison-20261224",
+      "publishedAt": "2026-12-24",
+      "title": "Zwei RTX 3090: Muse Glimmer 1.5, Qwen3.8 Flash Next und Mistral 5 Nano im Coding-Test",
+      "summary": "Ein Nutzer testete drei lokale Modelle an zwei komplexen Web-Entwicklungsaufgaben. Glimmer benötigte rund 21 Minuten, Qwen3.8 Flash Next rund 40 und Mistral 5 Nano rund 39; die KI-basierte Bewertung sah Glimmer qualitativ leicht hinter Qwen. Unterschiedliche Engines, Quantisierungen und Kontexte begrenzen die Vergleichbarkeit.",
+      "source": "r/LocalLLM",
+      "url": "https://www.reddit.com/r/LocalLLM/comments/1ys0afm/king_qwen38_flash_next_vs_glimmer_15_mistral_5/",
+      "category": "Hardware",
+      "type": "Vergleich",
+      "tags": [
+        "RTX 3090",
+        "Muse Glimmer 1.5",
+        "Qwen3.8",
+        "Mistral 5"
+      ],
+      "image": null
+    },
+    {
+      "id": "bionic-1-2-9",
+      "publishedAt": "2026-12-24",
+      "title": "LM Studio Bionic 1.2.9 verbessert die Mobil-Kopplung",
+      "summary": "Bionic 1.2.9 aktiviert die Fernsteuerung nach bestätigter iOS-Kopplung automatisch. Mobil übertragene Dateien erscheinen in der Warteschlange; die Aktualisierung korrigiert außerdem LM-Link-Verbindungswiederherstellung und Dateiberechtigungen.",
+      "source": "LM Studio",
+      "url": "https://lmstudio.ai/changelog/bionic-v1.2.9",
+      "category": "Entwicklertools",
+      "type": "Update",
+      "tags": [
+        "LM Studio",
+        "Bionic",
+        "iOS"
+      ],
+      "image": null
+    },
+    {
+      "id": "llamacpp-b13707-d3-video",
+      "publishedAt": "2026-12-24",
+      "title": "llama.cpp unterstützt Videoinput für D3-Decision-Modelle",
+      "summary": "Der neue Endpunkt für D3-Decision-Modelle unterstützt Videos mit zwei Bildern pro Sekunde und vier bis 32 Frames. In einem Entwicklertest mit D3-Mini BF16 auf einer RTX 5070 Ti Laptop stimmten zwölf von zwölf Antworten zu sechs Clips mit der Transformers-Referenz überein; das ist kein allgemeiner Genauigkeitstest.",
+      "source": "llama.cpp",
+      "url": "https://github.com/ggml-org/llama.cpp/pull/35240",
+      "category": "Entwicklertools",
+      "type": "Update",
+      "tags": [
+        "llama.cpp",
+        "D3",
+        "Decision Models"
+      ],
+      "image": null
+    },
+    {
+      "id": "llamacpp-b13698-moe-ram",
+      "publishedAt": "2026-12-24",
+      "title": "llama.cpp senkt RAM-Bedarf beim Laden ausgelagerter MoE-Experten",
+      "summary": "llama.cpp lädt im RAM vorgesehene MoE-Experten nicht mehr automatisch vor. Ein Entwicklertest mit gpt-oss-20b-MXFP4 auf einem M5 mit 32 GiB meldet unter Direct I/O ein maximales RSS von 11,73 auf 5,31 GiB und ohne Direct I/O eine Ladezeit von 3.611 auf 1.184 ms.",
+      "source": "llama.cpp",
+      "url": "https://github.com/ggml-org/llama.cpp/pull/35518",
+      "category": "Entwicklertools",
+      "type": "Update",
+      "tags": [
+        "llama.cpp",
+        "MoE",
+        "RAM"
+      ],
+      "image": null
+    },
+    {
+      "id": "llamacpp-b13697-windows-spark",
+      "publishedAt": "2026-12-24",
+      "title": "llama.cpp verbessert unter Windows die Auswahl von gemeinsamem RTX-Spark-Speicher",
+      "summary": "Ein Vulkan-Update passt die Auswahl des gemeinsam nutzbaren GPU-Speichers an. Bei Qwen3.8-27B Q4 meldet der Entwickler 11,72 Prozent mehr Prefill-Durchsatz und 29,71 Prozent mehr Decode-Durchsatz; DGX Spark ist ausdrücklich nicht Teil dieser Änderung.",
+      "source": "llama.cpp",
+      "url": "https://github.com/ggml-org/llama.cpp/pull/35049",
+      "category": "Entwicklertools",
+      "type": "Update",
+      "tags": [
+        "llama.cpp",
+        "RTX Spark",
+        "Windows"
+      ],
+      "image": null
+    },
+    {
+      "id": "llamacpp-b13708-sycl-kv",
+      "publishedAt": "2026-12-25",
+      "title": "llama.cpp beschleunigt auf Intel Xe2 die Ausgabe bei langem KV-Cache",
+      "summary": "Optionale SYCL-Kernels für F16- und Q8_0-KV-Caches steigern in einem Entwicklertest mit Arc Pro B70 und Qwen3.8-27B bei 131K Kontext die Ausgabegeschwindigkeit von 18,24 auf 20,08 beziehungsweise 14,63 auf 15,96 Tokens/s. Prefill bleibt unverändert; die Kernels sind standardmäßig deaktiviert.",
+      "source": "llama.cpp",
+      "url": "https://github.com/ggml-org/llama.cpp/pull/32486",
+      "category": "Entwicklertools",
+      "type": "Update",
+      "tags": [
+        "llama.cpp",
+        "Intel Arc",
+        "KV Cache"
+      ],
+      "image": null
+    },
+    {
+      "id": "agent-venus-35b-125b",
+      "publishedAt": "2026-12-23",
+      "title": "Agent-Venus veröffentlicht multimodale Agentenmodelle mit 35B und 125B Parametern",
+      "summary": "Agent-Venus-35BA3B und Agent-Venus-125BA6B sind auf Tool-Aufgaben und 256K Kontext ausgelegt. Der Anbieter veröffentlicht 35B unter Apache 2.0 und 125B unter Qwen Community License; die gemeldeten OSWorld- und Sicherheitswerte stammen vom Entwickler, nicht aus einem unabhängigen Test.",
+      "source": "inclusionAI",
+      "url": "https://huggingface.co/inclusionAI/Agent-Venus-35BA3B",
+      "category": "Modelle",
+      "type": "Release",
+      "tags": [
+        "Agent-Venus",
+        "Computer Use",
+        "MoE"
+      ],
+      "image": null
+    },
+    {
+      "id": "hard30-rtx-pro-6000-20261224",
+      "publishedAt": "2026-12-24",
+      "title": "RTX PRO 6000: vier lokale Modelle an 30 anspruchsvollen Coding-Aufgaben getestet",
+      "summary": "Ein Nutzer ließ lokale Modelle 30 Aider-Aufgaben mit versteckten Tests lösen. Muse Glimmer 1.5 NVFP4 mit Basalt löste 28 bis 29 Aufgaben in im Median 34 Minuten, Qwen3.8 Flash Next mit Basalt 30 in 72 Minuten und Mistral 5 Nano 27 in 58 Minuten. Unterschiedliche Laufzeiten, Quantisierungen und Reasoning-Einstellungen begrenzen die Aussagekraft.",
+      "source": "r/LocalLLM",
+      "url": "https://www.reddit.com/r/LocalLLM/comments/1ysbsp8/mistral_5_nano_vs_qwen4_35b_vs_muse_glimmer_15_vs/",
+      "category": "Hardware",
+      "type": "Vergleich",
+      "tags": [
+        "RTX PRO 6000",
+        "Muse Glimmer 1.5",
+        "Coding"
+      ],
+      "image": null
+    },
+    {
+      "id": "llm-quality-grader-v2-20261225",
+      "publishedAt": "2026-12-25",
+      "title": "LLM Quality Grader vergleicht 18 lokale Konfigurationen ohne KI-Jury",
+      "summary": "Ein Community-Test nutzt 92 deterministisch ausgewertete Aufgaben und je drei Läufe. Muse Glimmer 1.5 erreichte 96,7 Punkte bei etwa 48 Minuten, Qwen4 IQ4R 91,8 bei rund 24 Minuten; der Test verwendet unterschiedliche Modelleinstellungen und ist keine allgemeine Rangliste für Coding.",
+      "source": "r/LocalLLM",
+      "url": "https://www.reddit.com/r/LocalLLM/comments/1yszfn9/giant_local_llm_shootout_v2_now_with_100_more/",
+      "category": "Modelle",
+      "type": "Vergleich",
+      "tags": [
+        "LLM Quality Grader",
+        "Muse Glimmer",
+        "Qwen4"
+      ],
+      "image": null
+    },
+    {
+      "id": "llamacpp-b13709-sycl-softmax",
+      "publishedAt": "2026-12-25",
+      "title": "llama.cpp korrigiert fehlerhafte SYCL-Softmax-Ausgaben auf Intel-GPUs",
+      "summary": "Ein Fehler bei der Größenberechnung von Arbeitsbereichen konnte bei bestimmten Matrixbreiten unbemerkt falsche Ergebnisse liefern. Der Entwickler meldet auf Arc Pro B70 zehn zusätzliche bestandene Testfälle; auch auf Arc B580 war der Fehler beobachtet worden.",
+      "source": "llama.cpp",
+      "url": "https://github.com/ggml-org/llama.cpp/pull/35708",
+      "category": "Entwicklertools",
+      "type": "Update",
+      "tags": [
+        "llama.cpp",
+        "SYCL",
+        "Intel Arc"
+      ],
+      "image": null
+    },
+    {
+      "id": "vllm-0-36-0",
+      "publishedAt": "2026-12-25",
+      "title": "vLLM 0.36.0 ergänzt Decision Models und Qwen4-MoE-Unterstützung",
+      "summary": "vLLM 0.36.0 unterstützt NemotronForDecision mit bidirektionaler Entscheidungsberechnung sowie Qwen4-MoE auf CUDA, ROCm und Intel XPU. Die Version ergänzt außerdem Cohere Transcribe 2, Erweiterungen der Anthropic Messages API und FP8-/NVFP4-KV-Caches.",
+      "source": "vLLM",
+      "url": "https://github.com/vllm-project/vllm/releases/tag/v0.36.0",
+      "category": "Entwicklertools",
+      "type": "Update",
+      "tags": [
+        "vLLM",
+        "Decision Models",
+        "Qwen4"
+      ],
+      "image": null
+    },
+    {
+      "id": "strata-0-2-43-hy41",
+      "publishedAt": "2026-12-25",
+      "title": "Strata 0.2.43 unterstützt Hy4.1 Flash GGUF mit RAM- und NVMe-Streaming",
+      "summary": "Strata lädt Hy4.1 Flash einschließlich Engram-Gewichten und DFly2.1 über verschiedene Speicherstufen. Bei IQ2_CH meldet der Entwickler auf RTX 3090 24 GB bei 64K Kontext 15,23 ohne und 18,59 Ausgabetokens/s mit Drafter; Tesla P40 24 GB bei 4K sank von 6,85 auf 5,88. Die Ergebnisse hängen von Hardware und Kontext ab.",
+      "source": "Strata",
+      "url": "https://github.com/Niko1221/Strata/releases/tag/v0.2.43",
+      "category": "Entwicklertools",
+      "type": "Update",
+      "tags": [
+        "Strata",
+        "Hy4.1 Flash",
+        "Tesla P40",
+        "RTX 3090"
+      ],
+      "image": null
+    },
+    {
+      "id": "strata-0-2-44-nemochonk",
+      "publishedAt": "2026-12-25",
+      "title": "Strata 0.2.44 aktiviert DMTP-5 für Mistral 5 Nano auf vier GPU-Plattformen",
+      "summary": "Strata unterstützt die GSQ-RCO-Quantisierungen von Mistral 5 Nano NemoChonk 95B-A7B in einem gesampelten Chat mit DMTP-5. Auf einer RTX 3090 meldet der Entwickler bei IQ3_S und kurzem Chat 95,1 ohne und 146,2 Ausgabetokens/s mit DMTP-5, bei 60K Kontext 81,2 und 109,0; die 37,22-GiB-Datei passt nicht vollständig in 24 GB VRAM.",
+      "source": "Strata",
+      "url": "https://github.com/Niko1221/Strata/releases/tag/v0.2.44",
+      "category": "Entwicklertools",
+      "type": "Update",
+      "tags": [
+        "Strata",
+        "Mistral 5 Nano",
+        "DMTP",
+        "RTX 3090"
+      ],
+      "image": null
+    },
+    {
+      "id": "strata-0-2-42-arc-glimmer",
+      "publishedAt": "2026-12-24",
+      "title": "Strata 0.2.42 beschleunigt den quantisierten KV-Cache von Muse Glimmer 1.5 auf Intel Arc",
+      "summary": "Der Entwickler meldet auf Arc Pro B70 mit Muse Glimmer 1.5 UD-Q4_K_XL bei 16K Kontext und Q5_0-KV-Cache 533,5 auf 1.454,4 Prefill- und 24,22 auf 91,87 Ausgabetokens/s. Mit FP16-KV-Cache fallen die Verbesserungen deutlich kleiner aus; es handelt sich um einen Entwicklertest.",
+      "source": "Strata",
+      "url": "https://github.com/Niko1221/Strata/releases/tag/v0.2.42",
+      "category": "Entwicklertools",
+      "type": "Update",
+      "tags": [
+        "Strata",
+        "Intel Arc",
+        "Muse Glimmer 1.5"
+      ],
+      "image": null
+    },
+    {
+      "id": "magnitude-0-3-53",
+      "publishedAt": "2026-12-25",
+      "title": "Magnitude 0.3.53 ergänzt Qwen4-Quantisierungen und längere Tool-Aufrufketten",
+      "summary": "Magnitude 0.3.53 stellt Qwen4-35B-Quantisierungen EQ1–EQ4 und einen EQ4-DFlash2-Drafter bereit. Das CLI bietet ein konfigurierbares Tool-Aufruflimit und korrigiert die Verarbeitung langer Tool-Historien; unabhängige Qualitäts- oder Leistungswerte fehlen.",
+      "source": "Magnitude",
+      "url": "https://github.com/magnitudedev/magnitude/releases/tag/%40magnitudedev/cli%400.3.53",
+      "category": "Entwicklertools",
+      "type": "Update",
+      "tags": [
+        "Magnitude",
+        "Qwen4",
+        "DFlash2"
+      ],
+      "image": null
+    },
+    {
+      "id": "ling-3-3-flash",
+      "publishedAt": "2026-12-24",
+      "title": "Ling 3.3 Flash veröffentlicht multimodale Gewichte mit 560B Parametern",
+      "summary": "Ling 3.3 Flash unterstützt Text, Bilder und Videos mit 1M Kontext, aktiviert rund 25B von 560B Parametern je Token und steht als FP8-Modell unter MIT-Lizenz bereit. Der Anbieter meldet einen Anstieg im Artificial Analysis Intelligence Index von 30 auf 41; diese Ergebnisse sind nicht unabhängig verifiziert.",
+      "source": "inclusionAI",
+      "url": "https://huggingface.co/inclusionAI/Ling-3.3-flash",
+      "category": "Modelle",
+      "type": "Release",
+      "tags": [
+        "Ling 3.3 Flash",
+        "MoE",
+        "FP8"
+      ],
+      "image": null
+    },
+    {
+      "id": "qwen-code-bun-aot-preview",
+      "publishedAt": "2026-12-25",
+      "title": "Qwen Code testet vorkompilierte Bun-CLI für Linux und macOS",
+      "summary": "Die AOT-Vorschau bietet Linux-x64- und ARM64-Builds sowie einen signierten macOS-ARM64-Build. Der Anbieter meldet auf Linux 18–22 Prozent weniger RSS durch Profiloptimierungen; Windows nutzt weiterhin Node.js und macOS bleibt eine frühe Vorschau.",
+      "source": "QwenLM",
+      "url": "https://github.com/QwenLM/qwen-code/releases/tag/bun-aot-preview-v0.31.1",
+      "category": "Entwicklertools",
+      "type": "Vorschau",
+      "tags": [
+        "Qwen Code",
+        "Bun",
+        "AOT"
+      ],
+      "image": null
+    },
+    {
+      "id": "llamacpp-b13714-adreno-opencl",
+      "publishedAt": "2026-12-25",
+      "title": "llama.cpp erhöht den OpenCL-Prefill-Durchsatz auf Adreno X2-90",
+      "summary": "Mit Qwen4-35B-A3B Q4_0 steigt im Entwicklertest auf Adreno X2-90 der 512-Token-Prefill von 409,7 auf 510,0 Tokens/s. Bei 4K vorhandenem Kontext beträgt der Gewinn 4,5 Prozent, bei 128 Ausgabetokens etwa 2,2 Prozent.",
+      "source": "llama.cpp",
+      "url": "https://github.com/ggml-org/llama.cpp/pull/35464",
+      "category": "Entwicklertools",
+      "type": "Update",
+      "tags": [
+        "llama.cpp",
+        "Adreno",
+        "OpenCL"
+      ],
+      "image": null
+    },
+    {
+      "id": "llamacpp-b13717-intel-xmx",
+      "publishedAt": "2026-12-26",
+      "title": "llama.cpp beschleunigt quantisierte Matrixmultiplikation auf Intel Arc Pro B60",
+      "summary": "Die SYCL-XMX-Implementierung dequantisiert Gewichte während der Matrixmultiplikation. Auf Arc Pro B60 mit Qwen3.8-27B UD-Q4_K_XL meldet der Entwickler bei 512 Microbatch-Tokens 591,5 auf 736,6 Prefill-Tokens/s; die Ausgabe bleibt bei etwa 14,6 Tokens/s.",
+      "source": "llama.cpp",
+      "url": "https://github.com/ggml-org/llama.cpp/pull/32750",
+      "category": "Entwicklertools",
+      "type": "Update",
+      "tags": [
+        "llama.cpp",
+        "Intel Arc",
+        "SYCL"
+      ],
+      "image": null
+    },
+    {
+      "id": "llamacpp-b13718-sycl-flash-attention",
+      "publishedAt": "2026-12-26",
+      "title": "llama.cpp erweitert SYCL Flash Attention für lange Kontexte",
+      "summary": "SYCL Flash Attention unterstützt ausgewählte KV-Zeilen und Sliding-Window-Cache. Auf Arc Pro B70 mit Muse-Glimmer-30B Q6_K_L und DFlash2 meldet der Entwickler bei 64K Kontext rund 8 Prozent mehr Prefill-Durchsatz; ein MTP-Test sank von 32,12 auf 28,93 Sekunden.",
+      "source": "llama.cpp",
+      "url": "https://github.com/ggml-org/llama.cpp/pull/33487",
+      "category": "Entwicklertools",
+      "type": "Update",
+      "tags": [
+        "llama.cpp",
+        "Flash Attention",
+        "Intel Arc"
+      ],
+      "image": null
+    },
+    {
+      "id": "hermes-canary-routines-20261226",
+      "publishedAt": "2026-12-26",
+      "title": "Hermes Agent Canary testet Vorschläge für wiederkehrende Aufgaben",
+      "summary": "Die experimentelle Hermes-Version kann nach einer abgeschlossenen Aufgabe eine regelmäßige Wiederholung vorschlagen. Die Entwickler korrigieren dabei die Behandlung von Stopp-Anweisungen, deaktivierter Planung und einmaliger Einwilligung; es handelt sich noch nicht um eine stabile Veröffentlichung.",
+      "source": "Nous Research",
+      "url": "https://github.com/NousResearch/hermes-agent/releases/tag/canary.20261226T064437Z-v1.1.1",
+      "category": "Entwicklertools",
+      "type": "Vorschau",
+      "tags": [
+        "Hermes Agent",
+        "Automatisierung"
+      ],
+      "image": null
+    },
+    {
+      "id": "qwen4-splash-m4-3d-earth",
+      "publishedAt": "2026-12-25",
+      "title": "Qwen4 modelliert die Erde auf einem Mac mini M4 mit 24 GB",
+      "summary": "Ein Nutzer erstellte mit Qwen4-35B-A3B IQ3_XXS, Splash, DFlash2 und dem Pi-Agenten über Sculta-MCP ein 3D-Erdmodell. Die Sitzung dauerte 145 Minuten bei durchschnittlich 27,25 Ausgabetokens/s und 13,36 TB kumulierten Prozess-Lesezugriffen. Der Einzeltest nutzt SSD-Streaming und misst keinen SSD-Verschleiß.",
+      "source": "r/MacLocalLLM",
+      "url": "https://www.reddit.com/r/MacLocalLLM/comments/1yteif3/running_qwen435ba3b_locally_on_a_24gb_m4_mac_mini/",
+      "category": "Hardware",
+      "type": "Praxistest",
+      "tags": [
+        "Qwen4",
+        "Mac mini M4",
+        "Splash",
+        "MCP"
+      ],
+      "image": null
+    },
+    {
+      "id": "warpgrid-0-11-1",
+      "publishedAt": "2026-12-25",
+      "title": "WarpGrid 0.11.1 beschleunigt Hy4.1 Flash INT4 auf zwei DGX Spark",
+      "summary": "Mit zwei DGX Spark meldet der Entwickler für Hy4.1 Flash INT4 bei einer Anfrage 31,4 Ausgabetokens/s ohne und 53,1–59,9 mit DFly2.1. Bei acht parallelen Anfragen sind es insgesamt 134,29 Tokens/s. Die Version ergänzt FITQ-2.0-Unterstützung für CUDA, Metal und ROCm; die Messungen stammen vom Anbieter.",
+      "source": "WarpGrid",
+      "url": "https://github.com/cglab-public/warpgrid/releases/tag/v0.11.1",
+      "category": "Entwicklertools",
+      "type": "Update",
+      "tags": [
+        "WarpGrid",
+        "DGX Spark",
+        "Hy4.1 Flash",
+        "DFly2.1"
+      ],
+      "image": null
+    },
+    {
+      "id": "youtube-TF2RZWkKkVQ",
+      "publishedAt": "2026-12-24",
+      "title": "WorldofAI zeigt frühe GPT-Ada-Demos und einen Vergleich mit Claude Opus 5.6",
+      "summary": "Upload-Hinweis auf Basis der öffentlichen Videobeschreibung: Das Video zeigt GPT-Ada-Demos und Vergleiche mit Claude Opus 5.6. Die gemeldeten Leistungen sind nicht unabhängig geprüft.",
+      "source": "WorldofAI",
+      "url": "https://www.youtube.com/watch?v=TF2RZWkKkVQ",
+      "category": "Anwendungen",
+      "type": "Video",
+      "tags": [
+        "GPT-Ada",
+        "Claude",
+        "YouTube"
+      ],
+      "image": null
+    },
+    {
+      "id": "youtube-DgNnWKhlo6s",
+      "publishedAt": "2026-12-24",
+      "title": "Kai vergleicht Qwen4 35B und Muse Glimmer 1.5 anhand veröffentlichter Tests",
+      "summary": "Upload-Hinweis auf Basis der offiziellen Videometadaten: Kai stellt bereits veröffentlichte Vergleichstests lokaler Modelle gegenüber. Das Video ist kein kontrollierter neuer Benchmark unter identischen Bedingungen.",
+      "source": "Kai Explains",
+      "url": "https://www.youtube.com/watch?v=DgNnWKhlo6s",
+      "category": "Anwendungen",
+      "type": "Video",
+      "tags": [
+        "Qwen4",
+        "Muse Glimmer 1.5"
+      ],
+      "image": null
+    },
+    {
+      "id": "youtube-bXDvDhMlWl4",
+      "publishedAt": "2026-12-24",
+      "title": "Kai diskutiert Leistungsänderungen und Modell-Fallback bei Claude",
+      "summary": "Upload-Hinweis auf Basis der öffentlichen Videobeschreibung: Thema sind wahrgenommene Leistungsänderungen bei Claude, Modell-Fallbacks und eine Sicherheitsstudie. Ein absichtlicher Leistungsabbau ist damit nicht belegt.",
+      "source": "Kai Explains",
+      "url": "https://www.youtube.com/watch?v=bXDvDhMlWl4",
+      "category": "Anwendungen",
+      "type": "Video",
+      "tags": [
+        "Claude",
+        "Agenten"
+      ],
+      "image": null
+    },
+    {
+      "id": "youtube-Au3czL4O4vA",
+      "publishedAt": "2026-12-24",
+      "title": "Sam Witteveen stellt NVIDIA Dory 2 als Looped Transformer vor",
+      "summary": "Upload-Hinweis auf Basis der Videobeschreibung: Das Video behandelt die einstellbare Anzahl interner Schleifen des 4B-Modells und selbstspekulatives Decoding. Die Entwicklerbenchmarks sind keine unabhängigen Messungen.",
+      "source": "Sam Witteveen",
+      "url": "https://www.youtube.com/watch?v=Au3czL4O4vA",
+      "category": "Anwendungen",
+      "type": "Video",
+      "tags": [
+        "NVIDIA",
+        "Dory 2",
+        "Loop Transformer"
+      ],
+      "image": null
+    },
+    {
+      "id": "youtube-cTz7CE_gXl8",
+      "publishedAt": "2026-12-25",
+      "title": "Prompt Engineering erklärt Ontologien und Knowledge Graphs",
+      "summary": "Upload-Hinweis auf Basis der offiziellen Videometadaten: Das Kurzvideo erläutert anhand eines Beispiels die Unterschiede zwischen einer Ontologie und einem Knowledge Graph.",
+      "source": "Prompt Engineering",
+      "url": "https://www.youtube.com/watch?v=cTz7CE_gXl8",
+      "category": "Anwendungen",
+      "type": "Video",
+      "tags": [
+        "Ontologie",
+        "Knowledge Graph"
+      ],
+      "image": null
+    },
+    {
+      "id": "youtube-cJOP_CEOoLU",
+      "publishedAt": "2026-12-25",
+      "title": "WorldofAI fasst KI-Meldungen zu GLM-5.4, Hy4.1 Flash und Hermes zusammen",
+      "summary": "Upload-Hinweis auf Basis der offiziellen Videobeschreibung: Der Wochenrückblick diskutiert unter anderem GLM-5.4, Hy4.1 Flash und Hermes 1.1. Daneben angesprochene Gerüchte über künftige Modelle gelten nicht als bestätigte Veröffentlichungen.",
+      "source": "WorldofAI",
+      "url": "https://www.youtube.com/watch?v=cJOP_CEOoLU",
+      "category": "Anwendungen",
+      "type": "Video",
+      "tags": [
+        "GLM-5.4",
+        "Hy4.1",
+        "Hermes"
+      ],
+      "image": null
+    },
+    {
+      "id": "youtube-M5pn7z-vQNw",
+      "publishedAt": "2026-12-25",
+      "title": "Kai ordnet NeuralSplice zur Wiederverwendung des Prompt-Cache ein",
+      "summary": "Upload-Hinweis anhand der öffentlichen Videobeschreibung: NeuralSplice verkürzt die Bearbeitung wiederholter langer Prompts über Cache-Wiederverwendung. Die genannte bis zu 83-fache Beschleunigung betrifft ein spezielles Beispiel, nicht die allgemeine Ausgabegeschwindigkeit.",
+      "source": "Kai Explains",
+      "url": "https://www.youtube.com/watch?v=M5pn7z-vQNw",
+      "category": "Anwendungen",
+      "type": "Video",
+      "tags": [
+        "NeuralSplice",
+        "Prompt Cache"
       ],
       "image": null
     }
