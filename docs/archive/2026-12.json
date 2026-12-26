@@ -574,6 +574,119 @@
         "Lokale Inferenz"
       ],
       "image": null
+    },
+    {
+      "id": "hermes-agent-1-0-8",
+      "publishedAt": "2026-12-20",
+      "title": "Hermes Agent 1.0.8 teilt Projekte zwischen Agenten",
+      "summary": "Mehrere Hermes-Agenten können nun auf dasselbe Projekt zugreifen. Geplante Aufgaben lassen sich zeitversetzt starten, und unterschiedliche Webhook-Ereignisse können für einen Lauf gesammelt werden. Das stabile Update ist für CLI, Desktop, Docker und Hermes Cloud verfügbar.",
+      "source": "Nous Research",
+      "url": "https://github.com/NousResearch/hermes-agent/releases/tag/v1.0.8",
+      "category": "Entwicklertools",
+      "type": "Update",
+      "tags": [
+        "Hermes Agent",
+        "Automatisierung",
+        "Webhooks"
+      ],
+      "image": null
+    },
+    {
+      "id": "forasoft-fsbench-qwen4-m4-max",
+      "publishedAt": "2026-12-20",
+      "title": "Qwen4-35B-A3B besteht 31 von 36 Multimedia-Coding-Versuchen",
+      "summary": "Im Test von Fora Soft erzielte Qwen4-35B-A3B in 4-Bit-NVFP4 das beste Ergebnis unter acht getesteten Modellen. Das Team prüfte zwölf Aufgaben zu WebRTC, HLS und Kameracode mit je drei Versuchen auf einem MacBook mit M4 Max und 128 GB. Ollama meldete 22,9 GB für das geladene Modell bei einem 16K-Kontext.",
+      "source": "Fora Soft",
+      "url": "https://www.forasoft.com/blog/article/best-local-llm-for-coding",
+      "category": "Modelle",
+      "type": "Praxistest",
+      "tags": [
+        "Qwen4-35B-A3B",
+        "Ollama",
+        "Apple M4 Max",
+        "NVFP4"
+      ],
+      "image": null
+    },
+    {
+      "id": "opencode-2-6-6-gui-plugins",
+      "publishedAt": "2026-12-20",
+      "title": "OpenCode 2.6.6 bringt experimentelle GUI-Plug-ins in die Weboberfläche",
+      "summary": "OpenCode Web kann experimentelle GUI-Plug-ins laden. Die Desktop-App unterstützt sie jetzt auch an verbundenen Remote-Servern und verwaltet sie getrennt je Server.",
+      "source": "OpenCode",
+      "url": "https://github.com/anomalyco/opencode/releases/tag/v2.6.6",
+      "category": "Entwicklertools",
+      "type": "Update",
+      "tags": [
+        "OpenCode",
+        "Plug-ins"
+      ],
+      "image": null
+    },
+    {
+      "id": "openrouter-mcp-async-tasks",
+      "publishedAt": "2026-12-20",
+      "title": "OpenRouter MCP startet Medien- und Batch-Jobs im Hintergrund",
+      "summary": "Der MCP-Server von OpenRouter gibt für Bild-, Sprach-, Video- und Batch-Jobs sofort eine Aufgaben-ID zurück. Ein kompatibler Client wie Claude Code fragt später das Ergebnis ab. Ältere Clients ohne MCP-Tasks-Unterstützung behalten die bisherige synchrone Schnittstelle.",
+      "source": "OpenRouter",
+      "url": "https://openrouter.ai/docs/guides/overview/mcp-server",
+      "category": "Entwicklertools",
+      "type": "Update",
+      "tags": [
+        "OpenRouter",
+        "MCP",
+        "Claude Code"
+      ],
+      "image": null
+    },
+    {
+      "id": "localix-llx-startup-benchmark",
+      "publishedAt": "2026-12-20",
+      "title": "Localix misst 17 ms Startzeit für den Coding-Agenten llx",
+      "summary": "Localix Lab misst für llx 0.10.0 auf einem Apple M5 im Median 17 ms bis zur Eingabebereitschaft. Der Anbieter startete das Tool zehnmal kalt und rief dabei kein KI-Modell auf. Der Test misst den Start des Terminals, nicht die Dauer oder Qualität einer Coding-Aufgabe.",
+      "source": "Localix Lab",
+      "url": "https://github.com/localixai/localix-cli#measured",
+      "category": "Entwicklertools",
+      "type": "Praxistest",
+      "tags": [
+        "llx",
+        "Coding-Agent",
+        "Apple M5"
+      ],
+      "image": null
+    },
+    {
+      "id": "qwen-code-0-30-9-warm-workers",
+      "publishedAt": "2026-12-20",
+      "title": "Qwen Code 0.30.9 kann lokale Agentenprozesse vorab starten",
+      "summary": "Qwen Code hält auf Wunsch lokale Agentenprozesse für neue Aufträge bereit. Im Projekttest dauerte die Übergabe im Median 13,2 ms statt 780 ms bei einem Kaltstart; das misst nicht die Modellantwort. Die Web Shell zeigt außerdem Diskussion und Änderungen eines Pull Requests direkt neben dem Chat.",
+      "source": "Qwen Code",
+      "url": "https://github.com/QwenLM/qwen-code/releases/tag/v0.30.9",
+      "category": "Entwicklertools",
+      "type": "Update",
+      "tags": [
+        "Qwen Code",
+        "Coding-Agenten",
+        "Web Shell"
+      ],
+      "image": null
+    },
+    {
+      "id": "hips-coding-agent-compatibility-dec20",
+      "publishedAt": "2026-12-20",
+      "title": "HIPS prüft Werkzeugaufrufe mit Claude Code, Codex und OpenCode",
+      "summary": "Im veröffentlichten HIPS-Teststand bestanden 16 Modelle einen vollständigen Werkzeugaufruf in allen drei Coding-Clients. Dazu zählen DeepSeek V4.1 Flash 1214, gpt-oss-20b und Granite 4.2 8B. Der Test prüft die technische Kompatibilität in der HIPS-Umgebung, nicht die Qualität des erzeugten Codes.",
+      "source": "HIPS",
+      "url": "https://hips.com/coding/best-models",
+      "category": "Entwicklertools",
+      "type": "Vergleich",
+      "tags": [
+        "Claude Code",
+        "Codex",
+        "OpenCode",
+        "Tool Calling"
+      ],
+      "image": null
     }
   ]
 }
