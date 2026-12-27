@@ -1,122 +1,7 @@
 {
   "schemaVersion": 1,
-  "updatedAt": "2026-12-26",
+  "updatedAt": "2026-12-27",
   "articles": [
-    {
-      "id": "raschka-dgx-spark-glimmer-dflash2-qwen4",
-      "publishedAt": "2026-12-20",
-      "title": "DGX-Spark-Test: DFlash-2 beschleunigt Muse Glimmer 1.5 um Faktor 2,4 bis 3,7",
-      "summary": "Sebastian Raschka misst mit llama.cpp auf einem DGX Spark bei 512 Eingabetokens 11,7 ohne und 43,4 Ausgabetokens/s mit DFlash-2. Der Speicherbedarf steigt dabei von 19,4 auf 22,0 GiB über dem Leerlauf. Bei 4.096 Eingabetokens erreicht Glimmer 27,9 gegenüber 88,7 Token/s bei Qwen4-35B-A3B mit MTP; die Medianwerte stammen aus je fünf Läufen, nicht aus einem Coding-Qualitätstest.",
-      "source": "Sebastian Raschka",
-      "url": "https://sebastianraschka.com/blog/2026/muse-glimmer-1-5-vs-qwen4.html",
-      "category": "Hardware",
-      "type": "Praxistest",
-      "tags": [
-        "DGX Spark",
-        "Muse Glimmer 1.5",
-        "Qwen4-35B-A3B",
-        "DFlash-2",
-        "llama.cpp"
-      ],
-      "image": null
-    },
-    {
-      "id": "youtube-hm7VqjDkLXA",
-      "publishedAt": "2026-12-21",
-      "title": "WorldofAI bespricht lernende Roboter und Gerüchte zu neuen KI-Modellen",
-      "summary": "Die KI-Rundschau greift Skylark Labs’ CFAM-Ansatz auf. Er soll Robotern helfen, sich nach der Inbetriebnahme an Varianten bekannter Aufgaben anzupassen. Die Folge spricht auch über mögliche neue Modelle; die Spekulationen sind keine bestätigten Releases.",
-      "source": "WorldofAI",
-      "url": "https://www.youtube.com/watch?v=hm7VqjDkLXA",
-      "category": "Anwendungen",
-      "type": "Video",
-      "tags": [
-        "WorldofAI",
-        "Robotik",
-        "CFAM"
-      ],
-      "image": null
-    },
-    {
-      "id": "openai-voyager-gpt-ada",
-      "publishedAt": "2026-12-21",
-      "title": "OpenAI gibt ausgewählten Voyager-Partnern Zugang zu GPT-Ada",
-      "summary": "OpenAI bietet GPT-Ada zunächst ausgewählten Unternehmen und Forschungseinrichtungen an. Das Modell ist nicht allgemein verfügbar. Als Beispiel nennt OpenAI einen internen Test, in dem mit GPT-Ada optimierte GPU-Software den Durchsatz von GPT-6.3 Astra in Codex bei vergleichbarer Latenz um mehr als 30 Prozent erhöhte.",
-      "source": "OpenAI",
-      "url": "https://openai.com/index/voyager/",
-      "category": "Modelle",
-      "type": "Vorschau",
-      "tags": [
-        "GPT-Ada",
-        "Voyager",
-        "Codex",
-        "GPU-Inferenz"
-      ],
-      "image": null
-    },
-    {
-      "id": "llama-cpp-b13561-opencl-iq-moe",
-      "publishedAt": "2026-12-21",
-      "title": "llama.cpp b13561 verlagert quantisierte Modell-Experten auf OpenCL-GPUs",
-      "summary": "Das Update verlagert die Experten einiger IQ-quantisierter MoE-Modelle von der CPU auf die OpenCL-GPU. Im Entwicklertest mit Qwen4-35B-A3B in UD-IQ1_M auf Adreno 850 stieg der Median von 51 auf 127 Token/s bei der Verarbeitung von 128 Eingabetokens und von 6,2 auf 21,7 Token/s bei der Ausgabe von 32 Tokens. Die Zahlen gelten für dieses Setup.",
-      "source": "llama.cpp",
-      "url": "https://github.com/ggml-org/llama.cpp/pull/34622",
-      "category": "Hardware",
-      "type": "Update",
-      "tags": [
-        "llama.cpp",
-        "OpenCL",
-        "Adreno 850",
-        "Qwen4-35B-A3B"
-      ],
-      "image": null
-    },
-    {
-      "id": "youtube-Kk25mhGvTsU",
-      "publishedAt": "2026-12-21",
-      "title": "Kai ordnet JEPA-Vergleiche für Robotersteuerung ein",
-      "summary": "Kai stellt veröffentlichte Ergebnisse zu V-JEPA 2, LeWorldModel und INTACT gegenüber. Er trennt diese Messungen von der unbelegten Behauptung, JEPA sei generell gelöst, und erklärt, warum sich Laufzeiten für Roboterentscheidungen nicht direkt mit allgemeinen Sprachmodell-Benchmarks vergleichen lassen.",
-      "source": "Kai",
-      "url": "https://www.youtube.com/watch?v=Kk25mhGvTsU",
-      "category": "Modelle",
-      "type": "Video",
-      "tags": [
-        "JEPA",
-        "Weltmodelle",
-        "Robotik"
-      ],
-      "image": null
-    },
-    {
-      "id": "youtube-ewlVaxIgn8s",
-      "publishedAt": "2026-12-21",
-      "title": "Sam Witteveen veröffentlicht ein Video mit Qwen4-35B im Titel",
-      "summary": "Upload-Hinweis: Der Videotitel nennt eine verkleinerte Variante von Qwen4-35B. Die Beschreibung nennt dagegen NVIDIA Nemotron Labs Image. Der Inhalt lässt sich aus diesen Angaben nicht eindeutig bestimmen.",
-      "source": "Sam Witteveen",
-      "url": "https://www.youtube.com/watch?v=ewlVaxIgn8s",
-      "category": "Modelle",
-      "type": "Video",
-      "tags": [
-        "Sam Witteveen",
-        "Qwen4"
-      ],
-      "image": null
-    },
-    {
-      "id": "youtube-vTmHKIAgWIw",
-      "publishedAt": "2026-12-21",
-      "title": "Prompt Engineering erklärt INTELLECT-4 und die Laufzeit Prime Agent",
-      "summary": "Das Video erklärt, wie Prime Intellect INTELLECT-4 auf DeepSeek-V4-Flash-Base aufbaut und für die Ausführung in Prime Agent nachtrainiert. Es ordnet ein, welche Schlüsse die veröffentlichten Herstellerbenchmarks über das Zusammenspiel von Modell und Laufzeit zulassen.",
-      "source": "Prompt Engineering",
-      "url": "https://www.youtube.com/watch?v=vTmHKIAgWIw",
-      "category": "Modelle",
-      "type": "Video",
-      "tags": [
-        "INTELLECT-4",
-        "Prime Agent",
-        "Recursive Language Models"
-      ],
-      "image": null
-    },
     {
       "id": "anthropic-claude-opus-sonnet-5-6",
       "publishedAt": "2026-12-21",
@@ -1686,6 +1571,130 @@
         "Higgsfield",
         "GPT-6.3 Astra",
         "Video"
+      ],
+      "image": null
+    },
+    {
+      "id": "hermes-canary-machine-hardware-20261226",
+      "publishedAt": "2026-12-26",
+      "title": "Hermes Agent 1.1.1 Canary übergibt Hardwaredaten und Einsatzzweck von Rechnern an das Modell",
+      "summary": "Hermes erfasst für konfigurierte SSH-Rechner unter anderem CPU, RAM, GPU und Grafikspeicher; Anwender können deren Zweck beschreiben. Der Agent erhält diese Angaben ebenso wie Daten zum verbundenen Anwendergerät als Kontext, um geeignete Ausführungsorte besser auszuwählen. Die Funktion ist in einem experimentellen Canary-Build enthalten; ein besseres Routing ist noch nicht durch Vergleichsmessungen belegt.",
+      "source": "Nous Research",
+      "url": "https://github.com/NousResearch/hermes-agent/releases/tag/canary.20261226T205946Z-v1.1.1",
+      "category": "Entwicklertools",
+      "type": "Update",
+      "tags": [
+        "Hermes Agent",
+        "SSH",
+        "Hardware",
+        "Agenten"
+      ],
+      "image": null
+    },
+    {
+      "id": "warpgrid-0-12-1",
+      "publishedAt": "2026-12-26",
+      "title": "WarpGrid 0.12.1 beschleunigt lange Hy4.1-Flash-Eingaben und parallele Anfragen",
+      "summary": "Auf einem DGX Spark mit 128 GB meldet der Entwickler für Hy4.1 Flash FITQ2 bei 16K Eingabetokens 901 auf 1.447 Tokens/s Prefill; die mittlere Ausgaberate einer einzelnen Anfrage bleibt bei rund 32 Tokens/s. Vier parallele Code-Anfragen erreichen zusammen 127,36 Tokens/s mit DFly2.1. Auf Strix Halo wurden bei 233K kalten Eingabetokens rund 320 Sekunden bis zum ersten Token gemessen; das sind Anbieterwerte unter konkreten Testbedingungen.",
+      "source": "WarpGrid",
+      "url": "https://github.com/cglab-public/warpgrid/releases/tag/v0.12.1",
+      "category": "Hardware",
+      "type": "Update",
+      "tags": [
+        "WarpGrid",
+        "Hy4.1 Flash",
+        "DGX Spark",
+        "Strix Halo",
+        "DFly2.1"
+      ],
+      "image": null
+    },
+    {
+      "id": "magnitude-0-3-55",
+      "publishedAt": "2026-12-26",
+      "title": "Magnitude 0.3.55 verbessert Mehr-GPU-Speicherplanung und lange Prefills",
+      "summary": "Der lokale Inferenz- und Agenten-Stack berücksichtigt den KV-Cache des Draft-Modells besser bei der Verteilung über unterschiedlich große GPUs. Regelmäßige SSE-Keepalives halten Streaming-Verbindungen während langer Eingaben offen; komplexe Tool-Schemata etwa für Muse Glimmer 1.5 werden besser verarbeitet. Das Update behebt außerdem Vulkan-Speicherspitzen beim Shaderbau und stellt die Verarbeitung von Dokumentanhängen wieder her.",
+      "source": "Magnitude",
+      "url": "https://github.com/magnitudedev/magnitude/releases/tag/@magnitudedev%2Fcli@0.3.55",
+      "category": "Entwicklertools",
+      "type": "Update",
+      "tags": [
+        "Magnitude",
+        "Multi-GPU",
+        "Vulkan",
+        "Muse Glimmer",
+        "Tool Calling"
+      ],
+      "image": null
+    },
+    {
+      "id": "qwen-code-nightly-20261226-attention",
+      "publishedAt": "2026-12-26",
+      "title": "Qwen Code 0.32 Nightly markiert wartende Agentensitzungen im Web Shell",
+      "summary": "Die Vorschau zeigt ausstehende Bestätigungen und Rückfragen getrennt in der Sitzungsübersicht an, auch bei nicht ausgewählten Managed Sessions. Bestimmte gehostete Sitzungen mit MCP-Servern oder Hooks können strukturierte Fragen stellen und nach einem Neustart des Harness fortsetzen. Die Änderungen sind in einem Nightly-Build enthalten; die UI-Tests erfolgten unter Linux mit simulierten APIs.",
+      "source": "Qwen Code",
+      "url": "https://github.com/QwenLM/qwen-code/releases/tag/v0.32.0-nightly.20261226.5f94f7f4",
+      "category": "Entwicklertools",
+      "type": "Update",
+      "tags": [
+        "Qwen Code",
+        "Agenten",
+        "MCP",
+        "Web Shell"
+      ],
+      "image": null
+    },
+    {
+      "id": "onw-3-21-intel-npu",
+      "publishedAt": "2026-12-26",
+      "title": "onw 3.21 bringt llm-jp 4.2 8B auf Intel-NPUs und verbessert 4-Bit-Gewichte",
+      "summary": "Der OpenVINO-basierte Runtime-Anbieter meldet für llm-jp-4.2-8B-thinking mit EAGLE-3 und NF4 auf Lunar Lake und Panther Lake 17–28 Ausgabetokens/s je nach Aufgabe. Version 3.21.1 quantisiert weitere Modelle mit GPTQ neu; Qwen3.5-9B NF4 erreicht in einem 400-Positionen-Test 92,0 % Übereinstimmung der jeweils wahrscheinlichsten Tokens mit BF16 statt 86,3 %. Die Werte stammen vom Entwickler und messen keine allgemeine Aufgabenqualität.",
+      "source": "ryugyosoft / onw",
+      "url": "https://huggingface.co/ryugyosoft/onw/blob/main/CHANGELOG_en.md",
+      "category": "Hardware",
+      "type": "Update",
+      "tags": [
+        "OpenVINO",
+        "Intel NPU",
+        "onw",
+        "GPTQ",
+        "llm-jp 4.2"
+      ],
+      "image": null
+    },
+    {
+      "id": "llamacpp-b13724-intel-f16-kv",
+      "publishedAt": "2026-12-26",
+      "title": "llama.cpp b13724 beschleunigt die Ausgabe mit langem F16-KV-Cache auf Intel Xe2",
+      "summary": "Der neue SYCL-DPAS-Kernel nutzt geladene KV-Daten für mehr Attention-Heads gemeinsam. Ein Entwicklertest auf Intel Arc Pro B60 bei 131.072 Kontexttokens meldet für Muse Glimmer 1.5 30B UD-Q5_K_M einen Anstieg von 15,90 auf 19,19 Ausgabetokens/s. Bei 0 und 8.192 Kontexttokens änderte sich die Geschwindigkeit nicht messbar; andere Xe2-GPUs wurden nicht getestet.",
+      "source": "llama.cpp",
+      "url": "https://github.com/ggml-org/llama.cpp/pull/35447",
+      "category": "Hardware",
+      "type": "Update",
+      "tags": [
+        "llama.cpp",
+        "SYCL",
+        "Intel Arc Pro B60",
+        "Muse Glimmer 1.5",
+        "KV Cache"
+      ],
+      "image": null
+    },
+    {
+      "id": "llamacpp-b13725-moe-cache-fit",
+      "publishedAt": "2026-12-27",
+      "title": "llama.cpp b13725 korrigiert die automatische MoE-Cache-Anpassung für mehrere GPUs",
+      "summary": "Die Option --moe-cache-fit versucht bei knappen oder ungleich großen GPUs zusätzliche kleinere Cache-Konfigurationen, bevor sie aufgibt. Der Entwickler zeigt mit Gemma 4 26B-A4B UD-IQ4_NL und künstlich begrenztem VRAM, dass die Anpassung nun einen Cache findet, statt den bisherigen Pfad ohne Cache zu wählen. Eine allgemeine Beschleunigung durch diese Fehlerkorrektur ist noch nicht belegt.",
+      "source": "llama.cpp",
+      "url": "https://github.com/ggml-org/llama.cpp/pull/35961",
+      "category": "Entwicklertools",
+      "type": "Update",
+      "tags": [
+        "llama.cpp",
+        "Mixture of Experts",
+        "Multi-GPU",
+        "Vulkan",
+        "Gemma 4"
       ],
       "image": null
     }

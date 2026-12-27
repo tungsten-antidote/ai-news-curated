@@ -1,6 +1,6 @@
 {
   "schemaVersion": 1,
-  "updatedAt": "2026-12-26",
+  "updatedAt": "2026-12-27",
   "articles": [
     {
       "id": "youtube-6W3FUlPMqfw",
@@ -685,6 +685,121 @@
         "Codex",
         "OpenCode",
         "Tool Calling"
+      ],
+      "image": null
+    },
+    {
+      "id": "raschka-dgx-spark-glimmer-dflash2-qwen4",
+      "publishedAt": "2026-12-20",
+      "title": "DGX-Spark-Test: DFlash-2 beschleunigt Muse Glimmer 1.5 um Faktor 2,4 bis 3,7",
+      "summary": "Sebastian Raschka misst mit llama.cpp auf einem DGX Spark bei 512 Eingabetokens 11,7 ohne und 43,4 Ausgabetokens/s mit DFlash-2. Der Speicherbedarf steigt dabei von 19,4 auf 22,0 GiB über dem Leerlauf. Bei 4.096 Eingabetokens erreicht Glimmer 27,9 gegenüber 88,7 Token/s bei Qwen4-35B-A3B mit MTP; die Medianwerte stammen aus je fünf Läufen, nicht aus einem Coding-Qualitätstest.",
+      "source": "Sebastian Raschka",
+      "url": "https://sebastianraschka.com/blog/2026/muse-glimmer-1-5-vs-qwen4.html",
+      "category": "Hardware",
+      "type": "Praxistest",
+      "tags": [
+        "DGX Spark",
+        "Muse Glimmer 1.5",
+        "Qwen4-35B-A3B",
+        "DFlash-2",
+        "llama.cpp"
+      ],
+      "image": null
+    },
+    {
+      "id": "youtube-hm7VqjDkLXA",
+      "publishedAt": "2026-12-21",
+      "title": "WorldofAI bespricht lernende Roboter und Gerüchte zu neuen KI-Modellen",
+      "summary": "Die KI-Rundschau greift Skylark Labs’ CFAM-Ansatz auf. Er soll Robotern helfen, sich nach der Inbetriebnahme an Varianten bekannter Aufgaben anzupassen. Die Folge spricht auch über mögliche neue Modelle; die Spekulationen sind keine bestätigten Releases.",
+      "source": "WorldofAI",
+      "url": "https://www.youtube.com/watch?v=hm7VqjDkLXA",
+      "category": "Anwendungen",
+      "type": "Video",
+      "tags": [
+        "WorldofAI",
+        "Robotik",
+        "CFAM"
+      ],
+      "image": null
+    },
+    {
+      "id": "openai-voyager-gpt-ada",
+      "publishedAt": "2026-12-21",
+      "title": "OpenAI gibt ausgewählten Voyager-Partnern Zugang zu GPT-Ada",
+      "summary": "OpenAI bietet GPT-Ada zunächst ausgewählten Unternehmen und Forschungseinrichtungen an. Das Modell ist nicht allgemein verfügbar. Als Beispiel nennt OpenAI einen internen Test, in dem mit GPT-Ada optimierte GPU-Software den Durchsatz von GPT-6.3 Astra in Codex bei vergleichbarer Latenz um mehr als 30 Prozent erhöhte.",
+      "source": "OpenAI",
+      "url": "https://openai.com/index/voyager/",
+      "category": "Modelle",
+      "type": "Vorschau",
+      "tags": [
+        "GPT-Ada",
+        "Voyager",
+        "Codex",
+        "GPU-Inferenz"
+      ],
+      "image": null
+    },
+    {
+      "id": "llama-cpp-b13561-opencl-iq-moe",
+      "publishedAt": "2026-12-21",
+      "title": "llama.cpp b13561 verlagert quantisierte Modell-Experten auf OpenCL-GPUs",
+      "summary": "Das Update verlagert die Experten einiger IQ-quantisierter MoE-Modelle von der CPU auf die OpenCL-GPU. Im Entwicklertest mit Qwen4-35B-A3B in UD-IQ1_M auf Adreno 850 stieg der Median von 51 auf 127 Token/s bei der Verarbeitung von 128 Eingabetokens und von 6,2 auf 21,7 Token/s bei der Ausgabe von 32 Tokens. Die Zahlen gelten für dieses Setup.",
+      "source": "llama.cpp",
+      "url": "https://github.com/ggml-org/llama.cpp/pull/34622",
+      "category": "Hardware",
+      "type": "Update",
+      "tags": [
+        "llama.cpp",
+        "OpenCL",
+        "Adreno 850",
+        "Qwen4-35B-A3B"
+      ],
+      "image": null
+    },
+    {
+      "id": "youtube-Kk25mhGvTsU",
+      "publishedAt": "2026-12-21",
+      "title": "Kai ordnet JEPA-Vergleiche für Robotersteuerung ein",
+      "summary": "Kai stellt veröffentlichte Ergebnisse zu V-JEPA 2, LeWorldModel und INTACT gegenüber. Er trennt diese Messungen von der unbelegten Behauptung, JEPA sei generell gelöst, und erklärt, warum sich Laufzeiten für Roboterentscheidungen nicht direkt mit allgemeinen Sprachmodell-Benchmarks vergleichen lassen.",
+      "source": "Kai",
+      "url": "https://www.youtube.com/watch?v=Kk25mhGvTsU",
+      "category": "Modelle",
+      "type": "Video",
+      "tags": [
+        "JEPA",
+        "Weltmodelle",
+        "Robotik"
+      ],
+      "image": null
+    },
+    {
+      "id": "youtube-ewlVaxIgn8s",
+      "publishedAt": "2026-12-21",
+      "title": "Sam Witteveen veröffentlicht ein Video mit Qwen4-35B im Titel",
+      "summary": "Upload-Hinweis: Der Videotitel nennt eine verkleinerte Variante von Qwen4-35B. Die Beschreibung nennt dagegen NVIDIA Nemotron Labs Image. Der Inhalt lässt sich aus diesen Angaben nicht eindeutig bestimmen.",
+      "source": "Sam Witteveen",
+      "url": "https://www.youtube.com/watch?v=ewlVaxIgn8s",
+      "category": "Modelle",
+      "type": "Video",
+      "tags": [
+        "Sam Witteveen",
+        "Qwen4"
+      ],
+      "image": null
+    },
+    {
+      "id": "youtube-vTmHKIAgWIw",
+      "publishedAt": "2026-12-21",
+      "title": "Prompt Engineering erklärt INTELLECT-4 und die Laufzeit Prime Agent",
+      "summary": "Das Video erklärt, wie Prime Intellect INTELLECT-4 auf DeepSeek-V4-Flash-Base aufbaut und für die Ausführung in Prime Agent nachtrainiert. Es ordnet ein, welche Schlüsse die veröffentlichten Herstellerbenchmarks über das Zusammenspiel von Modell und Laufzeit zulassen.",
+      "source": "Prompt Engineering",
+      "url": "https://www.youtube.com/watch?v=vTmHKIAgWIw",
+      "category": "Modelle",
+      "type": "Video",
+      "tags": [
+        "INTELLECT-4",
+        "Prime Agent",
+        "Recursive Language Models"
       ],
       "image": null
     }
