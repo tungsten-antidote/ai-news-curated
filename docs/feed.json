@@ -3,74 +3,6 @@
   "updatedAt": "2026-12-27",
   "articles": [
     {
-      "id": "anthropic-claude-opus-sonnet-5-6",
-      "publishedAt": "2026-12-21",
-      "title": "Anthropic veröffentlicht Claude Opus 5.6 und Sonnet 5.6 zu unveränderten Tokenpreisen",
-      "summary": "Die neuen Modelle sind in der API, den Claude-Apps und Claude Code verfügbar; Sonnet auch im kostenlosen Claude-Chat. Opus kostet weiterhin 4/20 US-Dollar und Sonnet 2/10 US-Dollar pro Million Eingabe-/Ausgabetokens; Enterprise-Kunden müssen sie zunächst aktivieren. Beide Modelle verbessern laut Anthropic Coding und Analyse, garantieren bei strukturierten Ausgaben aber keine Schemaübereinstimmung mehr.",
-      "source": "Anthropic",
-      "url": "https://claude.com/changelog/claude-opus-5-6-and-sonnet-5-6",
-      "category": "Modelle",
-      "type": "Release",
-      "tags": [
-        "Claude Opus 5.6",
-        "Claude Sonnet 5.6",
-        "Claude Code",
-        "API"
-      ],
-      "image": null
-    },
-    {
-      "id": "inclusionai-finerich-weights",
-      "publishedAt": "2026-12-21",
-      "title": "inclusionAI veröffentlicht FineRich-Modelle mit 4B, 8B und 27B Parametern",
-      "summary": "FineRich liest kleine Texte in Bildern, findet passende Bildregionen und rekonstruiert Tabellen. Am 21. Dezember wurden Gewichte für alle drei Modellgrößen bei Hugging Face hochgeladen; das Forscherteam stellt auch 2.190 Testbeispiele in FRBench bereit. Die aktuelle Modellkarte nennt keine eindeutige Lizenz für die Gewichte.",
-      "source": "inclusionAI",
-      "url": "https://huggingface.co/inclusionAI/finerich_27B",
-      "category": "Modelle",
-      "type": "Release",
-      "tags": [
-        "FineRich",
-        "OCR",
-        "VLM",
-        "Dokumentenverarbeitung"
-      ],
-      "image": null
-    },
-    {
-      "id": "maincode-matilda-quokka-prediction-head",
-      "publishedAt": "2026-12-21",
-      "title": "Maincode ergänzt Matilda Quokka 1 40B um spekulative Dekodierung",
-      "summary": "Maincode stellt einen rund 0,85 GB großen Zusatz für beschleunigte Textgenerierung bereit; die Hauptgewichte bleiben unverändert. Matilda Quokka 1 kombiniert Schichten zweier vortrainierter 27B-Qwen-Modelle und unterstützt Text sowie Bilder. Die neue Funktion benötigt das passende vLLM-Plug-in und wird in SGLang nicht genutzt.",
-      "source": "Maincode",
-      "url": "https://huggingface.co/Maincode/Matilda-Quokka-1-40B",
-      "category": "Modelle",
-      "type": "Update",
-      "tags": [
-        "Matilda Quokka 1",
-        "Open Weights",
-        "Speculative Decoding",
-        "vLLM"
-      ],
-      "image": null
-    },
-    {
-      "id": "meta-actionmeshv2-weights",
-      "publishedAt": "2026-12-21",
-      "title": "Meta ActionMeshV2 animiert vorhandene 3D-Modelle anhand eines Videos",
-      "summary": "ActionMeshV2 überträgt Bewegungen aus einem Video auf ein 3D-Mesh oder eine Gaussian-Splatting-Repräsentation. Das Modell erzeugt Bewegungen für 128 Verformungspunkte und belässt bei einem vorhandenen Mesh dessen Topologie, UV-Koordinaten und Texturen. Die Gewichte sind unter einer nichtkommerziellen Forschungslizenz verfügbar.",
-      "source": "Meta",
-      "url": "https://huggingface.co/facebook/ActionMeshV2",
-      "category": "Anwendungen",
-      "type": "Release",
-      "tags": [
-        "ActionMeshV2",
-        "3D",
-        "Animation",
-        "Open Weights"
-      ],
-      "image": null
-    },
-    {
       "id": "opencode-native-preview-7",
       "publishedAt": "2026-12-21",
       "title": "OpenCode Native Preview 7 erweitert den Rust-Terminalclient um Agentenübersicht",
@@ -1681,6 +1613,40 @@
       "image": null
     },
     {
+      "id": "alloy-161m-preview",
+      "publishedAt": "2026-12-26",
+      "title": "Alloy-161M kombiniert rekurrenten Speicher, Faltungen und Attention",
+      "summary": "Lantern Field veröffentlicht Basis- und Chat-Gewichte eines von Grund auf trainierten Sprachmodells mit 160,7 Millionen Parametern, 8.192 Kontexttokens und Apache-2.0-Lizenz. Der Entwickler meldet 11,85 Milliarden Trainingstargets und direkte Trainingskosten unter 100 US-Dollar, ohne vorherige Experimente, Datenaufbereitung und Hardware. Das Basismodell erzielt im Entwicklertest 39,29 % bei HellaSwag und 66,00 % bei PIQA; unabhängige Tests fehlen.",
+      "source": "Lantern Field",
+      "url": "https://huggingface.co/Lantern-Field/Alloy-161M-Base-Preview",
+      "category": "Modelle",
+      "type": "Release",
+      "tags": [
+        "Alloy",
+        "Hybridarchitektur",
+        "Open Weights",
+        "Recurrent Memory"
+      ],
+      "image": null
+    },
+    {
+      "id": "lift-1b-weights-20261226",
+      "publishedAt": "2026-12-26",
+      "title": "LIFT-1B: Gewichte eines Transformers mit Rückkopplung der Tokenverteilung verfügbar",
+      "summary": "LIFT führt bei der Generierung die vorherige Vorhersage als gewichteten Embedding-Vektor zurück ins Modell. Der neue Apache-2.0-Checkpoint enthält 1,53 Milliarden Parameter insgesamt und erreicht nach Angaben der Autoren auf C4 eine Perplexität von 18,81 gegenüber 19,79 beim Transformer mit gleicher Trainingsdatenmenge. In der Standard-Betriebsart verarbeitet LIFT auch den Prompt sequenziell Token für Token; ein Laufzeitvorteil ist damit nicht belegt.",
+      "source": "LIFT / Hugging Face",
+      "url": "https://huggingface.co/dorti/LIFT-1B",
+      "category": "Forschung",
+      "type": "Modellrelease",
+      "tags": [
+        "LIFT",
+        "Transformer",
+        "Latent Feedback",
+        "Open Weights"
+      ],
+      "image": null
+    },
+    {
       "id": "llamacpp-b13725-moe-cache-fit",
       "publishedAt": "2026-12-27",
       "title": "llama.cpp b13725 korrigiert die automatische MoE-Cache-Anpassung für mehrere GPUs",
@@ -1695,6 +1661,41 @@
         "Multi-GPU",
         "Vulkan",
         "Gemma 4"
+      ],
+      "image": null
+    },
+    {
+      "id": "llamacpp-b13729-vulkan-iq2",
+      "publishedAt": "2026-12-27",
+      "title": "llama.cpp b13729 beschleunigt IQ2-Ausgabe auf RTX 3090 mit Vulkan",
+      "summary": "Neue Integer-Dot-Product-Shader beschleunigen die Matrix-Vektor-Berechnung für mehrere IQ2-, IQ3- und IQ4-Quantisierungen. Im Entwicklertest mit Qwen3.8-27B UD-IQ2_S auf einer RTX 3090 steigt die Ausgaberate von 38,54 auf 47,98 Tokens/s (+24,5 %); die Promptverarbeitung bleibt nahezu unverändert. Für AMD wurde der bisherige Pfad bei einzelnen IQ2/IQ3-Tokens nach einer Regression beibehalten.",
+      "source": "llama.cpp",
+      "url": "https://github.com/ggml-org/llama.cpp/pull/34121",
+      "category": "Hardware",
+      "type": "Update",
+      "tags": [
+        "llama.cpp",
+        "Vulkan",
+        "RTX 3090",
+        "Qwen3.8-27B",
+        "Quantisierung"
+      ],
+      "image": null
+    },
+    {
+      "id": "hermes-canary-inbox-web-20261227",
+      "publishedAt": "2026-12-27",
+      "title": "Hermes Agent 1.1.1 Canary reduziert Datenbankabfragen und Web-Oberflächenlatenz",
+      "summary": "Die neue Canary-Version bündelt die Abfragen für die Aufgaben-Inbox und vereinfacht die JSON-Erzeugung für Gesprächslisten. Im Entwicklertest sinkt die Zahl der SQL-Abfragen bei 103 Inbox-Einträgen von 207 auf 2; die Antwortzeit fällt im unbelasteten Test von 23,02 auf 7,66 ms. Ein weiterer synthetischer Test mit 3.000 Chats meldet für die Sidebar 61,73 gegenüber 23,81 ms; das sind Servermessungen, keine gemessenen Ladezeiten am Endgerät.",
+      "source": "Nous Research",
+      "url": "https://github.com/NousResearch/hermes-agent/releases/tag/canary.20261227T064431Z-v1.1.1",
+      "category": "Entwicklertools",
+      "type": "Update",
+      "tags": [
+        "Hermes Agent",
+        "Canary",
+        "SQLite",
+        "Web UI"
       ],
       "image": null
     }

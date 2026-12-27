@@ -802,6 +802,74 @@
         "Recursive Language Models"
       ],
       "image": null
+    },
+    {
+      "id": "anthropic-claude-opus-sonnet-5-6",
+      "publishedAt": "2026-12-21",
+      "title": "Anthropic veröffentlicht Claude Opus 5.6 und Sonnet 5.6 zu unveränderten Tokenpreisen",
+      "summary": "Die neuen Modelle sind in der API, den Claude-Apps und Claude Code verfügbar; Sonnet auch im kostenlosen Claude-Chat. Opus kostet weiterhin 4/20 US-Dollar und Sonnet 2/10 US-Dollar pro Million Eingabe-/Ausgabetokens; Enterprise-Kunden müssen sie zunächst aktivieren. Beide Modelle verbessern laut Anthropic Coding und Analyse, garantieren bei strukturierten Ausgaben aber keine Schemaübereinstimmung mehr.",
+      "source": "Anthropic",
+      "url": "https://claude.com/changelog/claude-opus-5-6-and-sonnet-5-6",
+      "category": "Modelle",
+      "type": "Release",
+      "tags": [
+        "Claude Opus 5.6",
+        "Claude Sonnet 5.6",
+        "Claude Code",
+        "API"
+      ],
+      "image": null
+    },
+    {
+      "id": "inclusionai-finerich-weights",
+      "publishedAt": "2026-12-21",
+      "title": "inclusionAI veröffentlicht FineRich-Modelle mit 4B, 8B und 27B Parametern",
+      "summary": "FineRich liest kleine Texte in Bildern, findet passende Bildregionen und rekonstruiert Tabellen. Am 21. Dezember wurden Gewichte für alle drei Modellgrößen bei Hugging Face hochgeladen; das Forscherteam stellt auch 2.190 Testbeispiele in FRBench bereit. Die aktuelle Modellkarte nennt keine eindeutige Lizenz für die Gewichte.",
+      "source": "inclusionAI",
+      "url": "https://huggingface.co/inclusionAI/finerich_27B",
+      "category": "Modelle",
+      "type": "Release",
+      "tags": [
+        "FineRich",
+        "OCR",
+        "VLM",
+        "Dokumentenverarbeitung"
+      ],
+      "image": null
+    },
+    {
+      "id": "maincode-matilda-quokka-prediction-head",
+      "publishedAt": "2026-12-21",
+      "title": "Maincode ergänzt Matilda Quokka 1 40B um spekulative Dekodierung",
+      "summary": "Maincode stellt einen rund 0,85 GB großen Zusatz für beschleunigte Textgenerierung bereit; die Hauptgewichte bleiben unverändert. Matilda Quokka 1 kombiniert Schichten zweier vortrainierter 27B-Qwen-Modelle und unterstützt Text sowie Bilder. Die neue Funktion benötigt das passende vLLM-Plug-in und wird in SGLang nicht genutzt.",
+      "source": "Maincode",
+      "url": "https://huggingface.co/Maincode/Matilda-Quokka-1-40B",
+      "category": "Modelle",
+      "type": "Update",
+      "tags": [
+        "Matilda Quokka 1",
+        "Open Weights",
+        "Speculative Decoding",
+        "vLLM"
+      ],
+      "image": null
+    },
+    {
+      "id": "meta-actionmeshv2-weights",
+      "publishedAt": "2026-12-21",
+      "title": "Meta ActionMeshV2 animiert vorhandene 3D-Modelle anhand eines Videos",
+      "summary": "ActionMeshV2 überträgt Bewegungen aus einem Video auf ein 3D-Mesh oder eine Gaussian-Splatting-Repräsentation. Das Modell erzeugt Bewegungen für 128 Verformungspunkte und belässt bei einem vorhandenen Mesh dessen Topologie, UV-Koordinaten und Texturen. Die Gewichte sind unter einer nichtkommerziellen Forschungslizenz verfügbar.",
+      "source": "Meta",
+      "url": "https://huggingface.co/facebook/ActionMeshV2",
+      "category": "Anwendungen",
+      "type": "Release",
+      "tags": [
+        "ActionMeshV2",
+        "3D",
+        "Animation",
+        "Open Weights"
+      ],
+      "image": null
     }
   ]
 }
