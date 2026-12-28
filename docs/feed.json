@@ -3,150 +3,6 @@
   "updatedAt": "2026-12-28",
   "articles": [
     {
-      "id": "neuphonic-neutts-mini-1",
-      "publishedAt": "2026-12-22",
-      "title": "NeuTTS Mini 1 erzeugt Sprache lokal auf CPUs und Smartphones",
-      "summary": "Neuphonic veröffentlicht ein Sprachsynthesemodell mit rund 47 Millionen Parametern inklusive Audiodecoder, Streaming und Wortzeitmarken in neun Sprachen, darunter Deutsch. Der Anbieter misst auf 43 Android-Geräten bei kurzen englischen Sätzen im Median 47 ms bis zum ersten hörbaren Ton und 206 MB Spitzen-RAM; der Test nutzt einen früheren Decoder. Der rund 80 MB große Basisdownload erfordert die Zustimmung zur NeuTTS Open License 1.1.",
-      "source": "Neuphonic",
-      "url": "https://huggingface.co/neuphonic/neutts-mini-1",
-      "category": "Modelle",
-      "type": "Release",
-      "tags": [
-        "NeuTTS Mini 1",
-        "TTS",
-        "Android",
-        "CPU",
-        "Lokale Inferenz"
-      ],
-      "image": null
-    },
-    {
-      "id": "opencode-2-6-7-export-persistent",
-      "publishedAt": "2026-12-22",
-      "title": "OpenCode 2.6.7 exportiert Sitzungen als Markdown und erweitert Persistent Mode",
-      "summary": "Auf Desktop und Web lassen sich Sitzungsverläufe jetzt als Markdown oder JSON exportieren. Persistent Mode steht für weitere kompatible Modelle der Responses API zur Verfügung; lokale HTML-Dateien erhalten eine Vorschau im Dateipanel. Die zuvor im Entwicklungsbranch integrierten Decision-API-Routen für Azure und Vertex AI sind ebenfalls Teil dieses Releases.",
-      "source": "OpenCode",
-      "url": "https://github.com/anomalyco/opencode/releases/tag/v2.6.7",
-      "category": "Entwicklertools",
-      "type": "Update",
-      "tags": [
-        "OpenCode",
-        "Markdown",
-        "Persistent Mode",
-        "Decision Models"
-      ],
-      "image": null
-    },
-    {
-      "id": "llama-cpp-b13608-draft-memory-fit",
-      "publishedAt": "2026-12-22",
-      "title": "llama.cpp b13608 berücksichtigt DFlash-Draft-Modelle bei der automatischen VRAM-Aufteilung",
-      "summary": "Die Optionen --fit und --moe-cache-fit berechnen den Speicherbedarf von Ziel- und Draft-Modell nun gemeinsam und halten die Draft-Microbatch kleiner, wenn die automatische Anpassung sie sonst vergrößern würde. Ein Entwicklertest mit Qwen4-35B-A3B Q4_K_M auf RTX PRO 6000 Blackwell, begrenzt auf 16 GB Gerätespeicher, steigt bei 20 gemischten Prompts von 184 auf 226 Ausgabetokens/s gegenüber der ersten Teilkorrektur. Das ist ein Test dieser Konfiguration, keine allgemeine Leistungszusage.",
-      "source": "llama.cpp",
-      "url": "https://github.com/ggml-org/llama.cpp/pull/35189",
-      "category": "Entwicklertools",
-      "type": "Vorschau",
-      "tags": [
-        "llama.cpp",
-        "DFlash-2",
-        "Qwen4-35B-A3B",
-        "VRAM"
-      ],
-      "image": null
-    },
-    {
-      "id": "llama-cpp-b13636-fp8-kv-vulkan",
-      "publishedAt": "2026-12-22",
-      "title": "llama.cpp b13636 unterstützt FP8-KV-Cache in Vulkan Flash Attention",
-      "summary": "Der Vulkan-Pfad kann FP8-Schlüssel und -Werte für Flash Attention verarbeiten und nutzt auf geeigneter Hardware FP8-Matrixbeschleunigung. Im Entwicklertest steigt auf Radeon AI PRO R9700 die Eingabeverarbeitung von Llama 3.1 8B Q6_K bei 65.536 Kontexttokens von 1.294 auf 1.767 Tokens/s gegenüber F16-KV. Auf NVIDIA GB10 ist der Effekt beim getesteten Modell kleiner; die Messungen belegen keinen generellen Gewinn für alle Modelle.",
-      "source": "llama.cpp",
-      "url": "https://github.com/ggml-org/llama.cpp/pull/35377",
-      "category": "Entwicklertools",
-      "type": "Vorschau",
-      "tags": [
-        "llama.cpp",
-        "Vulkan",
-        "FP8",
-        "KV-Cache",
-        "Radeon AI PRO R9700",
-        "GB10"
-      ],
-      "image": null
-    },
-    {
-      "id": "llama-cpp-b13623-intel-b70-flash-attention",
-      "publishedAt": "2026-12-22",
-      "title": "llama.cpp b13623 beschleunigt Flash Attention auf Intel Arc Pro B70 unter Linux",
-      "summary": "Die Vulkan-Änderung vermeidet das Auslagern von Registerdaten in den Speicher und optimiert die generischen GPU-Kernels für Intel-Treiber ANV. Im Entwicklertest mit Qwen4-35B-A3B Q4_K_M und einem Kontext von 8.192 Tokens steigt die Verarbeitung einer 512-Token-Eingabe von 1.187 auf 1.703 Tokens/s, während die Ausgaberate nahe 66 Tokens/s bleibt. Gemessen wurde mit einer Entwicklungsfassung von Mesa.",
-      "source": "llama.cpp",
-      "url": "https://github.com/ggml-org/llama.cpp/pull/35083",
-      "category": "Entwicklertools",
-      "type": "Vorschau",
-      "tags": [
-        "llama.cpp",
-        "Intel Arc Pro B70",
-        "Vulkan",
-        "Qwen4-35B-A3B",
-        "Prefill"
-      ],
-      "image": null
-    },
-    {
-      "id": "youtube-i3x7ErmNEBU",
-      "publishedAt": "2026-12-22",
-      "title": "Alex Ziskind testet KI-gestützte Optimierung lokaler Inferenz auf AMD-Hardware",
-      "summary": "Laut Videobeschreibung erhält ein KI-Agent das Ziel, die Leistung von llama.cpp auf AMD-Hardware zu verdoppeln. Das Video behandelt Speicherengpässe, eine eigene Inferenz-Engine und GPU-Optimierungen. Ob und unter welchen Bedingungen das Ziel erreicht wurde, geht aus der Beschreibung allein nicht hervor.",
-      "source": "Alex Ziskind",
-      "url": "https://www.youtube.com/watch?v=i3x7ErmNEBU",
-      "category": "Hardware",
-      "type": "Video",
-      "tags": [
-        "AMD",
-        "llama.cpp",
-        "Inferenz-Engine",
-        "Coding-Agent"
-      ],
-      "image": null
-    },
-    {
-      "id": "huggingface-local-llm-leaderboard",
-      "publishedAt": "2026-12-22",
-      "title": "Hugging Face startet einen Vergleich für quantisierte lokale Sprachmodelle",
-      "summary": "Das Local LLM Leaderboard vergleicht konkrete Modellgewichte und Laufzeitumgebungen anhand von Qualität, Speicherbedarf und Zeit pro Aufgabe. Der Local AI Intelligence Index v0.1 setzt sich zu gleichen Teilen aus DeepSWE (113 Aufgaben) und Terminal-Bench 2.1 (88 Aufgaben) zusammen; der Speicherbedarf ist für 262.144 Kontexttokens berechnet. Selbst betriebene Modelle werden auf NVIDIA H200 oder RTX PRO 6000 getestet, einige Ergebnisse sind noch vorläufig.",
-      "source": "Hugging Face OpenEvals",
-      "url": "https://huggingface.co/spaces/OpenEvals/local-llm-leaderboard",
-      "category": "Modelle",
-      "type": "Benchmark",
-      "tags": [
-        "Local LLM Leaderboard",
-        "Quantisierung",
-        "DeepSWE",
-        "Terminal-Bench",
-        "VRAM"
-      ],
-      "image": null
-    },
-    {
-      "id": "hermes-rtx5080-five-model-coding-comparison",
-      "publishedAt": "2026-12-22",
-      "title": "Hermes auf RTX 5080: Mistral 5 Nano führt einen Vergleich von fünf lokalen Coding-Modellen an",
-      "summary": "Ein Nutzertest mit RTX 5080 (16 GB) und 128 GB RAM bewertet 35 Ergebnisse aus sieben Programmier- und 3D-Aufgaben mit Hermes. Mistral 5 Nano MXFP4 (Basalt 0.10.0) erreicht 89 von 100 Punkten in 3 h 58 min; Qwen4-35B-A3B erreicht 70,4 Punkte in 2 h 33 min. Die KI-Bewertung erfolgte ohne Modellnamen, aber mit je einem Versuch pro Aufgabe und unterschiedlichen Inferenz-Engines, Quantisierungen und Kontextgrößen.",
-      "source": "Local LLM Benchmark Arena",
-      "url": "https://github.com/redsoul1905/local-llm-benchmark-arena",
-      "category": "Hardware",
-      "type": "Vergleich",
-      "tags": [
-        "Hermes",
-        "RTX 5080",
-        "Mistral 5 Nano",
-        "Qwen4-35B-A3B",
-        "Muse Glimmer 1.5",
-        "Basalt",
-        "llama.cpp"
-      ],
-      "image": null
-    },
-    {
       "id": "mistral-discovery-mathematics-benchmarks",
       "publishedAt": "2026-12-22",
       "title": "Mistral Discovery veröffentlicht Vergleichswerte für Mistral 5 bei Mathematikaufgaben",
@@ -1386,6 +1242,22 @@
       "image": null
     },
     {
+      "id": "youtube-pOXjgLcSyN4",
+      "publishedAt": "2026-12-26",
+      "title": "Kai vergleicht NVIDIA Dory 2.0 mit größeren lokalen Sprachmodellen",
+      "summary": "Upload-Hinweis: Laut Titel und Beschreibung behandelt das Video das rekurrente 4B-Modell Dory 2.0, verschiedene Loop-Einstellungen und Vergleiche mit Qwen4. Der Videoinhalt wurde nicht weiter geprüft; ein allgemeiner Ersatz für 35B-Modelle ist aus diesen Angaben nicht ableitbar.",
+      "source": "Kai",
+      "url": "https://www.youtube.com/watch?v=pOXjgLcSyN4",
+      "category": "Modelle",
+      "type": "Video",
+      "tags": [
+        "NVIDIA Dory 2.0",
+        "Looped Transformer",
+        "Qwen4"
+      ],
+      "image": null
+    },
+    {
       "id": "llamacpp-b13725-moe-cache-fit",
       "publishedAt": "2026-12-27",
       "title": "llama.cpp b13725 korrigiert die automatische MoE-Cache-Anpassung für mehrere GPUs",
@@ -1653,6 +1525,39 @@
       "image": null
     },
     {
+      "id": "youtube-nEkQ_v6_K88",
+      "publishedAt": "2026-12-27",
+      "title": "Kai ordnet MemKernel als kompakten Langzeitspeicher für KI-Agenten ein",
+      "summary": "Upload-Hinweis: Die Beschreibung erläutert einen 128-KB-Speicher und nennt den Entwicklertest LongMemEval-S mit 339 von 500 richtigen Antworten. Sie weist auf Schwächen bei der Erinnerung an frühere Antworten hin und vergleicht MemKernel mit Textnotizen und anderen Speichersystemen. Es handelt sich laut Kanal um fremde Testergebnisse; der Videoinhalt wurde nicht weiter geprüft.",
+      "source": "Kai",
+      "url": "https://www.youtube.com/watch?v=nEkQ_v6_K88",
+      "category": "Entwicklertools",
+      "type": "Video",
+      "tags": [
+        "MemKernel",
+        "Agent Memory",
+        "RAG",
+        "LongMemEval"
+      ],
+      "image": null
+    },
+    {
+      "id": "youtube-a40aNSnpexI",
+      "publishedAt": "2026-12-27",
+      "title": "Sam Witteveen erklärt DFlash2 und Kriterien für Speculative Decoding",
+      "summary": "Upload-Hinweis: Die Videobeschreibung nennt Grundlagen von Speculative Decoding, Akzeptanzraten, Block-Diffusion und die Änderungen in DFlash2. Die Kapitel behandeln auch Batching und Testläufe; konkrete Messwerte wurden nicht geprüft.",
+      "source": "Sam Witteveen",
+      "url": "https://www.youtube.com/watch?v=a40aNSnpexI",
+      "category": "Forschung",
+      "type": "Video",
+      "tags": [
+        "DFlash2",
+        "Speculative Decoding",
+        "Inferenz"
+      ],
+      "image": null
+    },
+    {
       "id": "hermes-agent-1-1-2",
       "publishedAt": "2026-12-28",
       "title": "Hermes Agent 1.1.2 übernimmt Dateiversionen und rechnerübergreifende Gruppenchats in den stabilen Kanal",
@@ -1702,6 +1607,92 @@
         "Intel Arc Pro B60",
         "Qwen4",
         "Gated Delta Net"
+      ],
+      "image": null
+    },
+    {
+      "id": "openclaw-2026-12-22",
+      "publishedAt": "2026-12-28",
+      "title": "OpenClaw 2026.12.22 verbessert Wiederaufnahme von Agenten und geplante Aufgaben",
+      "summary": "Das am 28. Dezember veröffentlichte Release stellt laufende Subagenten nach Gateway-Neustarts wieder her und lässt während des Starts fällige Automatisierungen nicht mehr aus. Einmalige Erinnerungen berücksichtigen die angegebene Zeitzone; bei fehlgeschlagenen Befehlen bleiben Fehler sichtbar, statt Ersatzantworten als Erfolg zu werten. Auch unterbrochene Codex-Sitzungen und Dateisynchronisierung auf gekoppelten Geräten wurden korrigiert.",
+      "source": "OpenClaw",
+      "url": "https://github.com/openclaw/openclaw/releases/tag/v2026.12.22",
+      "category": "Entwicklertools",
+      "type": "Update",
+      "tags": [
+        "OpenClaw",
+        "Automatisierung",
+        "Codex",
+        "Gateway"
+      ],
+      "image": null
+    },
+    {
+      "id": "hermes-jev-router-catalog-20261228",
+      "publishedAt": "2026-12-28",
+      "title": "Hermes Agent Canary nimmt JEV-Router für Modellstufen-Empfehlungen auf",
+      "summary": "Der Community-Katalog enthält jetzt tokenrhythm-jev-router 0.2.0, ein Werkzeug, das eine Aufgabe einer von vier Modellstufen zuordnet und Wahrscheinlichkeiten ausgibt. Es wechselt das Chatmodell nicht automatisch und ist kein lokales Entscheidungsmodell: Pro Anfrage werden bis zu 1.600 Zeichen an die kostenpflichtige TokenRhythm-API gesendet. Ein unabhängiger Nachweis besserer Routing-Entscheidungen liegt nicht vor.",
+      "source": "Nous Research / TokenRhythm",
+      "url": "https://github.com/NousResearch/hermes-agent/commit/ae748513d43b3cd78b21fea396b38046430e25d5b",
+      "category": "Entwicklertools",
+      "type": "Update",
+      "tags": [
+        "Hermes Agent",
+        "JEV",
+        "Decision Model",
+        "Tool Routing"
+      ],
+      "image": null
+    },
+    {
+      "id": "llamacpp-b13744-conversation-cache",
+      "publishedAt": "2026-12-28",
+      "title": "llama.cpp b13744 erhält den Prompt-Cache beim Wechsel zwischen Gesprächen",
+      "summary": "Der Server speichert den Zustand eines verdrängten Gesprächs nun auch dann, wenn beide Gespräche einen langen gemeinsamen Systemprompt besitzen. Im Entwicklertest mit Qwen3.8-27B, zwei 21.000-Token-Gesprächen und 14.500 gemeinsamen Tokens werden beim Wechsel nur 25 statt rund 7.000 Tokens neu verarbeitet; die gemessene Zeit pro Turn sinkt von 2,7–4,1 auf 1,2–1,7 Sekunden. Das Ergebnis gilt für den getesteten RAM-Prompt-Cache.",
+      "source": "llama.cpp",
+      "url": "https://github.com/ggml-org/llama.cpp/pull/35898",
+      "category": "Entwicklertools",
+      "type": "Update",
+      "tags": [
+        "llama.cpp",
+        "Prompt Cache",
+        "Qwen3.8-27B",
+        "KV Cache"
+      ],
+      "image": null
+    },
+    {
+      "id": "warpgrid-0-12-3",
+      "publishedAt": "2026-12-28",
+      "title": "WarpGrid 0.12.3 beschleunigt lange Muse-Glimmer-Kontexte und Dateiänderungen auf Strix Halo",
+      "summary": "Der neue Attention-Kernel vermeidet wiederholte KV-Cache-Lesezugriffe; ein zusätzlicher Drafter übernimmt bekannte Textabschnitte bei Dateiänderungen. Für Muse Glimmer 1.5 30B NVFP4 meldet der Entwickler auf Strix Halo bei 23.300 Kontexttokens 32,96–35,17 Ausgabetokens/s gegenüber 18,73 zuvor. Die bis zu 164,19 Tokens/s mit EditCopy gelten nur für den getesteten Dateiänderungsfall, nicht für frei generierten Text.",
+      "source": "WarpGrid",
+      "url": "https://github.com/cglab-public/warpgrid/releases/tag/v0.12.3",
+      "category": "Hardware",
+      "type": "Update",
+      "tags": [
+        "WarpGrid",
+        "Muse Glimmer 1.5",
+        "Strix Halo",
+        "DFlash2",
+        "EditCopy"
+      ],
+      "image": null
+    },
+    {
+      "id": "youtube-qO9BC97ouU4",
+      "publishedAt": "2026-12-28",
+      "title": "WorldofAI stellt Edge0-145B für lokale Coding-Aufgaben auf RTX 4090 vor",
+      "summary": "Upload-Hinweis: Laut Beschreibung installiert der Kanal Edge0-145B und testet Frontend-, Spiele-, 3D- und Coding-Agent-Aufgaben auf einer RTX 4090. Die Beschreibung enthält Werbung für Edge0; die Ergebnisse und der behauptete Vergleich mit Claude Opus 4.6 wurden nicht unabhängig geprüft.",
+      "source": "WorldofAI",
+      "url": "https://www.youtube.com/watch?v=qO9BC97ouU4",
+      "category": "Modelle",
+      "type": "Video",
+      "tags": [
+        "Edge0-145B",
+        "RTX 4090",
+        "Coding Agents",
+        "Lokale Inferenz"
       ],
       "image": null
     }

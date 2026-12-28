@@ -1148,6 +1148,150 @@
         "MoE"
       ],
       "image": null
+    },
+    {
+      "id": "neuphonic-neutts-mini-1",
+      "publishedAt": "2026-12-22",
+      "title": "NeuTTS Mini 1 erzeugt Sprache lokal auf CPUs und Smartphones",
+      "summary": "Neuphonic veröffentlicht ein Sprachsynthesemodell mit rund 47 Millionen Parametern inklusive Audiodecoder, Streaming und Wortzeitmarken in neun Sprachen, darunter Deutsch. Der Anbieter misst auf 43 Android-Geräten bei kurzen englischen Sätzen im Median 47 ms bis zum ersten hörbaren Ton und 206 MB Spitzen-RAM; der Test nutzt einen früheren Decoder. Der rund 80 MB große Basisdownload erfordert die Zustimmung zur NeuTTS Open License 1.1.",
+      "source": "Neuphonic",
+      "url": "https://huggingface.co/neuphonic/neutts-mini-1",
+      "category": "Modelle",
+      "type": "Release",
+      "tags": [
+        "NeuTTS Mini 1",
+        "TTS",
+        "Android",
+        "CPU",
+        "Lokale Inferenz"
+      ],
+      "image": null
+    },
+    {
+      "id": "opencode-2-6-7-export-persistent",
+      "publishedAt": "2026-12-22",
+      "title": "OpenCode 2.6.7 exportiert Sitzungen als Markdown und erweitert Persistent Mode",
+      "summary": "Auf Desktop und Web lassen sich Sitzungsverläufe jetzt als Markdown oder JSON exportieren. Persistent Mode steht für weitere kompatible Modelle der Responses API zur Verfügung; lokale HTML-Dateien erhalten eine Vorschau im Dateipanel. Die zuvor im Entwicklungsbranch integrierten Decision-API-Routen für Azure und Vertex AI sind ebenfalls Teil dieses Releases.",
+      "source": "OpenCode",
+      "url": "https://github.com/anomalyco/opencode/releases/tag/v2.6.7",
+      "category": "Entwicklertools",
+      "type": "Update",
+      "tags": [
+        "OpenCode",
+        "Markdown",
+        "Persistent Mode",
+        "Decision Models"
+      ],
+      "image": null
+    },
+    {
+      "id": "llama-cpp-b13608-draft-memory-fit",
+      "publishedAt": "2026-12-22",
+      "title": "llama.cpp b13608 berücksichtigt DFlash-Draft-Modelle bei der automatischen VRAM-Aufteilung",
+      "summary": "Die Optionen --fit und --moe-cache-fit berechnen den Speicherbedarf von Ziel- und Draft-Modell nun gemeinsam und halten die Draft-Microbatch kleiner, wenn die automatische Anpassung sie sonst vergrößern würde. Ein Entwicklertest mit Qwen4-35B-A3B Q4_K_M auf RTX PRO 6000 Blackwell, begrenzt auf 16 GB Gerätespeicher, steigt bei 20 gemischten Prompts von 184 auf 226 Ausgabetokens/s gegenüber der ersten Teilkorrektur. Das ist ein Test dieser Konfiguration, keine allgemeine Leistungszusage.",
+      "source": "llama.cpp",
+      "url": "https://github.com/ggml-org/llama.cpp/pull/35189",
+      "category": "Entwicklertools",
+      "type": "Vorschau",
+      "tags": [
+        "llama.cpp",
+        "DFlash-2",
+        "Qwen4-35B-A3B",
+        "VRAM"
+      ],
+      "image": null
+    },
+    {
+      "id": "llama-cpp-b13636-fp8-kv-vulkan",
+      "publishedAt": "2026-12-22",
+      "title": "llama.cpp b13636 unterstützt FP8-KV-Cache in Vulkan Flash Attention",
+      "summary": "Der Vulkan-Pfad kann FP8-Schlüssel und -Werte für Flash Attention verarbeiten und nutzt auf geeigneter Hardware FP8-Matrixbeschleunigung. Im Entwicklertest steigt auf Radeon AI PRO R9700 die Eingabeverarbeitung von Llama 3.1 8B Q6_K bei 65.536 Kontexttokens von 1.294 auf 1.767 Tokens/s gegenüber F16-KV. Auf NVIDIA GB10 ist der Effekt beim getesteten Modell kleiner; die Messungen belegen keinen generellen Gewinn für alle Modelle.",
+      "source": "llama.cpp",
+      "url": "https://github.com/ggml-org/llama.cpp/pull/35377",
+      "category": "Entwicklertools",
+      "type": "Vorschau",
+      "tags": [
+        "llama.cpp",
+        "Vulkan",
+        "FP8",
+        "KV-Cache",
+        "Radeon AI PRO R9700",
+        "GB10"
+      ],
+      "image": null
+    },
+    {
+      "id": "llama-cpp-b13623-intel-b70-flash-attention",
+      "publishedAt": "2026-12-22",
+      "title": "llama.cpp b13623 beschleunigt Flash Attention auf Intel Arc Pro B70 unter Linux",
+      "summary": "Die Vulkan-Änderung vermeidet das Auslagern von Registerdaten in den Speicher und optimiert die generischen GPU-Kernels für Intel-Treiber ANV. Im Entwicklertest mit Qwen4-35B-A3B Q4_K_M und einem Kontext von 8.192 Tokens steigt die Verarbeitung einer 512-Token-Eingabe von 1.187 auf 1.703 Tokens/s, während die Ausgaberate nahe 66 Tokens/s bleibt. Gemessen wurde mit einer Entwicklungsfassung von Mesa.",
+      "source": "llama.cpp",
+      "url": "https://github.com/ggml-org/llama.cpp/pull/35083",
+      "category": "Entwicklertools",
+      "type": "Vorschau",
+      "tags": [
+        "llama.cpp",
+        "Intel Arc Pro B70",
+        "Vulkan",
+        "Qwen4-35B-A3B",
+        "Prefill"
+      ],
+      "image": null
+    },
+    {
+      "id": "youtube-i3x7ErmNEBU",
+      "publishedAt": "2026-12-22",
+      "title": "Alex Ziskind testet KI-gestützte Optimierung lokaler Inferenz auf AMD-Hardware",
+      "summary": "Laut Videobeschreibung erhält ein KI-Agent das Ziel, die Leistung von llama.cpp auf AMD-Hardware zu verdoppeln. Das Video behandelt Speicherengpässe, eine eigene Inferenz-Engine und GPU-Optimierungen. Ob und unter welchen Bedingungen das Ziel erreicht wurde, geht aus der Beschreibung allein nicht hervor.",
+      "source": "Alex Ziskind",
+      "url": "https://www.youtube.com/watch?v=i3x7ErmNEBU",
+      "category": "Hardware",
+      "type": "Video",
+      "tags": [
+        "AMD",
+        "llama.cpp",
+        "Inferenz-Engine",
+        "Coding-Agent"
+      ],
+      "image": null
+    },
+    {
+      "id": "huggingface-local-llm-leaderboard",
+      "publishedAt": "2026-12-22",
+      "title": "Hugging Face startet einen Vergleich für quantisierte lokale Sprachmodelle",
+      "summary": "Das Local LLM Leaderboard vergleicht konkrete Modellgewichte und Laufzeitumgebungen anhand von Qualität, Speicherbedarf und Zeit pro Aufgabe. Der Local AI Intelligence Index v0.1 setzt sich zu gleichen Teilen aus DeepSWE (113 Aufgaben) und Terminal-Bench 2.1 (88 Aufgaben) zusammen; der Speicherbedarf ist für 262.144 Kontexttokens berechnet. Selbst betriebene Modelle werden auf NVIDIA H200 oder RTX PRO 6000 getestet, einige Ergebnisse sind noch vorläufig.",
+      "source": "Hugging Face OpenEvals",
+      "url": "https://huggingface.co/spaces/OpenEvals/local-llm-leaderboard",
+      "category": "Modelle",
+      "type": "Benchmark",
+      "tags": [
+        "Local LLM Leaderboard",
+        "Quantisierung",
+        "DeepSWE",
+        "Terminal-Bench",
+        "VRAM"
+      ],
+      "image": null
+    },
+    {
+      "id": "hermes-rtx5080-five-model-coding-comparison",
+      "publishedAt": "2026-12-22",
+      "title": "Hermes auf RTX 5080: Mistral 5 Nano führt einen Vergleich von fünf lokalen Coding-Modellen an",
+      "summary": "Ein Nutzertest mit RTX 5080 (16 GB) und 128 GB RAM bewertet 35 Ergebnisse aus sieben Programmier- und 3D-Aufgaben mit Hermes. Mistral 5 Nano MXFP4 (Basalt 0.10.0) erreicht 89 von 100 Punkten in 3 h 58 min; Qwen4-35B-A3B erreicht 70,4 Punkte in 2 h 33 min. Die KI-Bewertung erfolgte ohne Modellnamen, aber mit je einem Versuch pro Aufgabe und unterschiedlichen Inferenz-Engines, Quantisierungen und Kontextgrößen.",
+      "source": "Local LLM Benchmark Arena",
+      "url": "https://github.com/redsoul1905/local-llm-benchmark-arena",
+      "category": "Hardware",
+      "type": "Vergleich",
+      "tags": [
+        "Hermes",
+        "RTX 5080",
+        "Mistral 5 Nano",
+        "Qwen4-35B-A3B",
+        "Muse Glimmer 1.5",
+        "Basalt",
+        "llama.cpp"
+      ],
+      "image": null
     }
   ]
 }
