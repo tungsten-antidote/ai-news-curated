@@ -1,129 +1,7 @@
 {
   "schemaVersion": 1,
-  "updatedAt": "2026-12-27",
+  "updatedAt": "2026-12-28",
   "articles": [
-    {
-      "id": "betelgeuse-glimmer-1-5-3060",
-      "publishedAt": "2026-12-21",
-      "title": "Betelgeuse stellt Muse Glimmer 1.5 INT4 für RTX 3060 mit 12 GB bereit",
-      "summary": "Betelgeuse 0.10.1 nutzt eine eigene verlustfreie Packung der INT4-Gewichte, Host-RAM und DFlash-2; das textbasierte GGUF-Paket benötigt die spezielle Linux-CUDA-Laufzeitumgebung. Im Entwicklertest auf RTX 3060 mit 12 GB VRAM und 16 GB RAM dauert ein kleiner Pi-Replay 24,4 statt 109,6 Sekunden ohne spekulative Dekodierung. Ein KV-Cache mit einer Million Tokens wurde ebenfalls getestet, aber allein die zweite Hälfte der Eingabe dauerte rund 612 Sekunden.",
-      "source": "Betelgeuse AI",
-      "url": "https://huggingface.co/Betelgeuse-AI/Muse-Glimmer-1.5-30B-Betelgeuse-GGUF",
-      "category": "Hardware",
-      "type": "Praxistest",
-      "tags": [
-        "Betelgeuse",
-        "Muse Glimmer 1.5",
-        "RTX 3060",
-        "DFlash-2",
-        "INT4"
-      ],
-      "image": null
-    },
-    {
-      "id": "kimi-k3-2-flash-app-rollout",
-      "publishedAt": "2026-12-22",
-      "title": "Moonshot startet Kimi K3.2 Flash in Kimi Work und Kimi Code",
-      "summary": "Kimi K3.2 Flash verarbeitet Text, Bilder und Videos mit bis zu einer Million Kontexttokens und ist für häufige Agentenaufgaben gedacht. Die angekündigte API kostet 0,30 US-Dollar pro Million Eingabetokens und 1,20 US-Dollar pro Million Ausgabetokens. API und Modellgewichte sollen erst in den kommenden Wochen verfügbar werden.",
-      "source": "Moonshot AI",
-      "url": "https://www.kimi.ai/blog/kimi-k3-2-flash",
-      "category": "Modelle",
-      "type": "Release",
-      "tags": [
-        "Kimi K3.2 Flash",
-        "Moonshot AI",
-        "Agenten",
-        "Multimodal"
-      ],
-      "image": null
-    },
-    {
-      "id": "tensorsharp-glimmer-a5000-m5pro",
-      "publishedAt": "2026-12-22",
-      "title": "Muse Glimmer 1.5: TensorSharp im Vergleich mit llama.cpp und muse-inference auf RTX A5000 und M5 Pro",
-      "summary": "Der TensorSharp-Entwickler meldet für Muse Glimmer 1.5 INT4 mit DFlash-2 auf einer RTX A5000 (24 GB) 113,9 Ausgabetokens/s gegenüber 87,8 bei llama.cpp und 84,9 bei muse-inference. Auf einem M5 Pro mit 48 GB meldet er 44,6 bei TensorSharp, 31,0 bei llama.cpp und 37,9 bei muse-inference. Der Entwicklertest nutzt auf dem Mac unterschiedliche Draft-Blocklängen; auf der RTX benötigt TensorSharp in der Spitze 22,4 GiB VRAM.",
-      "source": "TensorSharp (Entwicklertest)",
-      "url": "https://www.reddit.com/r/LowEndLocalAI/comments/1yqt6d5/running_museglimmer_15_30b_on_macbook_pro_m5_pro/",
-      "category": "Hardware",
-      "type": "Vergleich",
-      "tags": [
-        "Muse Glimmer 1.5",
-        "TensorSharp",
-        "RTX A5000",
-        "M5 Pro",
-        "DFlash-2",
-        "llama.cpp"
-      ],
-      "image": null
-    },
-    {
-      "id": "youtube-Q7gbuoaPWWM",
-      "publishedAt": "2026-12-22",
-      "title": "Kai vergleicht GPT-Ada aus OpenAI Voyager mit öffentlich verfügbaren Modellen",
-      "summary": "Laut Videobeschreibung ordnet Kai Vergleichstests mit Claude Opus 5.6 und GPT-6.3 Astra ein und diskutiert KI-gestützte Optimierung von GPU-Kernels. GPT-Ada bleibt auf zugelassene Voyager-Partner beschränkt; die Beschreibung nennt auch lokale Inferenz mit Qwen4-35B auf einer RTX 5060 Ti. Die einzelnen Testergebnisse wurden nicht unabhängig geprüft.",
-      "source": "Kai Explains",
-      "url": "https://www.youtube.com/watch?v=Q7gbuoaPWWM",
-      "category": "Modelle",
-      "type": "Video",
-      "tags": [
-        "GPT-Ada",
-        "OpenAI Voyager",
-        "Claude Opus 5.6",
-        "Lokale Inferenz"
-      ],
-      "image": null
-    },
-    {
-      "id": "youtube-kh-JRyFcs60",
-      "publishedAt": "2026-12-22",
-      "title": "Sam Witteveen erklärt Rattle und formale Verifikation bei KI-generiertem Code",
-      "summary": "Laut Videobeschreibung stellt Witteveen Anthropics Rust-ähnliche Sprache Rattle und deren Verträge sowie die Beweisumgebung AnTT vor. Er diskutiert, wie formale Prüfschritte in Coding-Agenten eingesetzt werden können. Rattle selbst ist eine Forschungsvorschau ohne Sicherheitsaudit.",
-      "source": "Sam Witteveen",
-      "url": "https://www.youtube.com/watch?v=kh-JRyFcs60",
-      "category": "Entwicklertools",
-      "type": "Video",
-      "tags": [
-        "Rattle",
-        "Anthropic",
-        "AnTT",
-        "Formale Verifikation"
-      ],
-      "image": null
-    },
-    {
-      "id": "youtube-QxkLR58FY0U",
-      "publishedAt": "2026-12-22",
-      "title": "M365 Copilot Connection: Einführung in Microsoft 365 Copilot und Agent Builder",
-      "summary": "Die Videobeschreibung nennt Beispiele für Copilot Chat, Word, PowerPoint, Excel, Outlook und Teams sowie Prompt Coach. Der Kanal zeigt laut Beschreibung auch das Erstellen eines einfachen Agenten und betont die Prüfung der KI-Ergebnisse; der Funktionsumfang hängt von der jeweiligen Lizenz ab.",
-      "source": "M365 Copilot Connection",
-      "url": "https://www.youtube.com/watch?v=QxkLR58FY0U",
-      "category": "Anwendungen",
-      "type": "Video",
-      "tags": [
-        "Microsoft 365 Copilot",
-        "Agent Builder",
-        "Prompt Coach"
-      ],
-      "image": null
-    },
-    {
-      "id": "zyphra-zonos3-small",
-      "publishedAt": "2026-12-22",
-      "title": "Zyphra veröffentlicht ZONOS3-Small für Sprachsynthese, Transkription und Audioanalyse",
-      "summary": "Das Modell kombiniert drei Audioaufgaben in einem Mixture-of-Experts-Modell mit 61 Milliarden Parametern, davon 3,9 Milliarden aktiv pro Token. Die Gewichte stehen unter Apache 2.0 bereit; laut Modellkarte benötigt die NVFP4-Variante rund 40 GiB GPU-Speicher. Bei 8-Bit-Experten auf einer H100 meldet Zyphra 70 ms bis zum ersten Audiostück für einen einzelnen Stream mit bereits registrierter Stimme (95. Perzentil).",
-      "source": "Zyphra",
-      "url": "https://huggingface.co/Zyphra/ZONOS3-Small",
-      "category": "Modelle",
-      "type": "Release",
-      "tags": [
-        "ZONOS3-Small",
-        "TTS",
-        "ASR",
-        "Audio",
-        "MoE"
-      ],
-      "image": null
-    },
     {
       "id": "neuphonic-neutts-mini-1",
       "publishedAt": "2026-12-22",
@@ -1699,6 +1577,131 @@
         "OpenCode",
         "Programmiersprachen",
         "Coding Agents"
+      ],
+      "image": null
+    },
+    {
+      "id": "infernix-muse-glimmer-rtx5090-20261227",
+      "publishedAt": "2026-12-27",
+      "title": "Infernix vergleicht Muse Glimmer 1.5 auf RTX 5090 mit vier anderen Inferenz-Runtimes",
+      "summary": "Im Coding-Agent-Replay mit 160.000 Kontexttokens und vier parallelen Anfragen meldet der Entwickler für Muse Glimmer 1.5 30B NVFP4 mit Infernix 4,1 Minuten Gesamtlaufzeit gegenüber Basalt 5,2, vLLM 5,8, NInfer-all 6,4 und SGLang 7,1 Minuten. Die Messung auf RTX 5090 (32 GB) mit 50 GiB RAM für die Laufzeit mittelt drei Durchläufe und bezieht rund 89–91 % der Prompt-Tokens aus dem Cache. Infernix und zwei Konkurrenten sind Entwicklungsbuilds; Stichproben, Konfigurationen und Ausgabeinhalte können sich unterscheiden.",
+      "source": "Infernix",
+      "url": "https://github.com/wallawalla47/infernix#benchmarks",
+      "category": "Hardware",
+      "type": "Vergleich",
+      "tags": [
+        "Infernix",
+        "Muse Glimmer 1.5",
+        "RTX 5090",
+        "Basalt",
+        "vLLM",
+        "SGLang"
+      ],
+      "image": null
+    },
+    {
+      "id": "ralph-granite42-8b-2bit-qat",
+      "publishedAt": "2026-12-27",
+      "title": "Ralph: Granite 4.2 8B mit quantisierungsbewusstem Training und 2-Bit-Gewichten",
+      "summary": "Die nachtrainierte Granite-4.2-8B-Variante benötigt 2,63 GB als Datei im eigenen .ralph-Format. Auf einer RTX 4050 mit 6 GB meldet der Entwickler bei 4K-Kontext und FP16-KV-Cache 60,23 statt 50,18 Ausgabetokens/s und 3,44 statt 4,32 GB VRAM gegenüber llama.cpp Q2_K. Im Entwicklertest bleibt GSM8K nahe am BF16-Modell (78,70 statt 79,53 %), während IFEval von 79,96 auf 64,38 % fällt; die Lizenz erlaubt kostenlose nichtkommerzielle Nutzung.",
+      "source": "Ralph / Hugging Face",
+      "url": "https://huggingface.co/DeathSeak/granite-4.2-8b-ralph-2bit",
+      "category": "Modelle",
+      "type": "Release",
+      "tags": [
+        "Granite 4.2",
+        "Ralph",
+        "QAT",
+        "RTX 4050",
+        "Quantisierung"
+      ],
+      "image": null
+    },
+    {
+      "id": "llamacpp-b13735-topk",
+      "publishedAt": "2026-12-27",
+      "title": "llama.cpp b13735 reduziert Top-k-Sampling-Aufwand",
+      "summary": "Wenn Top-k der erste aktive Sampling-Schritt ist, wählt llama.cpp Kandidaten direkt aus den Logits statt zunächst alle in eine andere Datenstruktur umzuwandeln. Auf einem Ryzen 7 5800X meldet der Entwickler für Gemma 3 270M Q8_0 bei k=40 eine Samplingzeit von 2,48 auf 0,22 ms pro Token, für Qwen3 0.6B von 1,04 auf 0,19 ms. Das sind Zeiten für den Sampling-Schritt, keine End-to-End-Ausgaberaten; die Auswahlregeln bleiben unverändert.",
+      "source": "llama.cpp",
+      "url": "https://github.com/ggml-org/llama.cpp/pull/32458",
+      "category": "Entwicklertools",
+      "type": "Update",
+      "tags": [
+        "llama.cpp",
+        "Sampling",
+        "Top-k",
+        "CPU",
+        "Gemma"
+      ],
+      "image": null
+    },
+    {
+      "id": "youtube-semvcpcyNtk",
+      "publishedAt": "2026-12-27",
+      "title": "Alex Ziskind vergleicht einen M5 Ultra mit 512 GB und zwei Mac Studios mit je 256 GB",
+      "summary": "Upload-Hinweis: Laut Beschreibung führt Alex Ziskind denselben KI-Prompt auf einem Mac Studio mit 512 GB und auf einem Cluster aus zwei Geräten mit je 256 GB aus. Das öffentliche Kurzvideo ist 98 Sekunden lang; aus der Beschreibung gehen weder Modell noch Messwerte hervor.",
+      "source": "Alex Ziskind",
+      "url": "https://www.youtube.com/watch?v=semvcpcyNtk",
+      "category": "Hardware",
+      "type": "Video",
+      "tags": [
+        "Apple M5 Ultra",
+        "Mac Studio",
+        "Cluster",
+        "Lokale Inferenz"
+      ],
+      "image": null
+    },
+    {
+      "id": "hermes-agent-1-1-2",
+      "publishedAt": "2026-12-28",
+      "title": "Hermes Agent 1.1.2 übernimmt Dateiversionen und rechnerübergreifende Gruppenchats in den stabilen Kanal",
+      "summary": "Das stabile Update bündelt 343 seit 1.1.1 zusammengeführte PRs, darunter Dateiversionsverlauf mit Vorschau, Vergleich und Wiederherstellung sowie gespeicherte SSH-Rechner auch bei Windows-Hosts. Gruppenchats mit Bots auf anderen Rechnern und eine Opt-in-Ausweichoption bei erreichtem Nous-Planlimit sind ebenfalls enthalten. Der geplante Wiederholungsvorschlag bleibt ein begrenzter Test für neue Installationen mit Nutzungsmetriken; drei fehlgeschlagene Installations-/Desktop-Testschritte wurden bei der Freigabe akzeptiert.",
+      "source": "Nous Research",
+      "url": "https://github.com/NousResearch/hermes-agent/releases/tag/v1.1.2",
+      "category": "Entwicklertools",
+      "type": "Release",
+      "tags": [
+        "Hermes Agent",
+        "SSH",
+        "Versionsverlauf",
+        "Desktop"
+      ],
+      "image": null
+    },
+    {
+      "id": "qwen-code-0-33-1-codex",
+      "publishedAt": "2026-12-28",
+      "title": "Qwen Code 0.33.1 integriert lokale Codex-Aufrufe und verschlüsselte Backups",
+      "summary": "Die Web Shell kann über eine ausdrückliche Auswahl im @-Menü eine einzelne Anfrage an einen neuen lokalen Codex-Thread übergeben und Fortschritt sowie Ergebnis im Qwen-Chat anzeigen. Das Release ergänzt verschlüsselte Sicherungs- und Wiederherstellungsbefehle sowie die Verwaltung freigegebener Arbeitsordner auf Personal Workern. Der Codex-Aufruf setzt eine installierte CLI voraus; der Entwickler testete ihn unter Linux mit Modell-Fixtures, echte bezahlte Inferenz sowie macOS und Windows waren nicht Teil dieses Tests.",
+      "source": "Qwen Code",
+      "url": "https://github.com/QwenLM/qwen-code/releases/tag/v0.33.1",
+      "category": "Entwicklertools",
+      "type": "Update",
+      "tags": [
+        "Qwen Code",
+        "Codex",
+        "Web Shell",
+        "Personal Worker",
+        "Backups"
+      ],
+      "image": null
+    },
+    {
+      "id": "llamacpp-b13739-intel-gdn-prefill",
+      "publishedAt": "2026-12-28",
+      "title": "llama.cpp b13739 verarbeitet Gated Delta Net bei Qwen auf Intel-GPUs blockweise",
+      "summary": "Der SYCL-Prefill-Kernel bündelt 32 oder 64 Tokens und nutzt XMX-Matrixoperationen statt rein sequenzieller Verarbeitung. Der Entwickler meldet auf einer Arc Pro B60 für Qwen4-35B-A3B UD-Q4_K_XL bei 2.048 Eingabetokens 1.858 statt 1.722 Tokens/s, während die Ausgaberate unverändert bleibt. Die Implementierung nutzt teilweise FP16 statt FP32; andere Intel-GPU-Generationen wurden nicht umfassend geprüft.",
+      "source": "llama.cpp",
+      "url": "https://github.com/ggml-org/llama.cpp/pull/35005",
+      "category": "Hardware",
+      "type": "Update",
+      "tags": [
+        "llama.cpp",
+        "SYCL",
+        "Intel Arc Pro B60",
+        "Qwen4",
+        "Gated Delta Net"
       ],
       "image": null
     }

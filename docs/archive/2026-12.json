@@ -1,6 +1,6 @@
 {
   "schemaVersion": 1,
-  "updatedAt": "2026-12-27",
+  "updatedAt": "2026-12-28",
   "articles": [
     {
       "id": "youtube-6W3FUlPMqfw",
@@ -1024,6 +1024,128 @@
         "KV-Cache",
         "SSD",
         "Sparse Attention"
+      ],
+      "image": null
+    },
+    {
+      "id": "betelgeuse-glimmer-1-5-3060",
+      "publishedAt": "2026-12-21",
+      "title": "Betelgeuse stellt Muse Glimmer 1.5 INT4 für RTX 3060 mit 12 GB bereit",
+      "summary": "Betelgeuse 0.10.1 nutzt eine eigene verlustfreie Packung der INT4-Gewichte, Host-RAM und DFlash-2; das textbasierte GGUF-Paket benötigt die spezielle Linux-CUDA-Laufzeitumgebung. Im Entwicklertest auf RTX 3060 mit 12 GB VRAM und 16 GB RAM dauert ein kleiner Pi-Replay 24,4 statt 109,6 Sekunden ohne spekulative Dekodierung. Ein KV-Cache mit einer Million Tokens wurde ebenfalls getestet, aber allein die zweite Hälfte der Eingabe dauerte rund 612 Sekunden.",
+      "source": "Betelgeuse AI",
+      "url": "https://huggingface.co/Betelgeuse-AI/Muse-Glimmer-1.5-30B-Betelgeuse-GGUF",
+      "category": "Hardware",
+      "type": "Praxistest",
+      "tags": [
+        "Betelgeuse",
+        "Muse Glimmer 1.5",
+        "RTX 3060",
+        "DFlash-2",
+        "INT4"
+      ],
+      "image": null
+    },
+    {
+      "id": "kimi-k3-2-flash-app-rollout",
+      "publishedAt": "2026-12-22",
+      "title": "Moonshot startet Kimi K3.2 Flash in Kimi Work und Kimi Code",
+      "summary": "Kimi K3.2 Flash verarbeitet Text, Bilder und Videos mit bis zu einer Million Kontexttokens und ist für häufige Agentenaufgaben gedacht. Die angekündigte API kostet 0,30 US-Dollar pro Million Eingabetokens und 1,20 US-Dollar pro Million Ausgabetokens. API und Modellgewichte sollen erst in den kommenden Wochen verfügbar werden.",
+      "source": "Moonshot AI",
+      "url": "https://www.kimi.ai/blog/kimi-k3-2-flash",
+      "category": "Modelle",
+      "type": "Release",
+      "tags": [
+        "Kimi K3.2 Flash",
+        "Moonshot AI",
+        "Agenten",
+        "Multimodal"
+      ],
+      "image": null
+    },
+    {
+      "id": "tensorsharp-glimmer-a5000-m5pro",
+      "publishedAt": "2026-12-22",
+      "title": "Muse Glimmer 1.5: TensorSharp im Vergleich mit llama.cpp und muse-inference auf RTX A5000 und M5 Pro",
+      "summary": "Der TensorSharp-Entwickler meldet für Muse Glimmer 1.5 INT4 mit DFlash-2 auf einer RTX A5000 (24 GB) 113,9 Ausgabetokens/s gegenüber 87,8 bei llama.cpp und 84,9 bei muse-inference. Auf einem M5 Pro mit 48 GB meldet er 44,6 bei TensorSharp, 31,0 bei llama.cpp und 37,9 bei muse-inference. Der Entwicklertest nutzt auf dem Mac unterschiedliche Draft-Blocklängen; auf der RTX benötigt TensorSharp in der Spitze 22,4 GiB VRAM.",
+      "source": "TensorSharp (Entwicklertest)",
+      "url": "https://www.reddit.com/r/LowEndLocalAI/comments/1yqt6d5/running_museglimmer_15_30b_on_macbook_pro_m5_pro/",
+      "category": "Hardware",
+      "type": "Vergleich",
+      "tags": [
+        "Muse Glimmer 1.5",
+        "TensorSharp",
+        "RTX A5000",
+        "M5 Pro",
+        "DFlash-2",
+        "llama.cpp"
+      ],
+      "image": null
+    },
+    {
+      "id": "youtube-Q7gbuoaPWWM",
+      "publishedAt": "2026-12-22",
+      "title": "Kai vergleicht GPT-Ada aus OpenAI Voyager mit öffentlich verfügbaren Modellen",
+      "summary": "Laut Videobeschreibung ordnet Kai Vergleichstests mit Claude Opus 5.6 und GPT-6.3 Astra ein und diskutiert KI-gestützte Optimierung von GPU-Kernels. GPT-Ada bleibt auf zugelassene Voyager-Partner beschränkt; die Beschreibung nennt auch lokale Inferenz mit Qwen4-35B auf einer RTX 5060 Ti. Die einzelnen Testergebnisse wurden nicht unabhängig geprüft.",
+      "source": "Kai Explains",
+      "url": "https://www.youtube.com/watch?v=Q7gbuoaPWWM",
+      "category": "Modelle",
+      "type": "Video",
+      "tags": [
+        "GPT-Ada",
+        "OpenAI Voyager",
+        "Claude Opus 5.6",
+        "Lokale Inferenz"
+      ],
+      "image": null
+    },
+    {
+      "id": "youtube-kh-JRyFcs60",
+      "publishedAt": "2026-12-22",
+      "title": "Sam Witteveen erklärt Rattle und formale Verifikation bei KI-generiertem Code",
+      "summary": "Laut Videobeschreibung stellt Witteveen Anthropics Rust-ähnliche Sprache Rattle und deren Verträge sowie die Beweisumgebung AnTT vor. Er diskutiert, wie formale Prüfschritte in Coding-Agenten eingesetzt werden können. Rattle selbst ist eine Forschungsvorschau ohne Sicherheitsaudit.",
+      "source": "Sam Witteveen",
+      "url": "https://www.youtube.com/watch?v=kh-JRyFcs60",
+      "category": "Entwicklertools",
+      "type": "Video",
+      "tags": [
+        "Rattle",
+        "Anthropic",
+        "AnTT",
+        "Formale Verifikation"
+      ],
+      "image": null
+    },
+    {
+      "id": "youtube-QxkLR58FY0U",
+      "publishedAt": "2026-12-22",
+      "title": "M365 Copilot Connection: Einführung in Microsoft 365 Copilot und Agent Builder",
+      "summary": "Die Videobeschreibung nennt Beispiele für Copilot Chat, Word, PowerPoint, Excel, Outlook und Teams sowie Prompt Coach. Der Kanal zeigt laut Beschreibung auch das Erstellen eines einfachen Agenten und betont die Prüfung der KI-Ergebnisse; der Funktionsumfang hängt von der jeweiligen Lizenz ab.",
+      "source": "M365 Copilot Connection",
+      "url": "https://www.youtube.com/watch?v=QxkLR58FY0U",
+      "category": "Anwendungen",
+      "type": "Video",
+      "tags": [
+        "Microsoft 365 Copilot",
+        "Agent Builder",
+        "Prompt Coach"
+      ],
+      "image": null
+    },
+    {
+      "id": "zyphra-zonos3-small",
+      "publishedAt": "2026-12-22",
+      "title": "Zyphra veröffentlicht ZONOS3-Small für Sprachsynthese, Transkription und Audioanalyse",
+      "summary": "Das Modell kombiniert drei Audioaufgaben in einem Mixture-of-Experts-Modell mit 61 Milliarden Parametern, davon 3,9 Milliarden aktiv pro Token. Die Gewichte stehen unter Apache 2.0 bereit; laut Modellkarte benötigt die NVFP4-Variante rund 40 GiB GPU-Speicher. Bei 8-Bit-Experten auf einer H100 meldet Zyphra 70 ms bis zum ersten Audiostück für einen einzelnen Stream mit bereits registrierter Stimme (95. Perzentil).",
+      "source": "Zyphra",
+      "url": "https://huggingface.co/Zyphra/ZONOS3-Small",
+      "category": "Modelle",
+      "type": "Release",
+      "tags": [
+        "ZONOS3-Small",
+        "TTS",
+        "ASR",
+        "Audio",
+        "MoE"
       ],
       "image": null
     }
