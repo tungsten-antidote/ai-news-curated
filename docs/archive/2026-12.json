@@ -1509,6 +1509,188 @@
         "Risikokontrolle"
       ],
       "image": null
+    },
+    {
+      "id": "sensenova-decision-4b",
+      "publishedAt": "2026-12-23",
+      "title": "SenseTime veröffentlicht SenseNova-Decision-4B für Entscheidungen mit Text, Bild und Video",
+      "summary": "Das 4B-Modell liefert Auswahlwahrscheinlichkeiten, Bewertungen sowie Objektpositionen und Zeitintervalle, ohne einen Antworttext zu generieren. Die BF16-Gewichte und der Python-Code stehen unter Apache 2.0 bereit; für die am 24.12. veröffentlichte Q8-GGUF-Version erwartet der Hersteller etwas mehr als 6 GB VRAM. SenseTime meldet 79,02 Punkte im Vision-Teil und 75,80 im Text-Teil des Decision Index; die primär unterstützten Sprachen sind Englisch und Chinesisch.",
+      "source": "SenseTime",
+      "url": "https://huggingface.co/sensenova/SenseNova-Decision-4B",
+      "category": "Modelle",
+      "type": "Release",
+      "tags": [
+        "Decision Models",
+        "SenseNova-Decision-4B",
+        "Qwen3.5",
+        "Tool-Routing",
+        "GGUF"
+      ],
+      "image": null
+    },
+    {
+      "id": "glm-5-4-weights-release",
+      "publishedAt": "2026-12-23",
+      "title": "Z.ai stellt die Gewichte von GLM-5.4 mit Loop Transformer bereit",
+      "summary": "Das multimodale MoE-Modell mit insgesamt 754 Milliarden Parametern führt 28 seiner Schichten zweimal pro Token aus und unterstützt laut vLLM einen Kontext bis zu einer Million Tokens. Die MXFP8-Dateien umfassen rund 780 GB, sodass diese Version auf Server-Hardware zielt. Z.ai nennt SGLang, vLLM, TokenSpeed und Transformers als Inferenz-Frameworks; die Gewichte stehen unter einer eigenen GLM-5.4-Lizenz bereit.",
+      "source": "Z.ai",
+      "url": "https://huggingface.co/zai-org/GLM-5.4",
+      "category": "Modelle",
+      "type": "Release",
+      "tags": [
+        "GLM-5.4",
+        "Loop Transformer",
+        "MXFP8",
+        "MoE",
+        "vLLM"
+      ],
+      "image": null
+    },
+    {
+      "id": "dory2-m5pro-community-gguf",
+      "publishedAt": "2026-12-23",
+      "title": "Dory 2.0 4B im M5-Pro-Test: Mehr Schleifen benötigen mehr Speicher und Rechenzeit",
+      "summary": "Ein Entwickler veröffentlicht zwei GGUF-Quantisierungen von Dory 2.0 mit 2,7 und 3,0 GB Dateigröße. Auf einem M5 Pro mit 48 GB meldet er für die kleinere Variante bei einer statt vier Schleifen 80 statt 34 Ausgabetokens/s und bei einem eingerichteten 32K-Kontext 3,61 statt 4,85 GB GPU-Speicher. Kleine Qualitätstests mit zwei Schleifen zeigen keine belastbare Rangfolge gegenüber Standardquantisierungen; erforderlich ist ein besonderer llama.cpp-Build.",
+      "source": "Hugging Face (Community-Quantisierung)",
+      "url": "https://huggingface.co/Me-Daniel/NVIDIA-Nemotron-Labs-Dory2.0-4B-GGUF",
+      "category": "Hardware",
+      "type": "Praxistest",
+      "tags": [
+        "Dory2.0",
+        "M5 Pro",
+        "GGUF",
+        "llama.cpp",
+        "Quantisierung"
+      ],
+      "image": null
+    },
+    {
+      "id": "localai-5-3-1",
+      "publishedAt": "2026-12-23",
+      "title": "LocalAI 5.3.1 lädt große Embedding-Tabellen aus Dateien",
+      "summary": "LocalAI 5.3.1 kann Embedding-Tabellen von Modellen mit Qwen4-artiger Architektur dateibasiert verwalten, um den RAM-Bedarf zu begrenzen. Der Model Router erhält Quoten und eine Modell-Allowlist; der Anbieter korrigiert auch strukturierte Eingaben für Entscheidungen.",
+      "source": "LocalAI",
+      "url": "https://github.com/mudler/LocalAI/releases/tag/v5.3.1",
+      "category": "Entwicklertools",
+      "type": "Update",
+      "tags": [
+        "LocalAI",
+        "Qwen4",
+        "Model Router"
+      ],
+      "image": null
+    },
+    {
+      "id": "opencode-native-preview-9",
+      "publishedAt": "2026-12-23",
+      "title": "OpenCode Native Preview 9 unterstützt Windows ARM64 und Linux musl",
+      "summary": "Die native CLI-Vorschau von OpenCode stellt Builds für Windows ARM64 und Linux musl bereit und umfasst jetzt acht Zielplattformen. Der enthaltene Server nutzt 2.6.7; der Anbieter weist darauf hin, dass nicht alle interaktiven Funktionen auf allen Plattformen geprüft sind.",
+      "source": "OpenCode",
+      "url": "https://github.com/anomalyco/opencode/releases/tag/cli-rs-v0.1.0-preview.9",
+      "category": "Entwicklertools",
+      "type": "Vorschau",
+      "tags": [
+        "OpenCode",
+        "ARM64",
+        "Linux"
+      ],
+      "image": null
+    },
+    {
+      "id": "nanoclaw-2026-12-beta",
+      "publishedAt": "2026-12-23",
+      "title": "NanoClaw 2026.12 Beta ordnet geplante Nachrichten dem ursprünglichen Chat zu",
+      "summary": "NanoClaw 2026.12.0-beta.1 liefert geplante Nachrichten im ursprünglichen Thread aus und ermöglicht Antworten eines inaktiven Agenten. Die Version korrigiert zudem Zeitzonen und aktualisiert Laufzeitkomponenten; die stabile Version bleibt davon getrennt.",
+      "source": "NanoClaw",
+      "url": "https://github.com/nanocoai/nanoclaw/releases/tag/v2026.12.0-beta.1",
+      "category": "Entwicklertools",
+      "type": "Vorschau",
+      "tags": [
+        "NanoClaw",
+        "Agenten",
+        "Automatisierung"
+      ],
+      "image": null
+    },
+    {
+      "id": "agent-venus-35b-125b",
+      "publishedAt": "2026-12-23",
+      "title": "Agent-Venus veröffentlicht multimodale Agentenmodelle mit 35B und 125B Parametern",
+      "summary": "Agent-Venus-35BA3B und Agent-Venus-125BA6B sind auf Tool-Aufgaben und 256K Kontext ausgelegt. Der Anbieter veröffentlicht 35B unter Apache 2.0 und 125B unter Qwen Community License; die gemeldeten OSWorld- und Sicherheitswerte stammen vom Entwickler, nicht aus einem unabhängigen Test.",
+      "source": "inclusionAI",
+      "url": "https://huggingface.co/inclusionAI/Agent-Venus-35BA3B",
+      "category": "Modelle",
+      "type": "Release",
+      "tags": [
+        "Agent-Venus",
+        "Computer Use",
+        "MoE"
+      ],
+      "image": null
+    },
+    {
+      "id": "hermes-agent-1-1",
+      "publishedAt": "2026-12-24",
+      "title": "Hermes Agent 1.1.1 erweitert Agenten-Workflows und korrigiert die mobile Anmeldung",
+      "summary": "Hermes Agent 1.1.0 führte ein Python-Plugin-SDK in Beta, SSH-Orchestrierung mehrerer Rechner und die Komprimierung langer Chats im Hintergrund ein. Version 1.1.1 korrigiert die Anmeldung der Mobile-App am neuen Gateway.",
+      "source": "Nous Research",
+      "url": "https://github.com/NousResearch/hermes-agent/releases/tag/v1.1.1",
+      "category": "Entwicklertools",
+      "type": "Update",
+      "tags": [
+        "Hermes Agent",
+        "Mobile",
+        "Agenten"
+      ],
+      "image": null
+    },
+    {
+      "id": "unsloth-0-1-942-beta",
+      "publishedAt": "2026-12-24",
+      "title": "Unsloth Studio ergänzt Git-Worktrees, MCP und lokale Transkription",
+      "summary": "Die Beta von Unsloth Studio ergänzt Git-Verwaltung im Chat, Projektverzeichnisse und Worktrees sowie MCP-Anbindung. Die Release Notes nennen zudem lokale Transkription von Aufnahmen bis zu vier Stunden; die angegebenen Beschleunigungen für Muse Glimmer sind nicht unabhängig gemessen.",
+      "source": "Unsloth",
+      "url": "https://github.com/unslothai/unsloth/releases/tag/v0.1.942-beta",
+      "category": "Entwicklertools",
+      "type": "Vorschau",
+      "tags": [
+        "Unsloth",
+        "MCP",
+        "Transkription"
+      ],
+      "image": null
+    },
+    {
+      "id": "llamacpp-b13681-dflash",
+      "publishedAt": "2026-12-24",
+      "title": "llama.cpp reduziert DFlash-Datenübertragungen zwischen GPUs",
+      "summary": "Ein Entwickler verschiebt das Zusammenführen der DFlash-Zielmerkmale auf die Ziel-GPU. Mit RTX 3090 Ti als Hauptkarte und RTX 3080 Ti als Drafter stieg die Prefill-Rate im Test von 1.412 auf 1.605 Tokens/s; Tensor-Split nutzt weiter Kopien über den Host.",
+      "source": "llama.cpp",
+      "url": "https://github.com/ggml-org/llama.cpp/pull/35642",
+      "category": "Entwicklertools",
+      "type": "Update",
+      "tags": [
+        "llama.cpp",
+        "DFlash",
+        "Multi-GPU"
+      ],
+      "image": null
+    },
+    {
+      "id": "tencent-hy41-flash",
+      "publishedAt": "2026-12-24",
+      "title": "Tencent veröffentlicht Hy4.1 Flash mit 220B Parametern und verfügbaren Gewichten",
+      "summary": "Hy4.1 Flash verarbeitet Text und Bilder, aktiviert laut Tencent etwa 12B von 220B Parametern je Token und unterstützt einen Kontext bis 1M Tokens. Die Gewichte einschließlich einer INT4-Fassung und eines integrierten DFly2.1-Drafters stehen unter der Tencent-Hy-Lizenz bereit; GGUF-Varianten sind ebenfalls verfügbar.",
+      "source": "Tencent",
+      "url": "https://huggingface.co/tencent/Hy4.1-flash",
+      "category": "Modelle",
+      "type": "Release",
+      "tags": [
+        "Hy4.1 Flash",
+        "MoE",
+        "DFly2.1"
+      ],
+      "image": null
     }
   ]
 }
