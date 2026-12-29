@@ -3,135 +3,6 @@
   "updatedAt": "2026-12-29",
   "articles": [
     {
-      "id": "llamacpp-b13688-glm54",
-      "publishedAt": "2026-12-24",
-      "title": "llama.cpp ergänzt die Textinferenz und GGUF-Konvertierung für GLM-5.4",
-      "summary": "llama.cpp unterstützt die wiederholten Schichten von GLM-5.4 mit gemeinsamen Gewichten und getrennten Attention-Zuständen für die einzelnen Durchläufe. Die Entwickler prüften die Implementierung bisher mit kleinen Checkpoints; die Leistung des vollständigen Modells ist nicht gemessen.",
-      "source": "llama.cpp",
-      "url": "https://github.com/ggml-org/llama.cpp/pull/35707",
-      "category": "Entwicklertools",
-      "type": "Update",
-      "tags": [
-        "llama.cpp",
-        "GLM-5.4",
-        "Loop Transformer"
-      ],
-      "image": null
-    },
-    {
-      "id": "llamacpp-b13687-intel-int8",
-      "publishedAt": "2026-12-24",
-      "title": "llama.cpp beschleunigt INT8-Matrixoperationen auf Intel Xe2 über Vulkan",
-      "summary": "Im Entwicklertest auf Intel Arc Pro B70 mit Qwen4 Q4_K_M steigt der Prefill-Durchsatz bei 512 Tokens von 2.062 auf 2.609 Tokens/s. Bei 2.048 Tokens beträgt der Gewinn etwa 11 Prozent; eine Verbesserung der Ausgabegeschwindigkeit wurde nicht belegt.",
-      "source": "llama.cpp",
-      "url": "https://github.com/ggml-org/llama.cpp/pull/35560",
-      "category": "Entwicklertools",
-      "type": "Update",
-      "tags": [
-        "llama.cpp",
-        "Vulkan",
-        "Intel Arc"
-      ],
-      "image": null
-    },
-    {
-      "id": "llamacpp-b13685-hggc",
-      "publishedAt": "2026-12-24",
-      "title": "llama.cpp integriert den HGGC-Backend für PPU-Hardware",
-      "summary": "Der neue HGGC-Backend unterstützt eine PPU-ZW810. Im Entwicklertest mit Qwen4 Q4_K_M wurden 1.182 Prefill- und 59,1 Ausgabetokens/s erreicht; Flash Attention und virtuelles Speichermanagement sind noch deaktiviert.",
-      "source": "llama.cpp",
-      "url": "https://github.com/ggml-org/llama.cpp/pull/34899",
-      "category": "Entwicklertools",
-      "type": "Update",
-      "tags": [
-        "llama.cpp",
-        "HGGC",
-        "PPU"
-      ],
-      "image": null
-    },
-    {
-      "id": "dual-3090-coding-comparison-20261224",
-      "publishedAt": "2026-12-24",
-      "title": "Zwei RTX 3090: Muse Glimmer 1.5, Qwen3.8 Flash Next und Mistral 5 Nano im Coding-Test",
-      "summary": "Ein Nutzer testete drei lokale Modelle an zwei komplexen Web-Entwicklungsaufgaben. Glimmer benötigte rund 21 Minuten, Qwen3.8 Flash Next rund 40 und Mistral 5 Nano rund 39; die KI-basierte Bewertung sah Glimmer qualitativ leicht hinter Qwen. Unterschiedliche Engines, Quantisierungen und Kontexte begrenzen die Vergleichbarkeit.",
-      "source": "r/LocalLLM",
-      "url": "https://www.reddit.com/r/LocalLLM/comments/1ys0afm/king_qwen38_flash_next_vs_glimmer_15_mistral_5/",
-      "category": "Hardware",
-      "type": "Vergleich",
-      "tags": [
-        "RTX 3090",
-        "Muse Glimmer 1.5",
-        "Qwen3.8",
-        "Mistral 5"
-      ],
-      "image": null
-    },
-    {
-      "id": "bionic-1-2-9",
-      "publishedAt": "2026-12-24",
-      "title": "LM Studio Bionic 1.2.9 verbessert die Mobil-Kopplung",
-      "summary": "Bionic 1.2.9 aktiviert die Fernsteuerung nach bestätigter iOS-Kopplung automatisch. Mobil übertragene Dateien erscheinen in der Warteschlange; die Aktualisierung korrigiert außerdem LM-Link-Verbindungswiederherstellung und Dateiberechtigungen.",
-      "source": "LM Studio",
-      "url": "https://lmstudio.ai/changelog/bionic-v1.2.9",
-      "category": "Entwicklertools",
-      "type": "Update",
-      "tags": [
-        "LM Studio",
-        "Bionic",
-        "iOS"
-      ],
-      "image": null
-    },
-    {
-      "id": "llamacpp-b13707-d3-video",
-      "publishedAt": "2026-12-24",
-      "title": "llama.cpp unterstützt Videoinput für D3-Decision-Modelle",
-      "summary": "Der neue Endpunkt für D3-Decision-Modelle unterstützt Videos mit zwei Bildern pro Sekunde und vier bis 32 Frames. In einem Entwicklertest mit D3-Mini BF16 auf einer RTX 5070 Ti Laptop stimmten zwölf von zwölf Antworten zu sechs Clips mit der Transformers-Referenz überein; das ist kein allgemeiner Genauigkeitstest.",
-      "source": "llama.cpp",
-      "url": "https://github.com/ggml-org/llama.cpp/pull/35240",
-      "category": "Entwicklertools",
-      "type": "Update",
-      "tags": [
-        "llama.cpp",
-        "D3",
-        "Decision Models"
-      ],
-      "image": null
-    },
-    {
-      "id": "llamacpp-b13698-moe-ram",
-      "publishedAt": "2026-12-24",
-      "title": "llama.cpp senkt RAM-Bedarf beim Laden ausgelagerter MoE-Experten",
-      "summary": "llama.cpp lädt im RAM vorgesehene MoE-Experten nicht mehr automatisch vor. Ein Entwicklertest mit gpt-oss-20b-MXFP4 auf einem M5 mit 32 GiB meldet unter Direct I/O ein maximales RSS von 11,73 auf 5,31 GiB und ohne Direct I/O eine Ladezeit von 3.611 auf 1.184 ms.",
-      "source": "llama.cpp",
-      "url": "https://github.com/ggml-org/llama.cpp/pull/35518",
-      "category": "Entwicklertools",
-      "type": "Update",
-      "tags": [
-        "llama.cpp",
-        "MoE",
-        "RAM"
-      ],
-      "image": null
-    },
-    {
-      "id": "llamacpp-b13697-windows-spark",
-      "publishedAt": "2026-12-24",
-      "title": "llama.cpp verbessert unter Windows die Auswahl von gemeinsamem RTX-Spark-Speicher",
-      "summary": "Ein Vulkan-Update passt die Auswahl des gemeinsam nutzbaren GPU-Speichers an. Bei Qwen3.8-27B Q4 meldet der Entwickler 11,72 Prozent mehr Prefill-Durchsatz und 29,71 Prozent mehr Decode-Durchsatz; DGX Spark ist ausdrücklich nicht Teil dieser Änderung.",
-      "source": "llama.cpp",
-      "url": "https://github.com/ggml-org/llama.cpp/pull/35049",
-      "category": "Entwicklertools",
-      "type": "Update",
-      "tags": [
-        "llama.cpp",
-        "RTX Spark",
-        "Windows"
-      ],
-      "image": null
-    },
-    {
       "id": "hard30-rtx-pro-6000-20261224",
       "publishedAt": "2026-12-24",
       "title": "RTX PRO 6000: vier lokale Modelle an 30 anspruchsvollen Coding-Aufgaben getestet",
@@ -1563,6 +1434,23 @@
       "image": null
     },
     {
+      "id": "llada3-live",
+      "publishedAt": "2026-12-28",
+      "title": "LLaDA3.0-Live erlaubt gleichzeitiges Sprechen, Zuhören und Delegieren an Agent-Venus",
+      "summary": "Ant Group stellt Gewichte und Code für ein englisch- und chinesischsprachiges Full-Duplex-Modell bereit; der Thinker nutzt 7,9 Milliarden Parameter (1,3 Milliarden aktiv) und ein separater Talker erzeugt 24-kHz-Audio. Laufende Agentenaufträge können per Sprache ergänzt oder korrigiert werden. Die Modellkarte nennt im Unterbrechungstest durchschnittlich 600 ms bis zum Sprechstopp und 990 ms bis zur Antwort nach der Unterbrechung; eine Ein-GPU-Demo ist dokumentiert, konkrete VRAM-Messwerte fehlen dort.",
+      "source": "Inclusion AI / Hugging Face",
+      "url": "https://huggingface.co/inclusionAI/LLaDA3.0-Live",
+      "category": "Modelle",
+      "type": "Modellrelease",
+      "tags": [
+        "LLaDA3.0-Live",
+        "Full Duplex",
+        "Agent-Venus",
+        "Sprachassistenz"
+      ],
+      "image": null
+    },
+    {
       "id": "warpgrid-0-13-0",
       "publishedAt": "2026-12-29",
       "title": "WarpGrid 0.13.0 unterstützt Dory 2.0 4B auf Metal, CUDA und ROCm",
@@ -1700,6 +1588,125 @@
         "Grok",
         "Gemini",
         "Claude"
+      ],
+      "image": null
+    },
+    {
+      "id": "strata-0-2-45",
+      "publishedAt": "2026-12-29",
+      "title": "Strata 0.2.45 optimiert Hy4.1 Flash auf vier GPU-Plattformen und ergänzt lokale Benchmarks",
+      "summary": "Strata führt GSQ-RCO-GGUFs für Hy4.1 Flash mit DFly2.1, dreistufigem Speicher und CPU-Vision-Limit ein; die Desktop-App bietet einen integrierten Benchmark für vier Aufgabentypen. Der Entwickler meldet mit IQ2_XXS bei 8K Kontext auf RTX 3090 (24 GB/62,6 GiB RAM) 39,4 Ausgabetokens/s und auf Tesla P40 (24 GB/251 GiB RAM) 6,5 Tokens/s. Die Ergebnisse sind Entwicklermessungen mit unterschiedlichen Speicherbedingungen; das Modell benötigt zusätzlich ein 126,7-GB-Engram-File.",
+      "source": "Strata / GitHub",
+      "url": "https://github.com/Niko1221/Strata/releases/tag/v0.2.45",
+      "category": "Entwicklertools",
+      "type": "Release",
+      "tags": [
+        "Strata",
+        "Hy4.1 Flash",
+        "GSQ-RCO",
+        "RTX 3090",
+        "Tesla P40"
+      ],
+      "image": null
+    },
+    {
+      "id": "openskydive-9b-q4k-gguf",
+      "publishedAt": "2026-12-29",
+      "title": "OpenSkydive 9B: Community-GGUF für visuelle Desktopsteuerung benötigt 5,97 GB auf dem Datenträger",
+      "summary": "Die neue Q4_K-Konvertierung kombiniert das 5,05-GB-Sprachmodell mit einem separaten Bildprojektor. OpenSkydive sagt kurze Maus- und Tastaturaktionen aus Bildschirminhalten voraus, liefert aber keinen vollständigen Desktop-Agenten. Zwei CPU-Testbilder ergaben gültige Aktionen mit nahezu gleicher Ausgabe wie BF16; allgemeine Aufgabenqualität und Echtzeitfähigkeit sind nicht belegt.",
+      "source": "Hugging Face / Community",
+      "url": "https://huggingface.co/happyalex12/OpenSkydive-9B-v0.2-Q4_K-GGUF",
+      "category": "Modelle",
+      "type": "Release",
+      "tags": [
+        "OpenSkydive",
+        "GGUF",
+        "Computer Use",
+        "Q4_K"
+      ],
+      "image": null
+    },
+    {
+      "id": "llamacpp-b13795-bitnet",
+      "publishedAt": "2026-12-29",
+      "title": "llama.cpp b13795 korrigiert Konvertierung und Inferenz für Microsoft BitNet b1.58 2B-4T",
+      "summary": "llama.cpp verwendet nun die passende ReLU²-Aktivierung und korrigiert die Umwandlung der ternären Gewichte und deren Skalierung. Bei identischen WikiText-2-CPU-Tests sank die Perplexität des korrigierten TQ2_0-Modells von 87,07 auf 15,35; niedrigere Werte sind besser. Die Messung belegt den behobenen Implementierungsfehler, nicht eine allgemeine Leistungssteigerung bei allen Modellen.",
+      "source": "llama.cpp / GitHub",
+      "url": "https://github.com/ggml-org/llama.cpp/pull/36177",
+      "category": "Entwicklertools",
+      "type": "Update",
+      "tags": [
+        "llama.cpp",
+        "BitNet",
+        "Ternäre Gewichte",
+        "GGUF"
+      ],
+      "image": null
+    },
+    {
+      "id": "llamacpp-b13799-kexaone-mtp",
+      "publishedAt": "2026-12-29",
+      "title": "llama.cpp b13799 nutzt Multi-Token Prediction von K-EXAONE 236B-A23B",
+      "summary": "Vorhandene GGUFs von K-EXAONE enthalten bereits die nötigen MTP-Gewichte, eine Neukonvertierung entfällt. Im Entwicklertest auf zwei H200 mit Q4_K_M stieg die Einzelanfrage von 95,2 auf 115,4 Ausgabetokens/s bei einem Draft-Token; drei Draft-Tokens reduzierten die Rate auf 84,4. Vier parallele Anfragen waren ohne MTP schneller.",
+      "source": "llama.cpp / GitHub",
+      "url": "https://github.com/ggml-org/llama.cpp/pull/36005",
+      "category": "Entwicklertools",
+      "type": "Update",
+      "tags": [
+        "llama.cpp",
+        "K-EXAONE",
+        "MTP",
+        "H200"
+      ],
+      "image": null
+    },
+    {
+      "id": "openclaw-2026-12-23",
+      "publishedAt": "2026-12-29",
+      "title": "OpenClaw 2026.12.23 korrigiert die Zustellung von Chat-Nachrichten nach Verbindungsabbrüchen",
+      "summary": "Offline eingegebene Nachrichten bleiben beim Wiederverbinden mit einem beschäftigten Agenten in der Warteschlange und können nach Ende der laufenden Aufgabe zugestellt werden. Außerdem zeigt der gemeinsame Gateway im persönlichen Profil die relevanten Unterhaltungen an und entfernt lokal angezeigte Chatdaten beim Kontowechsel. Das Patch-Release erschien am 29. Dezember.",
+      "source": "OpenClaw / GitHub",
+      "url": "https://github.com/openclaw/openclaw/releases/tag/v2026.12.23",
+      "category": "Anwendungen",
+      "type": "Update",
+      "tags": [
+        "OpenClaw",
+        "Agenten",
+        "Gateway"
+      ],
+      "image": null
+    },
+    {
+      "id": "infernix-20261229-1",
+      "publishedAt": "2026-12-29",
+      "title": "Infernix 2026.12.29.1 optimiert parallele Anfragen für Mistral 5 Nano",
+      "summary": "Infernix nutzt gemeinsame Expertentransfers zwischen parallelen Eingaben und verbessert das Wiederverwenden des Gesprächscaches. Im Entwicklertest auf RTX 5090 mit zwei Anfragen und 160K Kontext stieg das kalte Prefill über drei Startsequenzen von 8.655 auf 9.711 Tokens/s; im vollständigen 130-Turn-Replay sank die Zeit nur von 320,29 auf 317,21 Sekunden bei identischen Token-IDs. Gebündelte Anfragen können die erste Antwort verzögern; andere Modelle wurden in diesem Patch nicht mit realen Gewichten getestet.",
+      "source": "Infernix / GitHub",
+      "url": "https://github.com/Wallawalla47/Infernix/releases/tag/windows-2026.12.29.1",
+      "category": "Entwicklertools",
+      "type": "Update",
+      "tags": [
+        "Infernix",
+        "Mistral 5 Nano",
+        "RTX 5090",
+        "Prompt Cache"
+      ],
+      "image": null
+    },
+    {
+      "id": "youtube--yhOY0S1ufo",
+      "publishedAt": "2026-12-29",
+      "title": "Kai erläutert Qwen4-35B-A3B auf einem Notebook mit 8 GB RAM durch SSD-Offloading",
+      "summary": "Laut offizieller Videobeschreibung diskutiert Kai lokale Inferenz mit ausgelagerten MoE-Experten, unter anderem mit Lowen auf einem M1-MacBook und Janas unter Windows. Er nennt rund fünf Ausgabetokens/s auf dem 8-GB-Mac, verweist aber ausdrücklich auf Tests Dritter und die Abhängigkeit von SSD-Geschwindigkeit. Nur Metadaten und Beschreibung geprüft, kein Transkript.",
+      "source": "Kai Explains",
+      "url": "https://www.youtube.com/watch?v=-yhOY0S1ufo",
+      "category": "Hardware",
+      "type": "Video",
+      "tags": [
+        "Qwen4-35B-A3B",
+        "Lowen",
+        "Janas",
+        "SSD-Offloading"
       ],
       "image": null
     }

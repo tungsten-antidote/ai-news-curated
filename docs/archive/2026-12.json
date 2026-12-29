@@ -1691,6 +1691,135 @@
         "DFly2.1"
       ],
       "image": null
+    },
+    {
+      "id": "llamacpp-b13688-glm54",
+      "publishedAt": "2026-12-24",
+      "title": "llama.cpp ergänzt die Textinferenz und GGUF-Konvertierung für GLM-5.4",
+      "summary": "llama.cpp unterstützt die wiederholten Schichten von GLM-5.4 mit gemeinsamen Gewichten und getrennten Attention-Zuständen für die einzelnen Durchläufe. Die Entwickler prüften die Implementierung bisher mit kleinen Checkpoints; die Leistung des vollständigen Modells ist nicht gemessen.",
+      "source": "llama.cpp",
+      "url": "https://github.com/ggml-org/llama.cpp/pull/35707",
+      "category": "Entwicklertools",
+      "type": "Update",
+      "tags": [
+        "llama.cpp",
+        "GLM-5.4",
+        "Loop Transformer"
+      ],
+      "image": null
+    },
+    {
+      "id": "llamacpp-b13687-intel-int8",
+      "publishedAt": "2026-12-24",
+      "title": "llama.cpp beschleunigt INT8-Matrixoperationen auf Intel Xe2 über Vulkan",
+      "summary": "Im Entwicklertest auf Intel Arc Pro B70 mit Qwen4 Q4_K_M steigt der Prefill-Durchsatz bei 512 Tokens von 2.062 auf 2.609 Tokens/s. Bei 2.048 Tokens beträgt der Gewinn etwa 11 Prozent; eine Verbesserung der Ausgabegeschwindigkeit wurde nicht belegt.",
+      "source": "llama.cpp",
+      "url": "https://github.com/ggml-org/llama.cpp/pull/35560",
+      "category": "Entwicklertools",
+      "type": "Update",
+      "tags": [
+        "llama.cpp",
+        "Vulkan",
+        "Intel Arc"
+      ],
+      "image": null
+    },
+    {
+      "id": "llamacpp-b13685-hggc",
+      "publishedAt": "2026-12-24",
+      "title": "llama.cpp integriert den HGGC-Backend für PPU-Hardware",
+      "summary": "Der neue HGGC-Backend unterstützt eine PPU-ZW810. Im Entwicklertest mit Qwen4 Q4_K_M wurden 1.182 Prefill- und 59,1 Ausgabetokens/s erreicht; Flash Attention und virtuelles Speichermanagement sind noch deaktiviert.",
+      "source": "llama.cpp",
+      "url": "https://github.com/ggml-org/llama.cpp/pull/34899",
+      "category": "Entwicklertools",
+      "type": "Update",
+      "tags": [
+        "llama.cpp",
+        "HGGC",
+        "PPU"
+      ],
+      "image": null
+    },
+    {
+      "id": "dual-3090-coding-comparison-20261224",
+      "publishedAt": "2026-12-24",
+      "title": "Zwei RTX 3090: Muse Glimmer 1.5, Qwen3.8 Flash Next und Mistral 5 Nano im Coding-Test",
+      "summary": "Ein Nutzer testete drei lokale Modelle an zwei komplexen Web-Entwicklungsaufgaben. Glimmer benötigte rund 21 Minuten, Qwen3.8 Flash Next rund 40 und Mistral 5 Nano rund 39; die KI-basierte Bewertung sah Glimmer qualitativ leicht hinter Qwen. Unterschiedliche Engines, Quantisierungen und Kontexte begrenzen die Vergleichbarkeit.",
+      "source": "r/LocalLLM",
+      "url": "https://www.reddit.com/r/LocalLLM/comments/1ys0afm/king_qwen38_flash_next_vs_glimmer_15_mistral_5/",
+      "category": "Hardware",
+      "type": "Vergleich",
+      "tags": [
+        "RTX 3090",
+        "Muse Glimmer 1.5",
+        "Qwen3.8",
+        "Mistral 5"
+      ],
+      "image": null
+    },
+    {
+      "id": "bionic-1-2-9",
+      "publishedAt": "2026-12-24",
+      "title": "LM Studio Bionic 1.2.9 verbessert die Mobil-Kopplung",
+      "summary": "Bionic 1.2.9 aktiviert die Fernsteuerung nach bestätigter iOS-Kopplung automatisch. Mobil übertragene Dateien erscheinen in der Warteschlange; die Aktualisierung korrigiert außerdem LM-Link-Verbindungswiederherstellung und Dateiberechtigungen.",
+      "source": "LM Studio",
+      "url": "https://lmstudio.ai/changelog/bionic-v1.2.9",
+      "category": "Entwicklertools",
+      "type": "Update",
+      "tags": [
+        "LM Studio",
+        "Bionic",
+        "iOS"
+      ],
+      "image": null
+    },
+    {
+      "id": "llamacpp-b13707-d3-video",
+      "publishedAt": "2026-12-24",
+      "title": "llama.cpp unterstützt Videoinput für D3-Decision-Modelle",
+      "summary": "Der neue Endpunkt für D3-Decision-Modelle unterstützt Videos mit zwei Bildern pro Sekunde und vier bis 32 Frames. In einem Entwicklertest mit D3-Mini BF16 auf einer RTX 5070 Ti Laptop stimmten zwölf von zwölf Antworten zu sechs Clips mit der Transformers-Referenz überein; das ist kein allgemeiner Genauigkeitstest.",
+      "source": "llama.cpp",
+      "url": "https://github.com/ggml-org/llama.cpp/pull/35240",
+      "category": "Entwicklertools",
+      "type": "Update",
+      "tags": [
+        "llama.cpp",
+        "D3",
+        "Decision Models"
+      ],
+      "image": null
+    },
+    {
+      "id": "llamacpp-b13698-moe-ram",
+      "publishedAt": "2026-12-24",
+      "title": "llama.cpp senkt RAM-Bedarf beim Laden ausgelagerter MoE-Experten",
+      "summary": "llama.cpp lädt im RAM vorgesehene MoE-Experten nicht mehr automatisch vor. Ein Entwicklertest mit gpt-oss-20b-MXFP4 auf einem M5 mit 32 GiB meldet unter Direct I/O ein maximales RSS von 11,73 auf 5,31 GiB und ohne Direct I/O eine Ladezeit von 3.611 auf 1.184 ms.",
+      "source": "llama.cpp",
+      "url": "https://github.com/ggml-org/llama.cpp/pull/35518",
+      "category": "Entwicklertools",
+      "type": "Update",
+      "tags": [
+        "llama.cpp",
+        "MoE",
+        "RAM"
+      ],
+      "image": null
+    },
+    {
+      "id": "llamacpp-b13697-windows-spark",
+      "publishedAt": "2026-12-24",
+      "title": "llama.cpp verbessert unter Windows die Auswahl von gemeinsamem RTX-Spark-Speicher",
+      "summary": "Ein Vulkan-Update passt die Auswahl des gemeinsam nutzbaren GPU-Speichers an. Bei Qwen3.8-27B Q4 meldet der Entwickler 11,72 Prozent mehr Prefill-Durchsatz und 29,71 Prozent mehr Decode-Durchsatz; DGX Spark ist ausdrücklich nicht Teil dieser Änderung.",
+      "source": "llama.cpp",
+      "url": "https://github.com/ggml-org/llama.cpp/pull/35049",
+      "category": "Entwicklertools",
+      "type": "Update",
+      "tags": [
+        "llama.cpp",
+        "RTX Spark",
+        "Windows"
+      ],
+      "image": null
     }
   ]
 }
