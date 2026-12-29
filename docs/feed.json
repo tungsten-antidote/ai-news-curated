@@ -1,133 +1,7 @@
 {
   "schemaVersion": 1,
-  "updatedAt": "2026-12-28",
+  "updatedAt": "2026-12-29",
   "articles": [
-    {
-      "id": "llama-cpp-b13639-hip-fp8-decode",
-      "publishedAt": "2026-12-23",
-      "title": "llama.cpp b13639 optimiert die Umrechnung von FP8- und NVFP4-Werten auf AMD-GPUs",
-      "summary": "Die Vorabversion vereinfacht die Umrechnung quantisierter Werte für das HIP-Backend. Im Entwicklertest auf Radeon RX 7800 XT mit Inkling 2 Mini UD-Q3_K_XL und Q8-KV-Cache steigt die Eingabeverarbeitung von 859 auf 967 Tokens/s, die Ausgabe von 54,4 auf 55,2 Tokens/s. Einzelne Matrixoperationen profitieren stärker, diese Werte sind aber kein Maß für die gesamte Antwortzeit.",
-      "source": "llama.cpp",
-      "url": "https://github.com/ggml-org/llama.cpp/pull/33149",
-      "category": "Entwicklertools",
-      "type": "Vorschau",
-      "tags": [
-        "llama.cpp",
-        "ROCm",
-        "FP8",
-        "NVFP4",
-        "Radeon RX 7800 XT",
-        "Inkling 2 Mini"
-      ],
-      "image": null
-    },
-    {
-      "id": "strata-0-2-40-deepseek-1214-setup",
-      "publishedAt": "2026-12-23",
-      "title": "Strata 0.2.40 korrigiert die lokale Einrichtung von DeepSeek V4.1 Flash 1214",
-      "summary": "Strata prüft nun, ob alle fünf Dateien der geteilten GGUF-Modelle IQ1_S, IQ1_M und IQ2_XXS vollständig vorliegen, und lädt passende Zusatzdateien. Auf Apple Silicon und Intel Arc wählt das Programm den vorgesehenen nativen Einrichtungsweg. Die kleinste angebotene Quantisierung belegt 96,7 GiB für die Modellteile; die Inferenz-Engine bleibt unverändert.",
-      "source": "Strata",
-      "url": "https://github.com/Niko1221/Strata/releases/tag/v0.2.40",
-      "category": "Entwicklertools",
-      "type": "Update",
-      "tags": [
-        "Strata",
-        "DeepSeek V4.1 Flash 1214",
-        "GGUF",
-        "Intel Arc",
-        "Apple Silicon"
-      ],
-      "image": null
-    },
-    {
-      "id": "llama-cpp-b13646-openvino-models-npu",
-      "publishedAt": "2026-12-23",
-      "title": "llama.cpp b13646 erweitert OpenVINO für gpt-oss-20b, Qwen und Intel-NPUs",
-      "summary": "Das OpenVINO-Backend kann die Experten von gpt-oss-20b auf der GPU berechnen und erweitert die Audio- und Bildverarbeitung. Für Qwen3.5 und Qwen3.6 nutzt es kompaktere rekurrente Zustände; auf NPUs ändern sich die Aufteilung der Eingabeverarbeitung und die Speicherverwaltung. Die Entwickler nennen für diese Änderungen keinen allgemeinen Geschwindigkeitsgewinn.",
-      "source": "llama.cpp",
-      "url": "https://github.com/ggml-org/llama.cpp/pull/35655",
-      "category": "Entwicklertools",
-      "type": "Update",
-      "tags": [
-        "llama.cpp",
-        "OpenVINO",
-        "gpt-oss-20b",
-        "Qwen3.5",
-        "Qwen3.6",
-        "Intel NPU"
-      ],
-      "image": null
-    },
-    {
-      "id": "llama-cpp-b13644-qualcomm-vulkan-timeout",
-      "publishedAt": "2026-12-23",
-      "title": "llama.cpp b13644 korrigiert GPU-Zeitüberschreitungen auf Qualcomm Adreno",
-      "summary": "Das Vulkan-Backend verteilt die Berechnungen bei Qualcomm-GPUs auf kleinere Arbeitspakete. Zuvor konnten Eingaben ab 128 Tokens laut Fehlerbericht auf Adreno 840 zum GPU-Reset führen und auf Snapdragon X1 hängen bleiben. Die Änderung zielt auf stabilere Inferenz; ein Geschwindigkeitsvergleich liegt nicht vor.",
-      "source": "llama.cpp",
-      "url": "https://github.com/ggml-org/llama.cpp/pull/35596",
-      "category": "Entwicklertools",
-      "type": "Update",
-      "tags": [
-        "llama.cpp",
-        "Vulkan",
-        "Qualcomm",
-        "Adreno",
-        "Snapdragon"
-      ],
-      "image": null
-    },
-    {
-      "id": "youtube-j0r60lS0BiU",
-      "publishedAt": "2026-12-23",
-      "title": "WorldofAI zeigt Claude Code mit mobiler Sprachsteuerung, Subagenten und Code-Reviews",
-      "summary": "Laut Videobeschreibung fasst der Kanal 40 Ankündigungen aus den vergangenen Monaten zusammen und zeigt Funktionen für Sprachkommunikation, Subagenten, Browserautomatisierung und Code-Reviews. Es handelt sich nicht um den Nachweis einer einzelnen neuen Veröffentlichung; die Beschreibung allein belegt nicht den Erfolg der gezeigten Aufgaben.",
-      "source": "WorldofAI",
-      "url": "https://www.youtube.com/watch?v=j0r60lS0BiU",
-      "category": "Entwicklertools",
-      "type": "Video",
-      "tags": [
-        "Claude Code",
-        "Subagenten",
-        "Sprachsteuerung"
-      ],
-      "image": null
-    },
-    {
-      "id": "youtube-KIadIqLawJs",
-      "publishedAt": "2026-12-23",
-      "title": "Kai vergleicht fünf Coding-Agenten mit Qwen4-35B-A3B",
-      "summary": "Laut Videobeschreibung vergleicht Kai Claude Code, Codex, Pi, OpenCode und Qwen Code anhand öffentlicher Benchmarks und Laufzeitangaben lokaler Nutzer. Der Beitrag diskutiert, wie Kontextverarbeitung und Prompt-Caching die Dauer einer Aufgabe verändern. Die angegebenen Laufzeiten sind aus der Beschreibung allein nicht als direkt gemessener Vergleich belegbar.",
-      "source": "Kai Explains",
-      "url": "https://www.youtube.com/watch?v=KIadIqLawJs",
-      "category": "Entwicklertools",
-      "type": "Video",
-      "tags": [
-        "Qwen4-35B-A3B",
-        "Claude Code",
-        "Codex",
-        "Pi",
-        "OpenCode",
-        "Qwen Code"
-      ],
-      "image": null
-    },
-    {
-      "id": "youtube-Xmwzp6xVEcI",
-      "publishedAt": "2026-12-23",
-      "title": "Kai untersucht Sicherheitsrisiken autonomer KI-Agenten am Beispiel Decepticon",
-      "summary": "Laut Videobeschreibung betrachtet Kai die Risiken von autonomem Handeln bei KI-gestützten Sicherheitstests, insbesondere menschliche Freigaben, Kostenkontrolle und die Begrenzung des erlaubten Aufgabenbereichs. Der Beitrag ordnet Schutzmaßnahmen und die Aussagekraft eines Benchmarks ein; eine unabhängige Sicherheitsprüfung liegt anhand der Beschreibung nicht vor.",
-      "source": "Kai Explains",
-      "url": "https://www.youtube.com/watch?v=Xmwzp6xVEcI",
-      "category": "Anwendungen",
-      "type": "Video",
-      "tags": [
-        "Decepticon AI",
-        "KI-Agenten",
-        "IT-Sicherheit",
-        "Risikokontrolle"
-      ],
-      "image": null
-    },
     {
       "id": "sensenova-decision-4b",
       "publishedAt": "2026-12-23",
@@ -1693,6 +1567,137 @@
         "RX 7900 XTX",
         "Vulkan",
         "Windows"
+      ],
+      "image": null
+    },
+    {
+      "id": "basalt-0-12-0",
+      "publishedAt": "2026-12-28",
+      "title": "Basalt 0.12.0 lädt mehrere LoRA-Adapter ohne zusätzliche Kopie des Basismodells",
+      "summary": "Basalt kann LoRA-Adapter und Kontrollvektoren unter eigenen Modellnamen parallel zum Basismodell bereitstellen, unter anderem für Qwen4-35B-A3B, Mistral 5 Nano und Muse Glimmer 1.5. Muse Glimmer und Mistral können ihren KV-Cache jetzt auch im System-RAM halten; Hy4.1 Flash wird mit DFly2.1 unterstützt. Im Entwicklertest auf einer RTX 5090 mit 400 W steigt Qwen4 NVFP4 bei Gesprächsausgaben von 670 auf 714 Tokens/s (zwei kalte Durchläufe, INT8-KV-Cache und spekulative Dekodierung).",
+      "source": "Basalt",
+      "url": "https://github.com/jesdga95/basalt/releases/tag/v0.12.0",
+      "category": "Entwicklertools",
+      "type": "Release",
+      "tags": [
+        "Basalt",
+        "LoRA",
+        "Muse Glimmer 1.5",
+        "Qwen4",
+        "Hy4.1",
+        "RTX 5090"
+      ],
+      "image": null
+    },
+    {
+      "id": "llamacpp-b13760-cuda-moe-mmq",
+      "publishedAt": "2026-12-28",
+      "title": "llama.cpp b13760 beschleunigt quantisierte MoE-Prefills auf DGX Spark",
+      "summary": "Ein neuer CUDA-Kernel überlappt das Laden von Gewichten und Aktivierungen mit Matrixmultiplikationen für geeignete Q4_K-, Q5_K- und IQ4_XS-Expertenschichten. Im Entwicklertest mit Qwen4-35B-A3B UD-Q4_K_M auf DGX Spark steigt der 4.096-Token-Prefill von 2.465 auf 2.650 Tokens/s ohne vorherigen Kontext und von 2.153 auf 2.289 bei 32K Kontext. Für die eigentliche Ausgabe wurden keine Vergleichswerte angegeben.",
+      "source": "llama.cpp",
+      "url": "https://github.com/ggml-org/llama.cpp/pull/34310",
+      "category": "Entwicklertools",
+      "type": "Update",
+      "tags": [
+        "llama.cpp",
+        "CUDA",
+        "MoE",
+        "Qwen4",
+        "DGX Spark",
+        "Prefill"
+      ],
+      "image": null
+    },
+    {
+      "id": "llamacpp-b13762-minicpm-o-5-5",
+      "publishedAt": "2026-12-28",
+      "title": "llama.cpp b13762 unterstützt Text und Bilder von MiniCPM-o 5.5",
+      "summary": "llama.cpp ergänzt die GGUF-Konvertierung und Inferenz für Text- und Bildverarbeitung mit MiniCPM-o 5.5. Das Modell kombiniert Qwen3.5 MoE als Sprachkomponente mit der Bildverarbeitung aus MiniCPM-V 4.7. Audioeingabe und Sprachausgabe werden in dieser Version ausdrücklich noch nicht unterstützt.",
+      "source": "llama.cpp",
+      "url": "https://github.com/ggml-org/llama.cpp/pull/35686",
+      "category": "Entwicklertools",
+      "type": "Update",
+      "tags": [
+        "llama.cpp",
+        "MiniCPM-o 5.5",
+        "GGUF",
+        "Vision",
+        "Multimodal"
+      ],
+      "image": null
+    },
+    {
+      "id": "llamacpp-b13791-swa-slot-restore",
+      "publishedAt": "2026-12-28",
+      "title": "llama.cpp b13791 erhält vollständigen Sliding-Window-Cache beim Speichern von Chats",
+      "summary": "Mit --swa-full kann llama-server nach dem Wiederherstellen eines gespeicherten Slots nun auch ältere gemeinsame Promptteile außerhalb des Attention-Fensters wiederverwenden. Ein automatisierter Test mit 64-Token-Fenster belegt die Cache-Wiederverwendung; der Entwickler testete das Verhalten außerdem unter Windows mit Gemma 4 E4B. Die Änderung benötigt laut Pull Request keinen zusätzlichen Speicher gegenüber dem bisherigen --swa-full-Modus.",
+      "source": "llama.cpp",
+      "url": "https://github.com/ggml-org/llama.cpp/pull/34469",
+      "category": "Entwicklertools",
+      "type": "Update",
+      "tags": [
+        "llama.cpp",
+        "Gemma 4",
+        "SWA",
+        "KV-Cache",
+        "Chat"
+      ],
+      "image": null
+    },
+    {
+      "id": "warpgrid-0-13-0",
+      "publishedAt": "2026-12-29",
+      "title": "WarpGrid 0.13.0 unterstützt Dory 2.0 4B auf Metal, CUDA und ROCm",
+      "summary": "WarpGrid unterstützt NVIDIA Dory 2.0 4B mit ein bis vier Schleifendurchläufen, Self-Speculative Decoding und optionalem FP8-KV-Cache. Auf einem M4 Mac mini mit 16 GB meldet der Entwickler bei drei Schleifen 19,0–19,8 Ausgabetokens/s und 4,87 GiB Prozessspeicher bei konfiguriertem 262K-Kontext ohne Swap; bei 10–14K genutztem Kontext 16,3–16,8 Tokens/s. Vier Schleifen auf dem M5 Max erreichen bei 62K Kontext 37,7 Tokens/s mit FP8-KV gegenüber 32,6 mit BF16-KV; die Messungen belegen nicht die Lösungsqualität.",
+      "source": "WarpGrid",
+      "url": "https://github.com/cglab-public/warpgrid/releases/tag/v0.13.0",
+      "category": "Entwicklertools",
+      "type": "Release",
+      "tags": [
+        "Dory 2.0",
+        "Looped Transformer",
+        "WarpGrid",
+        "M4",
+        "M5 Max",
+        "CUDA",
+        "ROCm"
+      ],
+      "image": null
+    },
+    {
+      "id": "qwen-code-0-34-0",
+      "publishedAt": "2026-12-29",
+      "title": "Qwen Code 0.34.0 zeigt laufende Agentenaufgaben im System-Tray",
+      "summary": "Qwen Code Desktop zeigt im System-Tray den Daemon-Status, aktive Aufgaben und jüngste Sitzungen und warnt vor dem Beenden oder Aktualisieren während laufender Arbeit. Die CLI liefert bei Einzelaufträgen Ergebnis und Exit-Code, verlorene MCP-Verbindungen werden in serve- und ACP-Sitzungen wiederhergestellt. Neu sind außerdem verschiebbare Sitzungen zwischen verbundenen Daemons und die Möglichkeit, einen genehmigten Plan in einer frischen Untersitzung auszuführen.",
+      "source": "Qwen Code",
+      "url": "https://github.com/QwenLM/qwen-code/releases/tag/v0.34.0",
+      "category": "Entwicklertools",
+      "type": "Update",
+      "tags": [
+        "Qwen Code",
+        "Agenten",
+        "MCP",
+        "ACP",
+        "Hintergrundaufgaben"
+      ],
+      "image": null
+    },
+    {
+      "id": "magnitude-0-3-58",
+      "publishedAt": "2026-12-29",
+      "title": "Magnitude 0.3.58 korrigiert Prefill-Blockaden und vereinheitlicht Sampling-Einstellungen",
+      "summary": "Magnitude stellt die Sampling-Vorgaben je Modell nun gemeinsam für CLI, Desktop, Web und kompatible API-Endpunkte bereit. Die Version korrigiert CUDA-Prefill-Blockaden beim Nachladen von Experten, verfrüht gemeldeten Speichermangel unter Windows und Linux sowie den Abbruch von Anfragen bei VRAM-Druck. Auf macOS kann die Anwendung nach dem Schließen des Fensters in der Menüleiste weiterlaufen.",
+      "source": "Magnitude",
+      "url": "https://github.com/magnitudedev/magnitude/releases/tag/%40magnitudedev/cli%400.3.58",
+      "category": "Entwicklertools",
+      "type": "Update",
+      "tags": [
+        "Magnitude",
+        "CUDA",
+        "Windows",
+        "Linux",
+        "macOS",
+        "Sampling"
       ],
       "image": null
     }
