@@ -1962,6 +1962,136 @@
         "KV Cache"
       ],
       "image": null
+    },
+    {
+      "id": "llm-quality-grader-v2-20261225",
+      "publishedAt": "2026-12-25",
+      "title": "LLM Quality Grader vergleicht 18 lokale Konfigurationen ohne KI-Jury",
+      "summary": "Ein Community-Test nutzt 92 deterministisch ausgewertete Aufgaben und je drei Läufe. Muse Glimmer 1.5 erreichte 96,7 Punkte bei etwa 48 Minuten, Qwen4 IQ4R 91,8 bei rund 24 Minuten; der Test verwendet unterschiedliche Modelleinstellungen und ist keine allgemeine Rangliste für Coding.",
+      "source": "r/LocalLLM",
+      "url": "https://www.reddit.com/r/LocalLLM/comments/1yszfn9/giant_local_llm_shootout_v2_now_with_100_more/",
+      "category": "Modelle",
+      "type": "Vergleich",
+      "tags": [
+        "LLM Quality Grader",
+        "Muse Glimmer",
+        "Qwen4"
+      ],
+      "image": null
+    },
+    {
+      "id": "llamacpp-b13709-sycl-softmax",
+      "publishedAt": "2026-12-25",
+      "title": "llama.cpp korrigiert fehlerhafte SYCL-Softmax-Ausgaben auf Intel-GPUs",
+      "summary": "Ein Fehler bei der Größenberechnung von Arbeitsbereichen konnte bei bestimmten Matrixbreiten unbemerkt falsche Ergebnisse liefern. Der Entwickler meldet auf Arc Pro B70 zehn zusätzliche bestandene Testfälle; auch auf Arc B580 war der Fehler beobachtet worden.",
+      "source": "llama.cpp",
+      "url": "https://github.com/ggml-org/llama.cpp/pull/35708",
+      "category": "Entwicklertools",
+      "type": "Update",
+      "tags": [
+        "llama.cpp",
+        "SYCL",
+        "Intel Arc"
+      ],
+      "image": null
+    },
+    {
+      "id": "vllm-0-36-0",
+      "publishedAt": "2026-12-25",
+      "title": "vLLM 0.36.0 ergänzt Decision Models und Qwen4-MoE-Unterstützung",
+      "summary": "vLLM 0.36.0 unterstützt NemotronForDecision mit bidirektionaler Entscheidungsberechnung sowie Qwen4-MoE auf CUDA, ROCm und Intel XPU. Die Version ergänzt außerdem Cohere Transcribe 2, Erweiterungen der Anthropic Messages API und FP8-/NVFP4-KV-Caches.",
+      "source": "vLLM",
+      "url": "https://github.com/vllm-project/vllm/releases/tag/v0.36.0",
+      "category": "Entwicklertools",
+      "type": "Update",
+      "tags": [
+        "vLLM",
+        "Decision Models",
+        "Qwen4"
+      ],
+      "image": null
+    },
+    {
+      "id": "strata-0-2-43-hy41",
+      "publishedAt": "2026-12-25",
+      "title": "Strata 0.2.43 unterstützt Hy4.1 Flash GGUF mit RAM- und NVMe-Streaming",
+      "summary": "Strata lädt Hy4.1 Flash einschließlich Engram-Gewichten und DFly2.1 über verschiedene Speicherstufen. Bei IQ2_CH meldet der Entwickler auf RTX 3090 24 GB bei 64K Kontext 15,23 ohne und 18,59 Ausgabetokens/s mit Drafter; Tesla P40 24 GB bei 4K sank von 6,85 auf 5,88. Die Ergebnisse hängen von Hardware und Kontext ab.",
+      "source": "Strata",
+      "url": "https://github.com/Niko1221/Strata/releases/tag/v0.2.43",
+      "category": "Entwicklertools",
+      "type": "Update",
+      "tags": [
+        "Strata",
+        "Hy4.1 Flash",
+        "Tesla P40",
+        "RTX 3090"
+      ],
+      "image": null
+    },
+    {
+      "id": "strata-0-2-44-nemochonk",
+      "publishedAt": "2026-12-25",
+      "title": "Strata 0.2.44 aktiviert DMTP-5 für Mistral 5 Nano auf vier GPU-Plattformen",
+      "summary": "Strata unterstützt die GSQ-RCO-Quantisierungen von Mistral 5 Nano NemoChonk 95B-A7B in einem gesampelten Chat mit DMTP-5. Auf einer RTX 3090 meldet der Entwickler bei IQ3_S und kurzem Chat 95,1 ohne und 146,2 Ausgabetokens/s mit DMTP-5, bei 60K Kontext 81,2 und 109,0; die 37,22-GiB-Datei passt nicht vollständig in 24 GB VRAM.",
+      "source": "Strata",
+      "url": "https://github.com/Niko1221/Strata/releases/tag/v0.2.44",
+      "category": "Entwicklertools",
+      "type": "Update",
+      "tags": [
+        "Strata",
+        "Mistral 5 Nano",
+        "DMTP",
+        "RTX 3090"
+      ],
+      "image": null
+    },
+    {
+      "id": "magnitude-0-3-53",
+      "publishedAt": "2026-12-25",
+      "title": "Magnitude 0.3.53 ergänzt Qwen4-Quantisierungen und längere Tool-Aufrufketten",
+      "summary": "Magnitude 0.3.53 stellt Qwen4-35B-Quantisierungen EQ1–EQ4 und einen EQ4-DFlash2-Drafter bereit. Das CLI bietet ein konfigurierbares Tool-Aufruflimit und korrigiert die Verarbeitung langer Tool-Historien; unabhängige Qualitäts- oder Leistungswerte fehlen.",
+      "source": "Magnitude",
+      "url": "https://github.com/magnitudedev/magnitude/releases/tag/%40magnitudedev/cli%400.3.53",
+      "category": "Entwicklertools",
+      "type": "Update",
+      "tags": [
+        "Magnitude",
+        "Qwen4",
+        "DFlash2"
+      ],
+      "image": null
+    },
+    {
+      "id": "qwen-code-bun-aot-preview",
+      "publishedAt": "2026-12-25",
+      "title": "Qwen Code testet vorkompilierte Bun-CLI für Linux und macOS",
+      "summary": "Die AOT-Vorschau bietet Linux-x64- und ARM64-Builds sowie einen signierten macOS-ARM64-Build. Der Anbieter meldet auf Linux 18–22 Prozent weniger RSS durch Profiloptimierungen; Windows nutzt weiterhin Node.js und macOS bleibt eine frühe Vorschau.",
+      "source": "QwenLM",
+      "url": "https://github.com/QwenLM/qwen-code/releases/tag/bun-aot-preview-v0.31.1",
+      "category": "Entwicklertools",
+      "type": "Vorschau",
+      "tags": [
+        "Qwen Code",
+        "Bun",
+        "AOT"
+      ],
+      "image": null
+    },
+    {
+      "id": "llamacpp-b13714-adreno-opencl",
+      "publishedAt": "2026-12-25",
+      "title": "llama.cpp erhöht den OpenCL-Prefill-Durchsatz auf Adreno X2-90",
+      "summary": "Mit Qwen4-35B-A3B Q4_0 steigt im Entwicklertest auf Adreno X2-90 der 512-Token-Prefill von 409,7 auf 510,0 Tokens/s. Bei 4K vorhandenem Kontext beträgt der Gewinn 4,5 Prozent, bei 128 Ausgabetokens etwa 2,2 Prozent.",
+      "source": "llama.cpp",
+      "url": "https://github.com/ggml-org/llama.cpp/pull/35464",
+      "category": "Entwicklertools",
+      "type": "Update",
+      "tags": [
+        "llama.cpp",
+        "Adreno",
+        "OpenCL"
+      ],
+      "image": null
     }
   ]
 }
