@@ -2092,6 +2092,135 @@
         "OpenCL"
       ],
       "image": null
+    },
+    {
+      "id": "qwen4-splash-m4-3d-earth",
+      "publishedAt": "2026-12-25",
+      "title": "Qwen4 modelliert die Erde auf einem Mac mini M4 mit 24 GB",
+      "summary": "Ein Nutzer erstellte mit Qwen4-35B-A3B IQ3_XXS, Splash, DFlash2 und dem Pi-Agenten über Sculta-MCP ein 3D-Erdmodell. Die Sitzung dauerte 145 Minuten bei durchschnittlich 27,25 Ausgabetokens/s und 13,36 TB kumulierten Prozess-Lesezugriffen. Der Einzeltest nutzt SSD-Streaming und misst keinen SSD-Verschleiß.",
+      "source": "r/MacLocalLLM",
+      "url": "https://www.reddit.com/r/MacLocalLLM/comments/1yteif3/running_qwen435ba3b_locally_on_a_24gb_m4_mac_mini/",
+      "category": "Hardware",
+      "type": "Praxistest",
+      "tags": [
+        "Qwen4",
+        "Mac mini M4",
+        "Splash",
+        "MCP"
+      ],
+      "image": null
+    },
+    {
+      "id": "warpgrid-0-11-1",
+      "publishedAt": "2026-12-25",
+      "title": "WarpGrid 0.11.1 beschleunigt Hy4.1 Flash INT4 auf zwei DGX Spark",
+      "summary": "Mit zwei DGX Spark meldet der Entwickler für Hy4.1 Flash INT4 bei einer Anfrage 31,4 Ausgabetokens/s ohne und 53,1–59,9 mit DFly2.1. Bei acht parallelen Anfragen sind es insgesamt 134,29 Tokens/s. Die Version ergänzt FITQ-2.0-Unterstützung für CUDA, Metal und ROCm; die Messungen stammen vom Anbieter.",
+      "source": "WarpGrid",
+      "url": "https://github.com/cglab-public/warpgrid/releases/tag/v0.11.1",
+      "category": "Entwicklertools",
+      "type": "Update",
+      "tags": [
+        "WarpGrid",
+        "DGX Spark",
+        "Hy4.1 Flash",
+        "DFly2.1"
+      ],
+      "image": null
+    },
+    {
+      "id": "youtube-cTz7CE_gXl8",
+      "publishedAt": "2026-12-25",
+      "title": "Prompt Engineering erklärt Ontologien und Knowledge Graphs",
+      "summary": "Upload-Hinweis auf Basis der offiziellen Videometadaten: Das Kurzvideo erläutert anhand eines Beispiels die Unterschiede zwischen einer Ontologie und einem Knowledge Graph.",
+      "source": "Prompt Engineering",
+      "url": "https://www.youtube.com/watch?v=cTz7CE_gXl8",
+      "category": "Anwendungen",
+      "type": "Video",
+      "tags": [
+        "Ontologie",
+        "Knowledge Graph"
+      ],
+      "image": null
+    },
+    {
+      "id": "youtube-cJOP_CEOoLU",
+      "publishedAt": "2026-12-25",
+      "title": "WorldofAI fasst KI-Meldungen zu GLM-5.4, Hy4.1 Flash und Hermes zusammen",
+      "summary": "Upload-Hinweis auf Basis der offiziellen Videobeschreibung: Der Wochenrückblick diskutiert unter anderem GLM-5.4, Hy4.1 Flash und Hermes 1.1. Daneben angesprochene Gerüchte über künftige Modelle gelten nicht als bestätigte Veröffentlichungen.",
+      "source": "WorldofAI",
+      "url": "https://www.youtube.com/watch?v=cJOP_CEOoLU",
+      "category": "Anwendungen",
+      "type": "Video",
+      "tags": [
+        "GLM-5.4",
+        "Hy4.1",
+        "Hermes"
+      ],
+      "image": null
+    },
+    {
+      "id": "youtube-M5pn7z-vQNw",
+      "publishedAt": "2026-12-25",
+      "title": "Kai ordnet NeuralSplice zur Wiederverwendung des Prompt-Cache ein",
+      "summary": "Upload-Hinweis anhand der öffentlichen Videobeschreibung: NeuralSplice verkürzt die Bearbeitung wiederholter langer Prompts über Cache-Wiederverwendung. Die genannte bis zu 83-fache Beschleunigung betrifft ein spezielles Beispiel, nicht die allgemeine Ausgabegeschwindigkeit.",
+      "source": "Kai Explains",
+      "url": "https://www.youtube.com/watch?v=M5pn7z-vQNw",
+      "category": "Anwendungen",
+      "type": "Video",
+      "tags": [
+        "NeuralSplice",
+        "Prompt Cache"
+      ],
+      "image": null
+    },
+    {
+      "id": "minico-m11-350m",
+      "publishedAt": "2026-12-25",
+      "title": "Minico M1.1: 350M-Parameter-Modell mit zuschaltbarem Reasoning",
+      "summary": "Das auf Liquid LFM2.5-350M basierende Modell bietet einen Schalter für direkte Antworten oder interne Denkschritte sowie GGUF-, MLX- und ONNX-Gewichte. In Entwicklertests stieg die GSM8K-Genauigkeit ohne Reasoning von 37,8 auf 45,0 %, während Reasoning Antworten häufig unvollständig ließ. Nur Englisch wurde getestet; die kleinen Tool-Calling-Tests wurden auch zur Entwicklung verwendet.",
+      "source": "Mincofficial",
+      "url": "https://huggingface.co/Mincofficial/Minico-M1.1",
+      "category": "Modelle",
+      "type": "Release",
+      "tags": [
+        "Minico M1.1",
+        "Liquid AI",
+        "Small Language Models",
+        "Tool Calling"
+      ],
+      "image": null
+    },
+    {
+      "id": "qwen-code-0-32",
+      "publishedAt": "2026-12-26",
+      "title": "Qwen Code 0.32.0 isoliert Agentensitzungen auf SSH-Rechnern",
+      "summary": "Qwen Code unterstützt pro Agentensitzung eigene Git-Worktrees auf konfigurierten Linux- und macOS-SSH-Rechnern. Die neue Version ergänzt gezielte Freigabe-Hooks für nichtinteraktive Läufe und eine explizit aktivierbare Spracheingabe im Web Shell; die vorherige Version 0.31.1 ergänzte Sitzungsexport und MCP-Ereignisse über ACP.",
+      "source": "QwenLM",
+      "url": "https://github.com/QwenLM/qwen-code/releases/tag/v0.32.0",
+      "category": "Entwicklertools",
+      "type": "Update",
+      "tags": [
+        "Qwen Code",
+        "SSH",
+        "Agenten"
+      ],
+      "image": null
+    },
+    {
+      "id": "openclaw-2026-12-21",
+      "publishedAt": "2026-12-26",
+      "title": "OpenClaw 2026.12.21 erkennt teilweise fehlgeschlagene Automatisierungen",
+      "summary": "Die stabile Version meldet bei geeigneten Automatisierungen Teilausfälle und ermöglicht dem ursprünglichen Agenten einen Reparaturversuch, den ein späterer Lauf prüft. Die vorherige Version erhielt anstehende Befehle und Ergebnisse über Neustarts und Wiederholungen nach Rate Limits hinweg.",
+      "source": "OpenClaw",
+      "url": "https://docs.openclaw.ai/releases/2026.12.21",
+      "category": "Entwicklertools",
+      "type": "Update",
+      "tags": [
+        "OpenClaw",
+        "Agenten",
+        "Automatisierung"
+      ],
+      "image": null
     }
   ]
 }
