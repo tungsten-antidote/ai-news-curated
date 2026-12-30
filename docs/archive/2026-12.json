@@ -1,6 +1,6 @@
 {
   "schemaVersion": 1,
-  "updatedAt": "2026-12-29",
+  "updatedAt": "2026-12-30",
   "articles": [
     {
       "id": "youtube-6W3FUlPMqfw",
@@ -1818,6 +1818,148 @@
         "llama.cpp",
         "RTX Spark",
         "Windows"
+      ],
+      "image": null
+    },
+    {
+      "id": "hard30-rtx-pro-6000-20261224",
+      "publishedAt": "2026-12-24",
+      "title": "RTX PRO 6000: vier lokale Modelle an 30 anspruchsvollen Coding-Aufgaben getestet",
+      "summary": "Ein Nutzer ließ lokale Modelle 30 Aider-Aufgaben mit versteckten Tests lösen. Muse Glimmer 1.5 NVFP4 mit Basalt löste 28 bis 29 Aufgaben in im Median 34 Minuten, Qwen3.8 Flash Next mit Basalt 30 in 72 Minuten und Mistral 5 Nano 27 in 58 Minuten. Unterschiedliche Laufzeiten, Quantisierungen und Reasoning-Einstellungen begrenzen die Aussagekraft.",
+      "source": "r/LocalLLM",
+      "url": "https://www.reddit.com/r/LocalLLM/comments/1ysbsp8/mistral_5_nano_vs_qwen4_35b_vs_muse_glimmer_15_vs/",
+      "category": "Hardware",
+      "type": "Vergleich",
+      "tags": [
+        "RTX PRO 6000",
+        "Muse Glimmer 1.5",
+        "Coding"
+      ],
+      "image": null
+    },
+    {
+      "id": "strata-0-2-42-arc-glimmer",
+      "publishedAt": "2026-12-24",
+      "title": "Strata 0.2.42 beschleunigt den quantisierten KV-Cache von Muse Glimmer 1.5 auf Intel Arc",
+      "summary": "Der Entwickler meldet auf Arc Pro B70 mit Muse Glimmer 1.5 UD-Q4_K_XL bei 16K Kontext und Q5_0-KV-Cache 533,5 auf 1.454,4 Prefill- und 24,22 auf 91,87 Ausgabetokens/s. Mit FP16-KV-Cache fallen die Verbesserungen deutlich kleiner aus; es handelt sich um einen Entwicklertest.",
+      "source": "Strata",
+      "url": "https://github.com/Niko1221/Strata/releases/tag/v0.2.42",
+      "category": "Entwicklertools",
+      "type": "Update",
+      "tags": [
+        "Strata",
+        "Intel Arc",
+        "Muse Glimmer 1.5"
+      ],
+      "image": null
+    },
+    {
+      "id": "ling-3-3-flash",
+      "publishedAt": "2026-12-24",
+      "title": "Ling 3.3 Flash veröffentlicht multimodale Gewichte mit 560B Parametern",
+      "summary": "Ling 3.3 Flash unterstützt Text, Bilder und Videos mit 1M Kontext, aktiviert rund 25B von 560B Parametern je Token und steht als FP8-Modell unter MIT-Lizenz bereit. Der Anbieter meldet einen Anstieg im Artificial Analysis Intelligence Index von 30 auf 41; diese Ergebnisse sind nicht unabhängig verifiziert.",
+      "source": "inclusionAI",
+      "url": "https://huggingface.co/inclusionAI/Ling-3.3-flash",
+      "category": "Modelle",
+      "type": "Release",
+      "tags": [
+        "Ling 3.3 Flash",
+        "MoE",
+        "FP8"
+      ],
+      "image": null
+    },
+    {
+      "id": "youtube-TF2RZWkKkVQ",
+      "publishedAt": "2026-12-24",
+      "title": "WorldofAI zeigt frühe GPT-Ada-Demos und einen Vergleich mit Claude Opus 5.6",
+      "summary": "Upload-Hinweis auf Basis der öffentlichen Videobeschreibung: Das Video zeigt GPT-Ada-Demos und Vergleiche mit Claude Opus 5.6. Die gemeldeten Leistungen sind nicht unabhängig geprüft.",
+      "source": "WorldofAI",
+      "url": "https://www.youtube.com/watch?v=TF2RZWkKkVQ",
+      "category": "Anwendungen",
+      "type": "Video",
+      "tags": [
+        "GPT-Ada",
+        "Claude",
+        "YouTube"
+      ],
+      "image": null
+    },
+    {
+      "id": "youtube-DgNnWKhlo6s",
+      "publishedAt": "2026-12-24",
+      "title": "Kai vergleicht Qwen4 35B und Muse Glimmer 1.5 anhand veröffentlichter Tests",
+      "summary": "Upload-Hinweis auf Basis der offiziellen Videometadaten: Kai stellt bereits veröffentlichte Vergleichstests lokaler Modelle gegenüber. Das Video ist kein kontrollierter neuer Benchmark unter identischen Bedingungen.",
+      "source": "Kai Explains",
+      "url": "https://www.youtube.com/watch?v=DgNnWKhlo6s",
+      "category": "Anwendungen",
+      "type": "Video",
+      "tags": [
+        "Qwen4",
+        "Muse Glimmer 1.5"
+      ],
+      "image": null
+    },
+    {
+      "id": "youtube-bXDvDhMlWl4",
+      "publishedAt": "2026-12-24",
+      "title": "Kai diskutiert Leistungsänderungen und Modell-Fallback bei Claude",
+      "summary": "Upload-Hinweis auf Basis der öffentlichen Videobeschreibung: Thema sind wahrgenommene Leistungsänderungen bei Claude, Modell-Fallbacks und eine Sicherheitsstudie. Ein absichtlicher Leistungsabbau ist damit nicht belegt.",
+      "source": "Kai Explains",
+      "url": "https://www.youtube.com/watch?v=bXDvDhMlWl4",
+      "category": "Anwendungen",
+      "type": "Video",
+      "tags": [
+        "Claude",
+        "Agenten"
+      ],
+      "image": null
+    },
+    {
+      "id": "youtube-Au3czL4O4vA",
+      "publishedAt": "2026-12-24",
+      "title": "Sam Witteveen stellt NVIDIA Dory 2 als Looped Transformer vor",
+      "summary": "Upload-Hinweis auf Basis der Videobeschreibung: Das Video behandelt die einstellbare Anzahl interner Schleifen des 4B-Modells und selbstspekulatives Decoding. Die Entwicklerbenchmarks sind keine unabhängigen Messungen.",
+      "source": "Sam Witteveen",
+      "url": "https://www.youtube.com/watch?v=Au3czL4O4vA",
+      "category": "Anwendungen",
+      "type": "Video",
+      "tags": [
+        "NVIDIA",
+        "Dory 2",
+        "Loop Transformer"
+      ],
+      "image": null
+    },
+    {
+      "id": "ollama-0-40-26-release",
+      "publishedAt": "2026-12-25",
+      "title": "Ollama 0.40.26 verbessert Tool-Aufrufe und Prompt-Caching",
+      "summary": "Ollama 0.40.26 verbessert Tool-Aufrufe für Muse Glimmer sowie das MLX-Prompt-Caching und die Zuverlässigkeit der Responses-API. Ein eigener experimenteller Agent wurde im Release Candidate beschrieben; die stabilen Release Notes bestätigen seine Verfügbarkeit nicht ausdrücklich.",
+      "source": "Ollama",
+      "url": "https://github.com/ollama/ollama/releases/tag/v0.40.26",
+      "category": "Entwicklertools",
+      "type": "Update",
+      "tags": [
+        "Ollama",
+        "Muse Glimmer",
+        "MLX"
+      ],
+      "image": null
+    },
+    {
+      "id": "llamacpp-b13708-sycl-kv",
+      "publishedAt": "2026-12-25",
+      "title": "llama.cpp beschleunigt auf Intel Xe2 die Ausgabe bei langem KV-Cache",
+      "summary": "Optionale SYCL-Kernels für F16- und Q8_0-KV-Caches steigern in einem Entwicklertest mit Arc Pro B70 und Qwen3.8-27B bei 131K Kontext die Ausgabegeschwindigkeit von 18,24 auf 20,08 beziehungsweise 14,63 auf 15,96 Tokens/s. Prefill bleibt unverändert; die Kernels sind standardmäßig deaktiviert.",
+      "source": "llama.cpp",
+      "url": "https://github.com/ggml-org/llama.cpp/pull/32486",
+      "category": "Entwicklertools",
+      "type": "Update",
+      "tags": [
+        "llama.cpp",
+        "Intel Arc",
+        "KV Cache"
       ],
       "image": null
     }
