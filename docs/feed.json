@@ -3,146 +3,6 @@
   "updatedAt": "2026-12-31",
   "articles": [
     {
-      "id": "youtube-HFcR6gN6pnw",
-      "publishedAt": "2026-12-26",
-      "title": "WorldofAI zeigt einen Anime-Workflow mit Kling 4.5 und Higgsfield",
-      "summary": "Upload-Hinweis anhand der offiziellen Videobeschreibung: Das Video behandelt die Erstellung eines zweiminütigen Anime-Films einschließlich Charakterentwürfen, GPT-6.3 Astra, 480p-Entwürfen und 1080p-Ausgaben. Der Beitrag ist von Higgsfield gesponsert.",
-      "source": "WorldofAI",
-      "url": "https://www.youtube.com/watch?v=HFcR6gN6pnw",
-      "category": "Anwendungen",
-      "type": "Video",
-      "tags": [
-        "Kling 4.5",
-        "Higgsfield",
-        "GPT-6.3 Astra",
-        "Video"
-      ],
-      "image": null
-    },
-    {
-      "id": "hermes-canary-machine-hardware-20261226",
-      "publishedAt": "2026-12-26",
-      "title": "Hermes Agent 1.1.1 Canary übergibt Hardwaredaten und Einsatzzweck von Rechnern an das Modell",
-      "summary": "Hermes erfasst für konfigurierte SSH-Rechner unter anderem CPU, RAM, GPU und Grafikspeicher; Anwender können deren Zweck beschreiben. Der Agent erhält diese Angaben ebenso wie Daten zum verbundenen Anwendergerät als Kontext, um geeignete Ausführungsorte besser auszuwählen. Die Funktion ist in einem experimentellen Canary-Build enthalten; ein besseres Routing ist noch nicht durch Vergleichsmessungen belegt.",
-      "source": "Nous Research",
-      "url": "https://github.com/NousResearch/hermes-agent/releases/tag/canary.20261226T205946Z-v1.1.1",
-      "category": "Entwicklertools",
-      "type": "Update",
-      "tags": [
-        "Hermes Agent",
-        "SSH",
-        "Hardware",
-        "Agenten"
-      ],
-      "image": null
-    },
-    {
-      "id": "warpgrid-0-12-1",
-      "publishedAt": "2026-12-26",
-      "title": "WarpGrid 0.12.1 beschleunigt lange Hy4.1-Flash-Eingaben und parallele Anfragen",
-      "summary": "Auf einem DGX Spark mit 128 GB meldet der Entwickler für Hy4.1 Flash FITQ2 bei 16K Eingabetokens 901 auf 1.447 Tokens/s Prefill; die mittlere Ausgaberate einer einzelnen Anfrage bleibt bei rund 32 Tokens/s. Vier parallele Code-Anfragen erreichen zusammen 127,36 Tokens/s mit DFly2.1. Auf Strix Halo wurden bei 233K kalten Eingabetokens rund 320 Sekunden bis zum ersten Token gemessen; das sind Anbieterwerte unter konkreten Testbedingungen.",
-      "source": "WarpGrid",
-      "url": "https://github.com/cglab-public/warpgrid/releases/tag/v0.12.1",
-      "category": "Hardware",
-      "type": "Update",
-      "tags": [
-        "WarpGrid",
-        "Hy4.1 Flash",
-        "DGX Spark",
-        "Strix Halo",
-        "DFly2.1"
-      ],
-      "image": null
-    },
-    {
-      "id": "magnitude-0-3-55",
-      "publishedAt": "2026-12-26",
-      "title": "Magnitude 0.3.55 verbessert Mehr-GPU-Speicherplanung und lange Prefills",
-      "summary": "Der lokale Inferenz- und Agenten-Stack berücksichtigt den KV-Cache des Draft-Modells besser bei der Verteilung über unterschiedlich große GPUs. Regelmäßige SSE-Keepalives halten Streaming-Verbindungen während langer Eingaben offen; komplexe Tool-Schemata etwa für Muse Glimmer 1.5 werden besser verarbeitet. Das Update behebt außerdem Vulkan-Speicherspitzen beim Shaderbau und stellt die Verarbeitung von Dokumentanhängen wieder her.",
-      "source": "Magnitude",
-      "url": "https://github.com/magnitudedev/magnitude/releases/tag/@magnitudedev%2Fcli@0.3.55",
-      "category": "Entwicklertools",
-      "type": "Update",
-      "tags": [
-        "Magnitude",
-        "Multi-GPU",
-        "Vulkan",
-        "Muse Glimmer",
-        "Tool Calling"
-      ],
-      "image": null
-    },
-    {
-      "id": "qwen-code-nightly-20261226-attention",
-      "publishedAt": "2026-12-26",
-      "title": "Qwen Code 0.32 Nightly markiert wartende Agentensitzungen im Web Shell",
-      "summary": "Die Vorschau zeigt ausstehende Bestätigungen und Rückfragen getrennt in der Sitzungsübersicht an, auch bei nicht ausgewählten Managed Sessions. Bestimmte gehostete Sitzungen mit MCP-Servern oder Hooks können strukturierte Fragen stellen und nach einem Neustart des Harness fortsetzen. Die Änderungen sind in einem Nightly-Build enthalten; die UI-Tests erfolgten unter Linux mit simulierten APIs.",
-      "source": "Qwen Code",
-      "url": "https://github.com/QwenLM/qwen-code/releases/tag/v0.32.0-nightly.20261226.5f94f7f4",
-      "category": "Entwicklertools",
-      "type": "Update",
-      "tags": [
-        "Qwen Code",
-        "Agenten",
-        "MCP",
-        "Web Shell"
-      ],
-      "image": null
-    },
-    {
-      "id": "onw-3-21-intel-npu",
-      "publishedAt": "2026-12-26",
-      "title": "onw 3.21 bringt llm-jp 4.2 8B auf Intel-NPUs und verbessert 4-Bit-Gewichte",
-      "summary": "Der OpenVINO-basierte Runtime-Anbieter meldet für llm-jp-4.2-8B-thinking mit EAGLE-3 und NF4 auf Lunar Lake und Panther Lake 17–28 Ausgabetokens/s je nach Aufgabe. Version 3.21.1 quantisiert weitere Modelle mit GPTQ neu; Qwen3.5-9B NF4 erreicht in einem 400-Positionen-Test 92,0 % Übereinstimmung der jeweils wahrscheinlichsten Tokens mit BF16 statt 86,3 %. Die Werte stammen vom Entwickler und messen keine allgemeine Aufgabenqualität.",
-      "source": "ryugyosoft / onw",
-      "url": "https://huggingface.co/ryugyosoft/onw/blob/main/CHANGELOG_en.md",
-      "category": "Hardware",
-      "type": "Update",
-      "tags": [
-        "OpenVINO",
-        "Intel NPU",
-        "onw",
-        "GPTQ",
-        "llm-jp 4.2"
-      ],
-      "image": null
-    },
-    {
-      "id": "llamacpp-b13724-intel-f16-kv",
-      "publishedAt": "2026-12-26",
-      "title": "llama.cpp b13724 beschleunigt die Ausgabe mit langem F16-KV-Cache auf Intel Xe2",
-      "summary": "Der neue SYCL-DPAS-Kernel nutzt geladene KV-Daten für mehr Attention-Heads gemeinsam. Ein Entwicklertest auf Intel Arc Pro B60 bei 131.072 Kontexttokens meldet für Muse Glimmer 1.5 30B UD-Q5_K_M einen Anstieg von 15,90 auf 19,19 Ausgabetokens/s. Bei 0 und 8.192 Kontexttokens änderte sich die Geschwindigkeit nicht messbar; andere Xe2-GPUs wurden nicht getestet.",
-      "source": "llama.cpp",
-      "url": "https://github.com/ggml-org/llama.cpp/pull/35447",
-      "category": "Hardware",
-      "type": "Update",
-      "tags": [
-        "llama.cpp",
-        "SYCL",
-        "Intel Arc Pro B60",
-        "Muse Glimmer 1.5",
-        "KV Cache"
-      ],
-      "image": null
-    },
-    {
-      "id": "alloy-161m-preview",
-      "publishedAt": "2026-12-26",
-      "title": "Alloy-161M kombiniert rekurrenten Speicher, Faltungen und Attention",
-      "summary": "Lantern Field veröffentlicht Basis- und Chat-Gewichte eines von Grund auf trainierten Sprachmodells mit 160,7 Millionen Parametern, 8.192 Kontexttokens und Apache-2.0-Lizenz. Der Entwickler meldet 11,85 Milliarden Trainingstargets und direkte Trainingskosten unter 100 US-Dollar, ohne vorherige Experimente, Datenaufbereitung und Hardware. Das Basismodell erzielt im Entwicklertest 39,29 % bei HellaSwag und 66,00 % bei PIQA; unabhängige Tests fehlen.",
-      "source": "Lantern Field",
-      "url": "https://huggingface.co/Lantern-Field/Alloy-161M-Base-Preview",
-      "category": "Modelle",
-      "type": "Release",
-      "tags": [
-        "Alloy",
-        "Hybridarchitektur",
-        "Open Weights",
-        "Recurrent Memory"
-      ],
-      "image": null
-    },
-    {
       "id": "lift-1b-weights-20261226",
       "publishedAt": "2026-12-26",
       "title": "LIFT-1B: Gewichte eines Transformers mit Rückkopplung der Tokenverteilung verfügbar",
@@ -1699,6 +1559,74 @@
       "image": null
     },
     {
+      "id": "stem-fission-meta",
+      "publishedAt": "2026-12-30",
+      "title": "Meta Stem Fission trennt Musik lokal in vier Einzelspuren",
+      "summary": "Meta stellt Code und Gewichte von Stem Fission unter MIT-Lizenz bereit; das Modell nutzt vortrainierte PupuM2D-Audio-Embeddings zur Trennung von Gesang, Bass, Schlagzeug und übrigen Instrumenten. Laut offizieller Modellkarte benötigt die 444-Millionen-Parameter-Version 4 GB VRAM und die 1,034-Milliarden-Parameter-Version 7 GB bei BF16. Der Bericht vom 30. Dezember verweist auf Herstellerbenchmarks, nicht auf einen unabhängigen Praxistest.",
+      "source": "Forschung und Wissen",
+      "url": "https://www.forschung-und-wissen.de/nachrichten/technik/metas-open-source-ki-zerlegt-jeden-song-sauber-in-einzelspuren-133718556",
+      "category": "Modelle",
+      "type": "Modellrelease",
+      "tags": [
+        "Stem Fission",
+        "Meta",
+        "Audio",
+        "Source Separation"
+      ],
+      "image": null
+    },
+    {
+      "id": "qwen-audio-4",
+      "publishedAt": "2026-12-30",
+      "title": "Alibaba veröffentlicht Qwen-Audio-4 Live, ASR und TTS als Cloud-Dienste",
+      "summary": "Qwen-Audio-4-Live ermöglicht gleichzeitiges Hören und Sprechen und trennt Sprachinteraktion von der Ausführung von Agentenaufgaben. ASR ergänzt Zeitstempel, Sprecherzuordnung und fachbezogene Hotwords; TTS erlaubt getrennte Steuerung von Stimmklang und Sprechstil sowie eine Zieldauer. Die Modelle sind im Model Studio verfügbar, lokale Gewichte sind nicht angekündigt.",
+      "source": "Alibaba Cloud",
+      "url": "https://www.alibabacloud.com/help/en/model-studio/newly-released-models",
+      "category": "Modelle",
+      "type": "Modellrelease",
+      "tags": [
+        "Qwen-Audio-4",
+        "ASR",
+        "TTS",
+        "Full-Duplex"
+      ],
+      "image": null
+    },
+    {
+      "id": "qwen-image-3-5",
+      "publishedAt": "2026-12-30",
+      "title": "Qwen-Image-3.5 bearbeitet Bilder über mehrere Schritte und erzeugt transparente PNGs",
+      "summary": "Qwen-Image-3.5 akzeptiert bis zu zehn Referenzbilder pro Anfrage, u. a. für Personen, Produkte und Stil, sowie Masken und Bereichsauswahl. Das Modell liefert RGBA-Ausgaben mit Alphakanal und soll laut Alibaba Bilddetails über mehr als 100 Bearbeitungen bewahren; die API ist unter anderem in Frankfurt verfügbar. Öffentliche Gewichte oder unabhängige Messungen dieser Konsistenz sind nicht belegt.",
+      "source": "Alibaba Cloud",
+      "url": "https://www.alibabacloud.com/help/en/model-studio/qwen-image-3-5",
+      "category": "Modelle",
+      "type": "Modellrelease",
+      "tags": [
+        "Qwen-Image-3.5",
+        "Bildbearbeitung",
+        "RGBA"
+      ],
+      "image": null
+    },
+    {
+      "id": "qwen4-rx9070-six-runtimes-20261230",
+      "publishedAt": "2026-12-30",
+      "title": "Sechs Qwen4-Runtimes auf Radeon RX 9070 mit 16 GB im Vergleich",
+      "summary": "Ein Anwender testete Qwen4-35B-A3B unter Windows 11 mit 32 GB RAM und 262K konfiguriertem Kontext: Brilliance erreicht in 54 Aufgaben 50 Treffer in 315 Sekunden, Strata 48 in 1.163 Sekunden. Bei 205K Eingabetokens meldet er 8.384 gegenüber 1.011 Prefill-Tokens/s; Pyroclast erzielt 4.903. Der Vergleich nutzt auch unterschiedliche Quantisierungen, KV-Formate und DFlash2 bzw. MTP, daher ist er keine isolierte Runtime-Messung.",
+      "source": "r/LocalLLM",
+      "url": "https://www.reddit.com/r/LocalLLM/comments/1yxio8p/tested_6_qwen435ba3b_engines_at_262k_on_windows/",
+      "category": "Hardware",
+      "type": "Vergleich",
+      "tags": [
+        "Qwen4-35B-A3B",
+        "Radeon RX 9070",
+        "Brilliance",
+        "Strata",
+        "Pyroclast"
+      ],
+      "image": null
+    },
+    {
       "id": "qwen-code-0-35-1",
       "publishedAt": "2026-12-31",
       "title": "Qwen Code 0.35.1 zeigt laufende Agentenaufgaben und delegiert zwischen Arbeitsbereichen",
@@ -1729,6 +1657,73 @@
         "Intel",
         "Vision",
         "VRAM"
+      ],
+      "image": null
+    },
+    {
+      "id": "llamacpp-b13850-51-vulkan",
+      "publishedAt": "2026-12-31",
+      "title": "llama.cpp b13850 und b13851 beschleunigen Qwen4 und gpt-oss auf Intel Arc Pro B70",
+      "summary": "Durch geänderte Top-K-Auswahl meldet ein Entwickler mit Qwen4-35B-A3B Q4_K_M bei 32K Kontext 68,6 auf 76,5 Ausgabetokens/s und 1.709 auf 2.041 Prefill-Tokens/s. Die nächste Version optimiert den Vulkan-Matrix-Vektor-Pfad: gpt-oss-20b MXFP4 steigt von 101,1 auf 140,1 Tokens/s, während Qwen3.8-27B unverändert bleibt. Beide Tests verwenden Linux und einen Mesa-Entwicklungsbuild auf der B70.",
+      "source": "llama.cpp",
+      "url": "https://github.com/ggml-org/llama.cpp/pull/36316",
+      "category": "Entwicklertools",
+      "type": "Update",
+      "tags": [
+        "llama.cpp",
+        "Vulkan",
+        "Intel Arc Pro B70",
+        "Qwen4",
+        "gpt-oss"
+      ],
+      "image": null
+    },
+    {
+      "id": "hermes-canary-20261231",
+      "publishedAt": "2026-12-31",
+      "title": "Hermes Agent Canary erweitert Kurzchat-Gedächtnis und behebt blockierende Git-Abfragen",
+      "summary": "Die Vorabversion kann aus kurzen Chats Fakten im Gedächtnis speichern, sofern die Memory-Einstellungen es erlauben, und ergänzt die Suche in Textdateien der Desktop-Bibliothek. Hintergrundbefehle brechen bei interaktiven Git-Editor- oder Anmeldedialogen ab, statt hängen zu bleiben; die Release-Angaben melden bestandene Installations- und Chat-Smoke-Tests für macOS ARM und Windows x64/ARM.",
+      "source": "Nous Research",
+      "url": "https://github.com/NousResearch/hermes-agent/releases/tag/canary.20261231T064742Z-v1.1.2",
+      "category": "Entwicklertools",
+      "type": "Vorschau",
+      "tags": [
+        "Hermes Agent",
+        "Memory",
+        "Hintergrundaufgaben"
+      ],
+      "image": null
+    },
+    {
+      "id": "openclaw-2026-12-24",
+      "publishedAt": "2026-12-31",
+      "title": "OpenClaw 2026.12.24 verbessert Rückkehr nach fehlgeschlagenen Updates und geplante Aufgaben",
+      "summary": "Die stabile Version erhält Chats bei einem Upgrade-Rollback und kann frühere Versionen von Wissensseiten wiederherstellen. Geplante Jobs melden abgelehnte Befehle nach einem Modell-Fallback nicht mehr fälschlich als Erfolg, können Sandbox-Dateien zustellen und leiten offene Erinnerungen nach Fehlversuchen erneut ein. Neue Remote-Zugriffe nutzen OpenClaw ID v2, auch hinter Tailscale oder Cloudflare Access.",
+      "source": "OpenClaw",
+      "url": "https://github.com/openclaw/openclaw/releases/tag/v2026.12.24",
+      "category": "Entwicklertools",
+      "type": "Update",
+      "tags": [
+        "OpenClaw",
+        "Automatisierung",
+        "Remote Access"
+      ],
+      "image": null
+    },
+    {
+      "id": "youtube-0m3FgX72bB4",
+      "publishedAt": "2026-12-31",
+      "title": "World of AI: Berichte zu GLM 5.5, Grok 5, Gemini 4 Neon 2 und Qwen Audio 4",
+      "summary": "Die Videobeschreibung kündigt eine Nachrichtenübersicht zu möglichen neuen GLM- und Gemini-Modellen, Grok-Beta, Qwen-Image-3.5, Qwen-Audio-4 und MiniCPM-o 5.5 an. Angebliche Leaks sind nicht als bestätigte Modellveröffentlichungen behandelt; das Video enthält Sponsoring. Upload-Hinweis anhand offizieller Metadaten, kein ausgewertetes Transkript.",
+      "source": "World of AI",
+      "url": "https://www.youtube.com/watch?v=0m3FgX72bB4",
+      "category": "Modelle",
+      "type": "Video",
+      "tags": [
+        "GLM",
+        "Grok",
+        "Gemini",
+        "Qwen"
       ],
       "image": null
     }
