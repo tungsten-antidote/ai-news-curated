@@ -2497,6 +2497,109 @@
         "Recurrent Memory"
       ],
       "image": null
+    },
+    {
+      "id": "lift-1b-weights-20261226",
+      "publishedAt": "2026-12-26",
+      "title": "LIFT-1B: Gewichte eines Transformers mit Rückkopplung der Tokenverteilung verfügbar",
+      "summary": "LIFT führt bei der Generierung die vorherige Vorhersage als gewichteten Embedding-Vektor zurück ins Modell. Der neue Apache-2.0-Checkpoint enthält 1,53 Milliarden Parameter insgesamt und erreicht nach Angaben der Autoren auf C4 eine Perplexität von 18,81 gegenüber 19,79 beim Transformer mit gleicher Trainingsdatenmenge. In der Standard-Betriebsart verarbeitet LIFT auch den Prompt sequenziell Token für Token; ein Laufzeitvorteil ist damit nicht belegt.",
+      "source": "LIFT / Hugging Face",
+      "url": "https://huggingface.co/dorti/LIFT-1B",
+      "category": "Forschung",
+      "type": "Modellrelease",
+      "tags": [
+        "LIFT",
+        "Transformer",
+        "Latent Feedback",
+        "Open Weights"
+      ],
+      "image": null
+    },
+    {
+      "id": "youtube-pzwHeMLMWno",
+      "publishedAt": "2026-12-26",
+      "title": "Alex Ziskind zeigt Zugriff auf ein lokales Modell per iPhone mit Bionic",
+      "summary": "Upload-Hinweis: Laut Videobeschreibung richtet Alex Ziskind Bionic von LM Studio ein, um ein Modell auf eigener Hardware auszuführen und vom iPhone darauf zuzugreifen. Das 92-Sekunden-Video ist öffentlich; eine weitergehende Inhaltsprüfung liegt nicht vor.",
+      "source": "Alex Ziskind",
+      "url": "https://www.youtube.com/watch?v=pzwHeMLMWno",
+      "category": "Anwendungen",
+      "type": "Video",
+      "tags": [
+        "Bionic",
+        "LM Studio",
+        "iPhone",
+        "Lokale Inferenz"
+      ],
+      "image": null
+    },
+    {
+      "id": "youtube-pOXjgLcSyN4",
+      "publishedAt": "2026-12-26",
+      "title": "Kai vergleicht NVIDIA Dory 2.0 mit größeren lokalen Sprachmodellen",
+      "summary": "Upload-Hinweis: Laut Titel und Beschreibung behandelt das Video das rekurrente 4B-Modell Dory 2.0, verschiedene Loop-Einstellungen und Vergleiche mit Qwen4. Der Videoinhalt wurde nicht weiter geprüft; ein allgemeiner Ersatz für 35B-Modelle ist aus diesen Angaben nicht ableitbar.",
+      "source": "Kai",
+      "url": "https://www.youtube.com/watch?v=pOXjgLcSyN4",
+      "category": "Modelle",
+      "type": "Video",
+      "tags": [
+        "NVIDIA Dory 2.0",
+        "Looped Transformer",
+        "Qwen4"
+      ],
+      "image": null
+    },
+    {
+      "id": "llamacpp-b13725-moe-cache-fit",
+      "publishedAt": "2026-12-27",
+      "title": "llama.cpp b13725 korrigiert die automatische MoE-Cache-Anpassung für mehrere GPUs",
+      "summary": "Die Option --moe-cache-fit versucht bei knappen oder ungleich großen GPUs zusätzliche kleinere Cache-Konfigurationen, bevor sie aufgibt. Der Entwickler zeigt mit Gemma 4 26B-A4B UD-IQ4_NL und künstlich begrenztem VRAM, dass die Anpassung nun einen Cache findet, statt den bisherigen Pfad ohne Cache zu wählen. Eine allgemeine Beschleunigung durch diese Fehlerkorrektur ist noch nicht belegt.",
+      "source": "llama.cpp",
+      "url": "https://github.com/ggml-org/llama.cpp/pull/35961",
+      "category": "Entwicklertools",
+      "type": "Update",
+      "tags": [
+        "llama.cpp",
+        "Mixture of Experts",
+        "Multi-GPU",
+        "Vulkan",
+        "Gemma 4"
+      ],
+      "image": null
+    },
+    {
+      "id": "llamacpp-b13729-vulkan-iq2",
+      "publishedAt": "2026-12-27",
+      "title": "llama.cpp b13729 beschleunigt IQ2-Ausgabe auf RTX 3090 mit Vulkan",
+      "summary": "Neue Integer-Dot-Product-Shader beschleunigen die Matrix-Vektor-Berechnung für mehrere IQ2-, IQ3- und IQ4-Quantisierungen. Im Entwicklertest mit Qwen3.8-27B UD-IQ2_S auf einer RTX 3090 steigt die Ausgaberate von 38,54 auf 47,98 Tokens/s (+24,5 %); die Promptverarbeitung bleibt nahezu unverändert. Für AMD wurde der bisherige Pfad bei einzelnen IQ2/IQ3-Tokens nach einer Regression beibehalten.",
+      "source": "llama.cpp",
+      "url": "https://github.com/ggml-org/llama.cpp/pull/34121",
+      "category": "Hardware",
+      "type": "Update",
+      "tags": [
+        "llama.cpp",
+        "Vulkan",
+        "RTX 3090",
+        "Qwen3.8-27B",
+        "Quantisierung"
+      ],
+      "image": null
+    },
+    {
+      "id": "hermes-canary-inbox-web-20261227",
+      "publishedAt": "2026-12-27",
+      "title": "Hermes Agent 1.1.1 Canary reduziert Datenbankabfragen und Web-Oberflächenlatenz",
+      "summary": "Die neue Canary-Version bündelt die Abfragen für die Aufgaben-Inbox und vereinfacht die JSON-Erzeugung für Gesprächslisten. Im Entwicklertest sinkt die Zahl der SQL-Abfragen bei 103 Inbox-Einträgen von 207 auf 2; die Antwortzeit fällt im unbelasteten Test von 23,02 auf 7,66 ms. Ein weiterer synthetischer Test mit 3.000 Chats meldet für die Sidebar 61,73 gegenüber 23,81 ms; das sind Servermessungen, keine gemessenen Ladezeiten am Endgerät.",
+      "source": "Nous Research",
+      "url": "https://github.com/NousResearch/hermes-agent/releases/tag/canary.20261227T064431Z-v1.1.1",
+      "category": "Entwicklertools",
+      "type": "Update",
+      "tags": [
+        "Hermes Agent",
+        "Canary",
+        "SQLite",
+        "Web UI"
+      ],
+      "image": null
     }
   ]
 }

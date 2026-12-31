@@ -3,109 +3,6 @@
   "updatedAt": "2026-12-31",
   "articles": [
     {
-      "id": "lift-1b-weights-20261226",
-      "publishedAt": "2026-12-26",
-      "title": "LIFT-1B: Gewichte eines Transformers mit Rückkopplung der Tokenverteilung verfügbar",
-      "summary": "LIFT führt bei der Generierung die vorherige Vorhersage als gewichteten Embedding-Vektor zurück ins Modell. Der neue Apache-2.0-Checkpoint enthält 1,53 Milliarden Parameter insgesamt und erreicht nach Angaben der Autoren auf C4 eine Perplexität von 18,81 gegenüber 19,79 beim Transformer mit gleicher Trainingsdatenmenge. In der Standard-Betriebsart verarbeitet LIFT auch den Prompt sequenziell Token für Token; ein Laufzeitvorteil ist damit nicht belegt.",
-      "source": "LIFT / Hugging Face",
-      "url": "https://huggingface.co/dorti/LIFT-1B",
-      "category": "Forschung",
-      "type": "Modellrelease",
-      "tags": [
-        "LIFT",
-        "Transformer",
-        "Latent Feedback",
-        "Open Weights"
-      ],
-      "image": null
-    },
-    {
-      "id": "youtube-pzwHeMLMWno",
-      "publishedAt": "2026-12-26",
-      "title": "Alex Ziskind zeigt Zugriff auf ein lokales Modell per iPhone mit Bionic",
-      "summary": "Upload-Hinweis: Laut Videobeschreibung richtet Alex Ziskind Bionic von LM Studio ein, um ein Modell auf eigener Hardware auszuführen und vom iPhone darauf zuzugreifen. Das 92-Sekunden-Video ist öffentlich; eine weitergehende Inhaltsprüfung liegt nicht vor.",
-      "source": "Alex Ziskind",
-      "url": "https://www.youtube.com/watch?v=pzwHeMLMWno",
-      "category": "Anwendungen",
-      "type": "Video",
-      "tags": [
-        "Bionic",
-        "LM Studio",
-        "iPhone",
-        "Lokale Inferenz"
-      ],
-      "image": null
-    },
-    {
-      "id": "youtube-pOXjgLcSyN4",
-      "publishedAt": "2026-12-26",
-      "title": "Kai vergleicht NVIDIA Dory 2.0 mit größeren lokalen Sprachmodellen",
-      "summary": "Upload-Hinweis: Laut Titel und Beschreibung behandelt das Video das rekurrente 4B-Modell Dory 2.0, verschiedene Loop-Einstellungen und Vergleiche mit Qwen4. Der Videoinhalt wurde nicht weiter geprüft; ein allgemeiner Ersatz für 35B-Modelle ist aus diesen Angaben nicht ableitbar.",
-      "source": "Kai",
-      "url": "https://www.youtube.com/watch?v=pOXjgLcSyN4",
-      "category": "Modelle",
-      "type": "Video",
-      "tags": [
-        "NVIDIA Dory 2.0",
-        "Looped Transformer",
-        "Qwen4"
-      ],
-      "image": null
-    },
-    {
-      "id": "llamacpp-b13725-moe-cache-fit",
-      "publishedAt": "2026-12-27",
-      "title": "llama.cpp b13725 korrigiert die automatische MoE-Cache-Anpassung für mehrere GPUs",
-      "summary": "Die Option --moe-cache-fit versucht bei knappen oder ungleich großen GPUs zusätzliche kleinere Cache-Konfigurationen, bevor sie aufgibt. Der Entwickler zeigt mit Gemma 4 26B-A4B UD-IQ4_NL und künstlich begrenztem VRAM, dass die Anpassung nun einen Cache findet, statt den bisherigen Pfad ohne Cache zu wählen. Eine allgemeine Beschleunigung durch diese Fehlerkorrektur ist noch nicht belegt.",
-      "source": "llama.cpp",
-      "url": "https://github.com/ggml-org/llama.cpp/pull/35961",
-      "category": "Entwicklertools",
-      "type": "Update",
-      "tags": [
-        "llama.cpp",
-        "Mixture of Experts",
-        "Multi-GPU",
-        "Vulkan",
-        "Gemma 4"
-      ],
-      "image": null
-    },
-    {
-      "id": "llamacpp-b13729-vulkan-iq2",
-      "publishedAt": "2026-12-27",
-      "title": "llama.cpp b13729 beschleunigt IQ2-Ausgabe auf RTX 3090 mit Vulkan",
-      "summary": "Neue Integer-Dot-Product-Shader beschleunigen die Matrix-Vektor-Berechnung für mehrere IQ2-, IQ3- und IQ4-Quantisierungen. Im Entwicklertest mit Qwen3.8-27B UD-IQ2_S auf einer RTX 3090 steigt die Ausgaberate von 38,54 auf 47,98 Tokens/s (+24,5 %); die Promptverarbeitung bleibt nahezu unverändert. Für AMD wurde der bisherige Pfad bei einzelnen IQ2/IQ3-Tokens nach einer Regression beibehalten.",
-      "source": "llama.cpp",
-      "url": "https://github.com/ggml-org/llama.cpp/pull/34121",
-      "category": "Hardware",
-      "type": "Update",
-      "tags": [
-        "llama.cpp",
-        "Vulkan",
-        "RTX 3090",
-        "Qwen3.8-27B",
-        "Quantisierung"
-      ],
-      "image": null
-    },
-    {
-      "id": "hermes-canary-inbox-web-20261227",
-      "publishedAt": "2026-12-27",
-      "title": "Hermes Agent 1.1.1 Canary reduziert Datenbankabfragen und Web-Oberflächenlatenz",
-      "summary": "Die neue Canary-Version bündelt die Abfragen für die Aufgaben-Inbox und vereinfacht die JSON-Erzeugung für Gesprächslisten. Im Entwicklertest sinkt die Zahl der SQL-Abfragen bei 103 Inbox-Einträgen von 207 auf 2; die Antwortzeit fällt im unbelasteten Test von 23,02 auf 7,66 ms. Ein weiterer synthetischer Test mit 3.000 Chats meldet für die Sidebar 61,73 gegenüber 23,81 ms; das sind Servermessungen, keine gemessenen Ladezeiten am Endgerät.",
-      "source": "Nous Research",
-      "url": "https://github.com/NousResearch/hermes-agent/releases/tag/canary.20261227T064431Z-v1.1.1",
-      "category": "Entwicklertools",
-      "type": "Update",
-      "tags": [
-        "Hermes Agent",
-        "Canary",
-        "SQLite",
-        "Web UI"
-      ],
-      "image": null
-    },
-    {
       "id": "stoker-public-alpha-20261227",
       "publishedAt": "2026-12-27",
       "title": "Stoker: lokale GGUF-Inferenz mit dynamischem Experten-Cache auf Radeon RX 7800 XT",
@@ -1627,6 +1524,23 @@
       "image": null
     },
     {
+      "id": "opencode-native-preview-11",
+      "publishedAt": "2026-12-30",
+      "title": "OpenCode Native Preview 11 zeigt Textantworten während laufender Tool-Aufrufe",
+      "summary": "Der Rust-Terminalclient zeigt bereits abgeschlossene Antwortteile an, während Tools desselben Schritts weiterlaufen. Nachrichten lassen sich zurücknehmen, ohne Dateiänderungen rückgängig zu machen; der Client verwendet den mitgelieferten OpenCode-Server 2.7.0. Die Vorschau ist für Windows, Linux und macOS einschließlich Intel-Macs verfügbar, aber nicht auf allen Plattformen interaktiv getestet.",
+      "source": "OpenCode",
+      "url": "https://github.com/anomalyco/opencode/releases/tag/cli-rs-v0.1.0-preview.11",
+      "category": "Entwicklertools",
+      "type": "Vorschau",
+      "tags": [
+        "OpenCode",
+        "Rust",
+        "Coding-Agenten",
+        "TUI"
+      ],
+      "image": null
+    },
+    {
       "id": "qwen-code-0-35-1",
       "publishedAt": "2026-12-31",
       "title": "Qwen Code 0.35.1 zeigt laufende Agentenaufgaben und delegiert zwischen Arbeitsbereichen",
@@ -1724,6 +1638,91 @@
         "Grok",
         "Gemini",
         "Qwen"
+      ],
+      "image": null
+    },
+    {
+      "id": "strata-0-2-48",
+      "publishedAt": "2026-12-31",
+      "title": "Strata 0.2.48 verteilt Qwen4 und NemoChonk Nano automatisch auf zwei NVIDIA-GPUs",
+      "summary": "Strata aktiviert Tensor-Parallelismus für Qwen4-35B-A3B und NemoChonk-Nano-95B bei zwei baugleichen NVIDIA-Karten unter Windows und Linux. Das Projekt misst für NemoChonk auf zwei RTX 3090 einen Anstieg der Prompt-Verarbeitung von 931 auf 1.883 Tokens/s und mit spekulativer Dekodierung bis 195,9 Ausgabetokens/s. Zusätzlich unterstützt es bis zu vier parallele Textanfragen für NemoChonk; die Leistungswerte stammen aus Entwicklertests.",
+      "source": "Strata",
+      "url": "https://github.com/Niko1221/Strata/releases/tag/v0.2.48",
+      "category": "Entwicklertools",
+      "type": "Release",
+      "tags": [
+        "Strata",
+        "Qwen4",
+        "NemoChonk",
+        "Multi-GPU"
+      ],
+      "image": null
+    },
+    {
+      "id": "unsloth-0-1-945-beta",
+      "publishedAt": "2026-12-31",
+      "title": "Unsloth Studio 0.1.945 Beta erweitert den Qwen4-Kontext auf 12-GB-NVIDIA-GPUs",
+      "summary": "Unsloth meldet bis zu 131.000 Kontexttokens für Qwen4 mit 12 GB VRAM und mindestens 48 GB RAM statt bisher 32.000 Tokens. Auf Linux mit 12 GB VRAM und 32 GB RAM soll die Prompt-Verarbeitung um den Faktor 1,23 bis 1,45 steigen; die vollständigen Testparameter fehlen in den Release Notes. Die Beta erhält zudem Eingaben und Einstellungen beim Modellwechsel in Creative Studio und zeigt die API-Nutzung an.",
+      "source": "Unsloth",
+      "url": "https://github.com/unslothai/unsloth/releases/tag/v0.1.945-beta",
+      "category": "Entwicklertools",
+      "type": "Release",
+      "tags": [
+        "Unsloth",
+        "Qwen4",
+        "VRAM",
+        "Creative Studio"
+      ],
+      "image": null
+    },
+    {
+      "id": "openclaw-2026-12-25",
+      "publishedAt": "2026-12-31",
+      "title": "OpenClaw 2026.12.25 ermöglicht erneute Job-Versuche nach dem Rechner-Ruhemodus",
+      "summary": "OpenClaw kann geplante Jobs nach dem Aufwachen des Rechners erneut versuchen und vermeidet die doppelte Ausführung von Webhooks nach einem Neustart. Abgeschlossene Antworten bleiben bei einem Gateway-Neustart erhalten; Codex sendet bereits gespeicherte Nachrichten nach einer Unterbrechung nicht erneut. Geplante Aufgaben und ihre Subagenten beachten die aktuellen Tool- und App-Berechtigungen des Eigentümers.",
+      "source": "OpenClaw",
+      "url": "https://github.com/openclaw/openclaw/releases/tag/v2026.12.25",
+      "category": "Anwendungen",
+      "type": "Release",
+      "tags": [
+        "OpenClaw",
+        "Agenten",
+        "Automatisierung",
+        "Codex"
+      ],
+      "image": null
+    },
+    {
+      "id": "llamacpp-b13866-hy4-kv",
+      "publishedAt": "2026-12-31",
+      "title": "llama.cpp b13866 kombiniert HY4.1 Flash DFly2.1 mit quantisiertem KV-Cache und Bildverarbeitung",
+      "summary": "Der spekulative DFly2-Decoder akzeptiert nun quantisierte KV-Caches sowie den Bildprojektor von HY4 Flash. Im Entwicklertest mit Hy4.1-flash IQ4_XS_XL und DFly2.1 steigt die Ausgabegeschwindigkeit beim Kopieren von Code von 70 auf 134 Tokens/s mit Q8_0-Cache und auf 181 mit Q4_0. Ein Bildprompt und eine Suchaufgabe mit 61.000 Kontexttokens funktionieren im Test; daraus folgt keine allgemeine Qualitätsgleichheit der Cache-Formate.",
+      "source": "llama.cpp",
+      "url": "https://github.com/ggml-org/llama.cpp/pull/36345",
+      "category": "Entwicklertools",
+      "type": "Update",
+      "tags": [
+        "llama.cpp",
+        "Hy4.1 Flash",
+        "DFly2.1",
+        "KV-Cache"
+      ],
+      "image": null
+    },
+    {
+      "id": "hy41-basalt-rtx5070ti-20261231",
+      "publishedAt": "2026-12-31",
+      "title": "Hy4.1 Flash 220B: Praxistest mit RTX 5070 Ti, Basalt und RAM-Offloading",
+      "summary": "Ein Anwender misst für eine modifizierte NVFP4-Variante von Hy4.1 Flash mit Basalt 0.12.0 und DFly2.1 durchschnittlich 32,4 Ausgabetokens/s bei vier kurzen Aufgaben. Die RTX 5070 Ti mit 16 GB nutzt laut Bericht 9,8 GB VRAM, ergänzt um 70,2 GB RAM und 9,9 GB ausgelagerte Experten auf NVMe. Die Messung belegt weder die Geschwindigkeit bei einer Million Kontexttokens noch die Antwortqualität im Vergleich zum Originalmodell.",
+      "source": "Reddit / LocalLLaMA",
+      "url": "https://www.reddit.com/r/LocalLLaMA/comments/1yxm47i/release_hy41flash_basalt_v0120_update_220b_moe/",
+      "category": "Hardware",
+      "type": "Praxistest",
+      "tags": [
+        "Hy4.1 Flash",
+        "Basalt",
+        "RTX 5070 Ti",
+        "Offloading"
       ],
       "image": null
     }
