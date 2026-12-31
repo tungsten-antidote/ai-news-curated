@@ -1,6 +1,6 @@
 {
   "schemaVersion": 1,
-  "updatedAt": "2026-12-30",
+  "updatedAt": "2026-12-31",
   "articles": [
     {
       "id": "youtube-6W3FUlPMqfw",
@@ -2219,6 +2219,142 @@
         "OpenClaw",
         "Agenten",
         "Automatisierung"
+      ],
+      "image": null
+    },
+    {
+      "id": "llamacpp-b13717-intel-xmx",
+      "publishedAt": "2026-12-26",
+      "title": "llama.cpp beschleunigt quantisierte Matrixmultiplikation auf Intel Arc Pro B60",
+      "summary": "Die SYCL-XMX-Implementierung dequantisiert Gewichte während der Matrixmultiplikation. Auf Arc Pro B60 mit Qwen3.8-27B UD-Q4_K_XL meldet der Entwickler bei 512 Microbatch-Tokens 591,5 auf 736,6 Prefill-Tokens/s; die Ausgabe bleibt bei etwa 14,6 Tokens/s.",
+      "source": "llama.cpp",
+      "url": "https://github.com/ggml-org/llama.cpp/pull/32750",
+      "category": "Entwicklertools",
+      "type": "Update",
+      "tags": [
+        "llama.cpp",
+        "Intel Arc",
+        "SYCL"
+      ],
+      "image": null
+    },
+    {
+      "id": "llamacpp-b13718-sycl-flash-attention",
+      "publishedAt": "2026-12-26",
+      "title": "llama.cpp erweitert SYCL Flash Attention für lange Kontexte",
+      "summary": "SYCL Flash Attention unterstützt ausgewählte KV-Zeilen und Sliding-Window-Cache. Auf Arc Pro B70 mit Muse-Glimmer-30B Q6_K_L und DFlash2 meldet der Entwickler bei 64K Kontext rund 8 Prozent mehr Prefill-Durchsatz; ein MTP-Test sank von 32,12 auf 28,93 Sekunden.",
+      "source": "llama.cpp",
+      "url": "https://github.com/ggml-org/llama.cpp/pull/33487",
+      "category": "Entwicklertools",
+      "type": "Update",
+      "tags": [
+        "llama.cpp",
+        "Flash Attention",
+        "Intel Arc"
+      ],
+      "image": null
+    },
+    {
+      "id": "hermes-canary-routines-20261226",
+      "publishedAt": "2026-12-26",
+      "title": "Hermes Agent Canary testet Vorschläge für wiederkehrende Aufgaben",
+      "summary": "Die experimentelle Hermes-Version kann nach einer abgeschlossenen Aufgabe eine regelmäßige Wiederholung vorschlagen. Die Entwickler korrigieren dabei die Behandlung von Stopp-Anweisungen, deaktivierter Planung und einmaliger Einwilligung; es handelt sich noch nicht um eine stabile Veröffentlichung.",
+      "source": "Nous Research",
+      "url": "https://github.com/NousResearch/hermes-agent/releases/tag/canary.20261226T064437Z-v1.1.1",
+      "category": "Entwicklertools",
+      "type": "Vorschau",
+      "tags": [
+        "Hermes Agent",
+        "Automatisierung"
+      ],
+      "image": null
+    },
+    {
+      "id": "llamacpp-b13721-intel-panther-wildcat",
+      "publishedAt": "2026-12-26",
+      "title": "llama.cpp b13721 aktiviert XMX-Kernel für Intel Panther Lake und Wildcat Lake",
+      "summary": "Im SYCL-Backend können die integrierten GPUs dieser Intel-Plattformen nun weitere Matrixoperationen beschleunigen. Ein Entwicklertest auf Panther Lake-H mit Qwen3.6-35B-A3B UD-Q4_K_M meldet bei 512 Eingabetokens 655,6 auf 958,1 Tokens/s Prefill; die Ausgaberate stieg nur um 2 %. Für Wildcat Lake liegt in diesem Test keine Messung vor.",
+      "source": "llama.cpp",
+      "url": "https://github.com/ggml-org/llama.cpp/pull/35073",
+      "category": "Hardware",
+      "type": "Update",
+      "tags": [
+        "llama.cpp",
+        "SYCL",
+        "Intel Panther Lake",
+        "Wildcat Lake",
+        "XMX"
+      ],
+      "image": null
+    },
+    {
+      "id": "opencode-native-preview-10",
+      "publishedAt": "2026-12-26",
+      "title": "OpenCode Native Preview 10 korrigiert lokale Plugin-Pfade und ACP-Ausgaben",
+      "summary": "Der Rust-Terminalclient erkennt mit ~ beginnende Pfade global konfigurierter Plugins und berücksichtigt Text- und Reasoning-Ausgaben, die über ACP erst beim Abschluss eintreffen. Der enthaltene Server bleibt OpenCode 2.6.7. Es handelt sich weiterhin um eine Vorschau; nicht alle angebotenen Plattformen wurden interaktiv getestet.",
+      "source": "OpenCode",
+      "url": "https://github.com/anomalyco/opencode/releases/tag/cli-rs-v0.1.0-preview.10",
+      "category": "Entwicklertools",
+      "type": "Update",
+      "tags": [
+        "OpenCode",
+        "Rust",
+        "ACP",
+        "Plugins"
+      ],
+      "image": null
+    },
+    {
+      "id": "xylolabs-hy41-gguf-20261226",
+      "publishedAt": "2026-12-26",
+      "title": "Xylolabs aktualisiert Hy4.1 Flash GGUF und erneuert Q5_K_M",
+      "summary": "Die neuen Q5_K_M-Gewichte für llama.cpp behalten eine Dateigröße von 149 GB und erreichen laut Anbieter eine KL-Divergenz von 0,0066 auf dessen eigenen Antworttexten gegenüber BF16. Die Reihe reicht bis IQ2_M mit 91,9 GB; darin steckt eine 35,64-GB-Engram-Tabelle für SSD-Zugriffe. Der Dateiumfang allein entspricht daher nicht dem tatsächlichen RAM- oder VRAM-Bedarf, der auch von Kontext und Laufzeit abhängt.",
+      "source": "Xylolabs",
+      "url": "https://huggingface.co/Xylolabs/Hy4.1-flash-GGUF",
+      "category": "Modelle",
+      "type": "Update",
+      "tags": [
+        "Hy4.1 Flash",
+        "GGUF",
+        "Quantisierung",
+        "llama.cpp"
+      ],
+      "image": null
+    },
+    {
+      "id": "warpgrid-0-12-0",
+      "publishedAt": "2026-12-26",
+      "title": "WarpGrid 0.12.0: Hy4.1 Flash auf einem DGX Spark, Strix Halo oder M5 Max mit 128 GB",
+      "summary": "Die 83,58-GiB-FITQ2-Quantisierung nutzt 128 GB gemeinsamen Speicher pro Gerät ohne Engram-Auslagerung auf SSD; DFly2.1, Bildeingabe und vier Kontexte mit je 262.144 Tokens sind konfigurierbar. Der Anbieter meldet bei einer Anfrage 32,12 Ausgabetokens/s im Mittel auf DGX Spark, 33,65 im Live-Test auf M5 Max und beispielsweise 34,5 bei Code auf Strix Halo. Die unterschiedlichen Testaufgaben bilden keine allgemeine Hardware-Rangliste.",
+      "source": "WarpGrid",
+      "url": "https://github.com/cglab-public/warpgrid/releases/tag/v0.12.0",
+      "category": "Hardware",
+      "type": "Update",
+      "tags": [
+        "WarpGrid",
+        "Hy4.1 Flash",
+        "DGX Spark",
+        "Strix Halo",
+        "Apple M5 Max",
+        "FITQ2"
+      ],
+      "image": null
+    },
+    {
+      "id": "basalt-qwen4-rtx5070-hermes-20261226",
+      "publishedAt": "2026-12-26",
+      "title": "Praxistest: Qwen4-35B-A3B mit Basalt und Hermes auf einer RTX 5070 mit 12 GB",
+      "summary": "Ein Nutzer meldet für 5.715 Anfragen in sieben Tagen einen Median von 208 Ausgabetokens/s mit NVFP4, Basalt 0.11.0, Hermes Agent und 64 GB DDR5-RAM unter Windows 11; ein Teil der MoE-Gewichte wird aus dem RAM geladen. Die Zeit bis zum ersten Token lag im Median bei 0,31 s mit etwa 92 % Prompt-Cache-Treffern, konnte ohne Cache jedoch über 10 s steigen. Das ist ein selbst berichteter Alltagsversuch ohne vergleichbare Kontrollmessung.",
+      "source": "r/LocalLLM",
+      "url": "https://www.reddit.com/r/LocalLLM/comments/1yty9y5/qwen435ba3b_impressive_on_nvidia/",
+      "category": "Hardware",
+      "type": "Praxistest",
+      "tags": [
+        "Qwen4-35B-A3B",
+        "Basalt",
+        "RTX 5070",
+        "Hermes Agent",
+        "Lokale Inferenz"
       ],
       "image": null
     }
