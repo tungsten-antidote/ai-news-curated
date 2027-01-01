@@ -2742,6 +2742,111 @@
         "Coding Agents"
       ],
       "image": null
+    },
+    {
+      "id": "infernix-muse-glimmer-rtx5090-20261227",
+      "publishedAt": "2026-12-27",
+      "title": "Infernix vergleicht Muse Glimmer 1.5 auf RTX 5090 mit vier anderen Inferenz-Runtimes",
+      "summary": "Im Coding-Agent-Replay mit 160.000 Kontexttokens und vier parallelen Anfragen meldet der Entwickler für Muse Glimmer 1.5 30B NVFP4 mit Infernix 4,1 Minuten Gesamtlaufzeit gegenüber Basalt 5,2, vLLM 5,8, NInfer-all 6,4 und SGLang 7,1 Minuten. Die Messung auf RTX 5090 (32 GB) mit 50 GiB RAM für die Laufzeit mittelt drei Durchläufe und bezieht rund 89–91 % der Prompt-Tokens aus dem Cache. Infernix und zwei Konkurrenten sind Entwicklungsbuilds; Stichproben, Konfigurationen und Ausgabeinhalte können sich unterscheiden.",
+      "source": "Infernix",
+      "url": "https://github.com/wallawalla47/infernix#benchmarks",
+      "category": "Hardware",
+      "type": "Vergleich",
+      "tags": [
+        "Infernix",
+        "Muse Glimmer 1.5",
+        "RTX 5090",
+        "Basalt",
+        "vLLM",
+        "SGLang"
+      ],
+      "image": null
+    },
+    {
+      "id": "ralph-granite42-8b-2bit-qat",
+      "publishedAt": "2026-12-27",
+      "title": "Ralph: Granite 4.2 8B mit quantisierungsbewusstem Training und 2-Bit-Gewichten",
+      "summary": "Die nachtrainierte Granite-4.2-8B-Variante benötigt 2,63 GB als Datei im eigenen .ralph-Format. Auf einer RTX 4050 mit 6 GB meldet der Entwickler bei 4K-Kontext und FP16-KV-Cache 60,23 statt 50,18 Ausgabetokens/s und 3,44 statt 4,32 GB VRAM gegenüber llama.cpp Q2_K. Im Entwicklertest bleibt GSM8K nahe am BF16-Modell (78,70 statt 79,53 %), während IFEval von 79,96 auf 64,38 % fällt; die Lizenz erlaubt kostenlose nichtkommerzielle Nutzung.",
+      "source": "Ralph / Hugging Face",
+      "url": "https://huggingface.co/DeathSeak/granite-4.2-8b-ralph-2bit",
+      "category": "Modelle",
+      "type": "Release",
+      "tags": [
+        "Granite 4.2",
+        "Ralph",
+        "QAT",
+        "RTX 4050",
+        "Quantisierung"
+      ],
+      "image": null
+    },
+    {
+      "id": "llamacpp-b13735-topk",
+      "publishedAt": "2026-12-27",
+      "title": "llama.cpp b13735 reduziert Top-k-Sampling-Aufwand",
+      "summary": "Wenn Top-k der erste aktive Sampling-Schritt ist, wählt llama.cpp Kandidaten direkt aus den Logits statt zunächst alle in eine andere Datenstruktur umzuwandeln. Auf einem Ryzen 7 5800X meldet der Entwickler für Gemma 3 270M Q8_0 bei k=40 eine Samplingzeit von 2,48 auf 0,22 ms pro Token, für Qwen3 0.6B von 1,04 auf 0,19 ms. Das sind Zeiten für den Sampling-Schritt, keine End-to-End-Ausgaberaten; die Auswahlregeln bleiben unverändert.",
+      "source": "llama.cpp",
+      "url": "https://github.com/ggml-org/llama.cpp/pull/32458",
+      "category": "Entwicklertools",
+      "type": "Update",
+      "tags": [
+        "llama.cpp",
+        "Sampling",
+        "Top-k",
+        "CPU",
+        "Gemma"
+      ],
+      "image": null
+    },
+    {
+      "id": "youtube-semvcpcyNtk",
+      "publishedAt": "2026-12-27",
+      "title": "Alex Ziskind vergleicht einen M5 Ultra mit 512 GB und zwei Mac Studios mit je 256 GB",
+      "summary": "Upload-Hinweis: Laut Beschreibung führt Alex Ziskind denselben KI-Prompt auf einem Mac Studio mit 512 GB und auf einem Cluster aus zwei Geräten mit je 256 GB aus. Das öffentliche Kurzvideo ist 98 Sekunden lang; aus der Beschreibung gehen weder Modell noch Messwerte hervor.",
+      "source": "Alex Ziskind",
+      "url": "https://www.youtube.com/watch?v=semvcpcyNtk",
+      "category": "Hardware",
+      "type": "Video",
+      "tags": [
+        "Apple M5 Ultra",
+        "Mac Studio",
+        "Cluster",
+        "Lokale Inferenz"
+      ],
+      "image": null
+    },
+    {
+      "id": "youtube-nEkQ_v6_K88",
+      "publishedAt": "2026-12-27",
+      "title": "Kai ordnet MemKernel als kompakten Langzeitspeicher für KI-Agenten ein",
+      "summary": "Upload-Hinweis: Die Beschreibung erläutert einen 128-KB-Speicher und nennt den Entwicklertest LongMemEval-S mit 339 von 500 richtigen Antworten. Sie weist auf Schwächen bei der Erinnerung an frühere Antworten hin und vergleicht MemKernel mit Textnotizen und anderen Speichersystemen. Es handelt sich laut Kanal um fremde Testergebnisse; der Videoinhalt wurde nicht weiter geprüft.",
+      "source": "Kai",
+      "url": "https://www.youtube.com/watch?v=nEkQ_v6_K88",
+      "category": "Entwicklertools",
+      "type": "Video",
+      "tags": [
+        "MemKernel",
+        "Agent Memory",
+        "RAG",
+        "LongMemEval"
+      ],
+      "image": null
+    },
+    {
+      "id": "youtube-a40aNSnpexI",
+      "publishedAt": "2026-12-27",
+      "title": "Sam Witteveen erklärt DFlash2 und Kriterien für Speculative Decoding",
+      "summary": "Upload-Hinweis: Die Videobeschreibung nennt Grundlagen von Speculative Decoding, Akzeptanzraten, Block-Diffusion und die Änderungen in DFlash2. Die Kapitel behandeln auch Batching und Testläufe; konkrete Messwerte wurden nicht geprüft.",
+      "source": "Sam Witteveen",
+      "url": "https://www.youtube.com/watch?v=a40aNSnpexI",
+      "category": "Forschung",
+      "type": "Video",
+      "tags": [
+        "DFlash2",
+        "Speculative Decoding",
+        "Inferenz"
+      ],
+      "image": null
     }
   ]
 }

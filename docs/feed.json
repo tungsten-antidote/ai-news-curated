@@ -3,111 +3,6 @@
   "updatedAt": "2027-01-01",
   "articles": [
     {
-      "id": "infernix-muse-glimmer-rtx5090-20261227",
-      "publishedAt": "2026-12-27",
-      "title": "Infernix vergleicht Muse Glimmer 1.5 auf RTX 5090 mit vier anderen Inferenz-Runtimes",
-      "summary": "Im Coding-Agent-Replay mit 160.000 Kontexttokens und vier parallelen Anfragen meldet der Entwickler für Muse Glimmer 1.5 30B NVFP4 mit Infernix 4,1 Minuten Gesamtlaufzeit gegenüber Basalt 5,2, vLLM 5,8, NInfer-all 6,4 und SGLang 7,1 Minuten. Die Messung auf RTX 5090 (32 GB) mit 50 GiB RAM für die Laufzeit mittelt drei Durchläufe und bezieht rund 89–91 % der Prompt-Tokens aus dem Cache. Infernix und zwei Konkurrenten sind Entwicklungsbuilds; Stichproben, Konfigurationen und Ausgabeinhalte können sich unterscheiden.",
-      "source": "Infernix",
-      "url": "https://github.com/wallawalla47/infernix#benchmarks",
-      "category": "Hardware",
-      "type": "Vergleich",
-      "tags": [
-        "Infernix",
-        "Muse Glimmer 1.5",
-        "RTX 5090",
-        "Basalt",
-        "vLLM",
-        "SGLang"
-      ],
-      "image": null
-    },
-    {
-      "id": "ralph-granite42-8b-2bit-qat",
-      "publishedAt": "2026-12-27",
-      "title": "Ralph: Granite 4.2 8B mit quantisierungsbewusstem Training und 2-Bit-Gewichten",
-      "summary": "Die nachtrainierte Granite-4.2-8B-Variante benötigt 2,63 GB als Datei im eigenen .ralph-Format. Auf einer RTX 4050 mit 6 GB meldet der Entwickler bei 4K-Kontext und FP16-KV-Cache 60,23 statt 50,18 Ausgabetokens/s und 3,44 statt 4,32 GB VRAM gegenüber llama.cpp Q2_K. Im Entwicklertest bleibt GSM8K nahe am BF16-Modell (78,70 statt 79,53 %), während IFEval von 79,96 auf 64,38 % fällt; die Lizenz erlaubt kostenlose nichtkommerzielle Nutzung.",
-      "source": "Ralph / Hugging Face",
-      "url": "https://huggingface.co/DeathSeak/granite-4.2-8b-ralph-2bit",
-      "category": "Modelle",
-      "type": "Release",
-      "tags": [
-        "Granite 4.2",
-        "Ralph",
-        "QAT",
-        "RTX 4050",
-        "Quantisierung"
-      ],
-      "image": null
-    },
-    {
-      "id": "llamacpp-b13735-topk",
-      "publishedAt": "2026-12-27",
-      "title": "llama.cpp b13735 reduziert Top-k-Sampling-Aufwand",
-      "summary": "Wenn Top-k der erste aktive Sampling-Schritt ist, wählt llama.cpp Kandidaten direkt aus den Logits statt zunächst alle in eine andere Datenstruktur umzuwandeln. Auf einem Ryzen 7 5800X meldet der Entwickler für Gemma 3 270M Q8_0 bei k=40 eine Samplingzeit von 2,48 auf 0,22 ms pro Token, für Qwen3 0.6B von 1,04 auf 0,19 ms. Das sind Zeiten für den Sampling-Schritt, keine End-to-End-Ausgaberaten; die Auswahlregeln bleiben unverändert.",
-      "source": "llama.cpp",
-      "url": "https://github.com/ggml-org/llama.cpp/pull/32458",
-      "category": "Entwicklertools",
-      "type": "Update",
-      "tags": [
-        "llama.cpp",
-        "Sampling",
-        "Top-k",
-        "CPU",
-        "Gemma"
-      ],
-      "image": null
-    },
-    {
-      "id": "youtube-semvcpcyNtk",
-      "publishedAt": "2026-12-27",
-      "title": "Alex Ziskind vergleicht einen M5 Ultra mit 512 GB und zwei Mac Studios mit je 256 GB",
-      "summary": "Upload-Hinweis: Laut Beschreibung führt Alex Ziskind denselben KI-Prompt auf einem Mac Studio mit 512 GB und auf einem Cluster aus zwei Geräten mit je 256 GB aus. Das öffentliche Kurzvideo ist 98 Sekunden lang; aus der Beschreibung gehen weder Modell noch Messwerte hervor.",
-      "source": "Alex Ziskind",
-      "url": "https://www.youtube.com/watch?v=semvcpcyNtk",
-      "category": "Hardware",
-      "type": "Video",
-      "tags": [
-        "Apple M5 Ultra",
-        "Mac Studio",
-        "Cluster",
-        "Lokale Inferenz"
-      ],
-      "image": null
-    },
-    {
-      "id": "youtube-nEkQ_v6_K88",
-      "publishedAt": "2026-12-27",
-      "title": "Kai ordnet MemKernel als kompakten Langzeitspeicher für KI-Agenten ein",
-      "summary": "Upload-Hinweis: Die Beschreibung erläutert einen 128-KB-Speicher und nennt den Entwicklertest LongMemEval-S mit 339 von 500 richtigen Antworten. Sie weist auf Schwächen bei der Erinnerung an frühere Antworten hin und vergleicht MemKernel mit Textnotizen und anderen Speichersystemen. Es handelt sich laut Kanal um fremde Testergebnisse; der Videoinhalt wurde nicht weiter geprüft.",
-      "source": "Kai",
-      "url": "https://www.youtube.com/watch?v=nEkQ_v6_K88",
-      "category": "Entwicklertools",
-      "type": "Video",
-      "tags": [
-        "MemKernel",
-        "Agent Memory",
-        "RAG",
-        "LongMemEval"
-      ],
-      "image": null
-    },
-    {
-      "id": "youtube-a40aNSnpexI",
-      "publishedAt": "2026-12-27",
-      "title": "Sam Witteveen erklärt DFlash2 und Kriterien für Speculative Decoding",
-      "summary": "Upload-Hinweis: Die Videobeschreibung nennt Grundlagen von Speculative Decoding, Akzeptanzraten, Block-Diffusion und die Änderungen in DFlash2. Die Kapitel behandeln auch Batching und Testläufe; konkrete Messwerte wurden nicht geprüft.",
-      "source": "Sam Witteveen",
-      "url": "https://www.youtube.com/watch?v=a40aNSnpexI",
-      "category": "Forschung",
-      "type": "Video",
-      "tags": [
-        "DFlash2",
-        "Speculative Decoding",
-        "Inferenz"
-      ],
-      "image": null
-    },
-    {
       "id": "hermes-agent-1-1-2",
       "publishedAt": "2026-12-28",
       "title": "Hermes Agent 1.1.2 übernimmt Dateiversionen und rechnerübergreifende Gruppenchats in den stabilen Kanal",
@@ -1653,6 +1548,60 @@
       "image": null
     },
     {
+      "id": "river-1-base",
+      "publishedAt": "2026-12-31",
+      "title": "River-1-Base: Gewichte für ein MoE-Modell mit 2,66 Billionen Parametern",
+      "summary": "River AI veröffentlicht ein vortrainiertes Basismodell mit 52,8 Milliarden aktiven Matrixparametern pro Token und einem nativen Kontext von 1.048.576 Tokens. Der BF16-Checkpoint umfasst 5,32 TB; selbst mit dem vorgesehenen NVFP4/MXFP8-Verfahren bleiben laut Model Card etwa 1,88 TB GPU-Speicher für Gewichte und 469 GB Host-RAM für Engram-Tabellen nötig. Es ist kein Chatmodell und erscheint unter der eigenen River Open Model License.",
+      "source": "River AI",
+      "url": "https://huggingface.co/riverai-org/River-1-Base",
+      "category": "Modelle",
+      "type": "Modellrelease",
+      "tags": [
+        "River-1-Base",
+        "MoE",
+        "Engram",
+        "Open Weights"
+      ],
+      "image": null
+    },
+    {
+      "id": "local-llm-leaderboard-index-03",
+      "publishedAt": "2026-12-31",
+      "title": "Local LLM Leaderboard 0.3 ergänzt AutomationBench und zeigt Messunsicherheit",
+      "summary": "OpenEvals berechnet seinen Index jetzt aus drei gleich gewichteten Agententests (DeepSWE, Terminal-Bench 2.1 und AutomationBench), jeweils mit Pi als Agentenoberfläche. Muse Glimmer 1.5 Ora 2.5bpw v2 (8,9 GB Modellgröße) erreicht 68,3 Punkte, nahe NemoChonk Nano IQ2_XXS (28 GB, 68,8). Die meisten Modelle wurden dreimal je Benchmark getestet; die Fehlerbalken helfen bei der Einordnung kleiner Unterschiede, der Index misst keine allgemeine Modellqualität.",
+      "source": "OpenEvals",
+      "url": "https://www.reddit.com/r/LocalLLM/comments/1yy3cl8/local_llm_leaderboard_updates_index_v03/",
+      "category": "Modelle",
+      "type": "Benchmark",
+      "tags": [
+        "OpenEvals",
+        "Muse Glimmer",
+        "NemoChonk",
+        "Quantisierung",
+        "AutomationBench"
+      ],
+      "image": null
+    },
+    {
+      "id": "xinference-5-2-0",
+      "publishedAt": "2026-12-31",
+      "title": "Xinference 5.2.0 erhält KV-Caches bei unterstützten Modell-Updates und bietet Duplex-Sprache",
+      "summary": "Unterstützte Xavier-Konfigurationen können wiederverwendbare Präfix-KV-Caches bei Replikatwechseln in vLLM, SGLang und TensorRT-LLM erhalten. MiniCPM-o 4.5 und AmphionLive 1.0 bieten native Echtzeit-Sprachsitzungen mit gleichzeitiger Ein- und Ausgabe über WebSocket, Python oder Weboberfläche. Modalitäten und Unterbrechungsoptionen hängen vom Backend ab; Python 3.11 ist Mindestvoraussetzung.",
+      "source": "Xinference",
+      "url": "https://github.com/xorbitsai/inference/releases/tag/v5.2.0",
+      "category": "Entwicklertools",
+      "type": "Release",
+      "tags": [
+        "Xinference",
+        "KV-Cache",
+        "vLLM",
+        "MiniCPM-o",
+        "AmphionLive",
+        "Full Duplex"
+      ],
+      "image": null
+    },
+    {
       "id": "warpgrid-1-0-0",
       "publishedAt": "2027-01-01",
       "title": "WarpGrid 1.0: persistenter SSD-Kontextcache und quantisierter KV-Cache für Muse Glimmer",
@@ -1721,6 +1670,60 @@
         "RTX 5000 Ada",
         "Host Offload",
         "Quantisierung"
+      ],
+      "image": null
+    },
+    {
+      "id": "qwen-code-0-36-0",
+      "publishedAt": "2027-01-01",
+      "title": "Qwen Code 0.36.0 erhält Hintergrundprozesse externer Worker bei Serverneustarts",
+      "summary": "Externe Worker mit den nötigen Erweiterungen können Hintergrund-Shells und Monitore starten, deren Ausgabe gespeichert wird und die einen Serverneustart überstehen sollen. Die Web Shell übernimmt geänderte Tool- und Berechtigungsregeln beim Neuladen der Laufzeit in bestehende ACP-Sitzungen; unerkannte Optionen und Lesezugriffe außerhalb zulässiger Verzeichnisse verlangen nun eine Freigabe. Verwaltete Sitzungen erhalten außerdem eine Steuerung der Reasoning-Stärke.",
+      "source": "Qwen Code",
+      "url": "https://github.com/QwenLM/qwen-code/releases/tag/v0.36.0",
+      "category": "Entwicklertools",
+      "type": "Update",
+      "tags": [
+        "Qwen Code",
+        "Background Jobs",
+        "ACP",
+        "Permissions",
+        "Reasoning"
+      ],
+      "image": null
+    },
+    {
+      "id": "hermes-canary-20270101",
+      "publishedAt": "2027-01-01",
+      "title": "Hermes Agent Canary: Routinen in Alltagssprache, Mail-Verwaltung und Fallback-Modelle",
+      "summary": "Die experimentelle Version ergänzt Hermes Desktop um die Erstellung zeitgesteuerter Routinen aus einer Beschreibung in Alltagssprache und die Bearbeitung von Ersatzmodellen im Routing-Dialog. Eine Mail- und Kalenderoberfläche mit Freigaben ist in Desktop und Terminal verfügbar. Die veröffentlichten Installations- und Chat-Kurztests bestehen auf Windows x64/ARM und macOS ARM; ein produktiver Dauertest ist damit nicht belegt.",
+      "source": "Hermes Agent",
+      "url": "https://github.com/NousResearch/hermes-agent/releases/tag/canary.20270101T064715Z-v1.1.2",
+      "category": "Entwicklertools",
+      "type": "Update",
+      "tags": [
+        "Hermes Agent",
+        "Routinen",
+        "Model Routing",
+        "Mail",
+        "Canary"
+      ],
+      "image": null
+    },
+    {
+      "id": "openclaw-2026-12-26",
+      "publishedAt": "2027-01-01",
+      "title": "OpenClaw 2026.12.26 korrigiert verlorene Antworten und übernimmt Chat-Einstellungen bei einem Reset",
+      "summary": "Die Version behebt Antwortverluste bei mehreren eingehenden Nachrichten und bei beendeten Hintergrundbefehlen, auf die eine geplante Aufgabe wartet. Beim Zurücksetzen eines Chats bleiben deaktivierte Tools, Sendebeschränkungen, Kontextfenster und Warteschlangeneinstellungen erhalten, erhöhte Zugriffsrechte nicht. Ein weiterer Fix betrifft fehlende Transkripte von Sprachnachrichten, wenn die Transkriptionsanmeldung nur beim zuständigen Agenten hinterlegt ist.",
+      "source": "OpenClaw",
+      "url": "https://github.com/openclaw/openclaw/releases/tag/v2026.12.26",
+      "category": "Entwicklertools",
+      "type": "Update",
+      "tags": [
+        "OpenClaw",
+        "Automationen",
+        "Chat Reset",
+        "Voice",
+        "Permissions"
       ],
       "image": null
     }
