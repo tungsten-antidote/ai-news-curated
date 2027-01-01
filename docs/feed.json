@@ -3,110 +3,6 @@
   "updatedAt": "2027-01-01",
   "articles": [
     {
-      "id": "hermes-agent-1-1-2",
-      "publishedAt": "2026-12-28",
-      "title": "Hermes Agent 1.1.2 übernimmt Dateiversionen und rechnerübergreifende Gruppenchats in den stabilen Kanal",
-      "summary": "Das stabile Update bündelt 343 seit 1.1.1 zusammengeführte PRs, darunter Dateiversionsverlauf mit Vorschau, Vergleich und Wiederherstellung sowie gespeicherte SSH-Rechner auch bei Windows-Hosts. Gruppenchats mit Bots auf anderen Rechnern und eine Opt-in-Ausweichoption bei erreichtem Nous-Planlimit sind ebenfalls enthalten. Der geplante Wiederholungsvorschlag bleibt ein begrenzter Test für neue Installationen mit Nutzungsmetriken; drei fehlgeschlagene Installations-/Desktop-Testschritte wurden bei der Freigabe akzeptiert.",
-      "source": "Nous Research",
-      "url": "https://github.com/NousResearch/hermes-agent/releases/tag/v1.1.2",
-      "category": "Entwicklertools",
-      "type": "Release",
-      "tags": [
-        "Hermes Agent",
-        "SSH",
-        "Versionsverlauf",
-        "Desktop"
-      ],
-      "image": null
-    },
-    {
-      "id": "qwen-code-0-33-1-codex",
-      "publishedAt": "2026-12-28",
-      "title": "Qwen Code 0.33.1 integriert lokale Codex-Aufrufe und verschlüsselte Backups",
-      "summary": "Die Web Shell kann über eine ausdrückliche Auswahl im @-Menü eine einzelne Anfrage an einen neuen lokalen Codex-Thread übergeben und Fortschritt sowie Ergebnis im Qwen-Chat anzeigen. Das Release ergänzt verschlüsselte Sicherungs- und Wiederherstellungsbefehle sowie die Verwaltung freigegebener Arbeitsordner auf Personal Workern. Der Codex-Aufruf setzt eine installierte CLI voraus; der Entwickler testete ihn unter Linux mit Modell-Fixtures, echte bezahlte Inferenz sowie macOS und Windows waren nicht Teil dieses Tests.",
-      "source": "Qwen Code",
-      "url": "https://github.com/QwenLM/qwen-code/releases/tag/v0.33.1",
-      "category": "Entwicklertools",
-      "type": "Update",
-      "tags": [
-        "Qwen Code",
-        "Codex",
-        "Web Shell",
-        "Personal Worker",
-        "Backups"
-      ],
-      "image": null
-    },
-    {
-      "id": "llamacpp-b13739-intel-gdn-prefill",
-      "publishedAt": "2026-12-28",
-      "title": "llama.cpp b13739 verarbeitet Gated Delta Net bei Qwen auf Intel-GPUs blockweise",
-      "summary": "Der SYCL-Prefill-Kernel bündelt 32 oder 64 Tokens und nutzt XMX-Matrixoperationen statt rein sequenzieller Verarbeitung. Der Entwickler meldet auf einer Arc Pro B60 für Qwen4-35B-A3B UD-Q4_K_XL bei 2.048 Eingabetokens 1.858 statt 1.722 Tokens/s, während die Ausgaberate unverändert bleibt. Die Implementierung nutzt teilweise FP16 statt FP32; andere Intel-GPU-Generationen wurden nicht umfassend geprüft.",
-      "source": "llama.cpp",
-      "url": "https://github.com/ggml-org/llama.cpp/pull/35005",
-      "category": "Hardware",
-      "type": "Update",
-      "tags": [
-        "llama.cpp",
-        "SYCL",
-        "Intel Arc Pro B60",
-        "Qwen4",
-        "Gated Delta Net"
-      ],
-      "image": null
-    },
-    {
-      "id": "openclaw-2026-12-22",
-      "publishedAt": "2026-12-28",
-      "title": "OpenClaw 2026.12.22 verbessert Wiederaufnahme von Agenten und geplante Aufgaben",
-      "summary": "Das am 28. Dezember veröffentlichte Release stellt laufende Subagenten nach Gateway-Neustarts wieder her und lässt während des Starts fällige Automatisierungen nicht mehr aus. Einmalige Erinnerungen berücksichtigen die angegebene Zeitzone; bei fehlgeschlagenen Befehlen bleiben Fehler sichtbar, statt Ersatzantworten als Erfolg zu werten. Auch unterbrochene Codex-Sitzungen und Dateisynchronisierung auf gekoppelten Geräten wurden korrigiert.",
-      "source": "OpenClaw",
-      "url": "https://github.com/openclaw/openclaw/releases/tag/v2026.12.22",
-      "category": "Entwicklertools",
-      "type": "Update",
-      "tags": [
-        "OpenClaw",
-        "Automatisierung",
-        "Codex",
-        "Gateway"
-      ],
-      "image": null
-    },
-    {
-      "id": "hermes-jev-router-catalog-20261228",
-      "publishedAt": "2026-12-28",
-      "title": "Hermes Agent Canary nimmt JEV-Router für Modellstufen-Empfehlungen auf",
-      "summary": "Der Community-Katalog enthält jetzt tokenrhythm-jev-router 0.2.0, ein Werkzeug, das eine Aufgabe einer von vier Modellstufen zuordnet und Wahrscheinlichkeiten ausgibt. Es wechselt das Chatmodell nicht automatisch und ist kein lokales Entscheidungsmodell: Pro Anfrage werden bis zu 1.600 Zeichen an die kostenpflichtige TokenRhythm-API gesendet. Ein unabhängiger Nachweis besserer Routing-Entscheidungen liegt nicht vor.",
-      "source": "Nous Research / TokenRhythm",
-      "url": "https://github.com/NousResearch/hermes-agent/commit/ae748513d43b3cd78b21fea396b38046430e25d5b",
-      "category": "Entwicklertools",
-      "type": "Update",
-      "tags": [
-        "Hermes Agent",
-        "JEV",
-        "Decision Model",
-        "Tool Routing"
-      ],
-      "image": null
-    },
-    {
-      "id": "llamacpp-b13744-conversation-cache",
-      "publishedAt": "2026-12-28",
-      "title": "llama.cpp b13744 erhält den Prompt-Cache beim Wechsel zwischen Gesprächen",
-      "summary": "Der Server speichert den Zustand eines verdrängten Gesprächs nun auch dann, wenn beide Gespräche einen langen gemeinsamen Systemprompt besitzen. Im Entwicklertest mit Qwen3.8-27B, zwei 21.000-Token-Gesprächen und 14.500 gemeinsamen Tokens werden beim Wechsel nur 25 statt rund 7.000 Tokens neu verarbeitet; die gemessene Zeit pro Turn sinkt von 2,7–4,1 auf 1,2–1,7 Sekunden. Das Ergebnis gilt für den getesteten RAM-Prompt-Cache.",
-      "source": "llama.cpp",
-      "url": "https://github.com/ggml-org/llama.cpp/pull/35898",
-      "category": "Entwicklertools",
-      "type": "Update",
-      "tags": [
-        "llama.cpp",
-        "Prompt Cache",
-        "Qwen3.8-27B",
-        "KV Cache"
-      ],
-      "image": null
-    },
-    {
       "id": "warpgrid-0-12-3",
       "publishedAt": "2026-12-28",
       "title": "WarpGrid 0.12.3 beschleunigt lange Muse-Glimmer-Kontexte und Dateiänderungen auf Strix Halo",
@@ -1724,6 +1620,115 @@
         "Chat Reset",
         "Voice",
         "Permissions"
+      ],
+      "image": null
+    },
+    {
+      "id": "llamacpp-b13882-q4k-q5k-precision",
+      "publishedAt": "2027-01-01",
+      "title": "llama.cpp b13882 korrigiert Rechengenauigkeit bei Q4_K und Q5_K auf älteren GPUs",
+      "summary": "Die Änderung berechnet Skalierungsprodukte in FP32, um den Genauigkeitsverlust bei Matrixmultiplikationen ohne MMA-Kernel zu beheben. Ein Entwickler misst auf einer Radeon RX 6600M mit Gemma 3 4B Q4_K_M eine geringere Abweichung zur CPU (mittlere KLD 0,064 auf 0,010) bei rund 2,6 % langsamerer Prompt-Verarbeitung. Für NVIDIA Volta und P100 leitet der Autor die Betroffenheit aus dem Code ab; eigene Messungen auf diesen GPUs fehlen.",
+      "source": "llama.cpp",
+      "url": "https://github.com/ggml-org/llama.cpp/pull/36369",
+      "category": "Entwicklertools",
+      "type": "Update",
+      "tags": [
+        "llama.cpp",
+        "Q4_K",
+        "Q5_K",
+        "GPU",
+        "Quantisierung"
+      ],
+      "image": null
+    },
+    {
+      "id": "llamacpp-b13883-intel-split-k",
+      "publishedAt": "2027-01-01",
+      "title": "llama.cpp b13883 verbessert Vulkan-Prefill für Qwen4 auf Intel Arc Pro B70",
+      "summary": "Eine angepasste Aufteilung der Matrixmultiplikation erhöht im Entwicklertest auf Intel Arc Pro B70 die Verarbeitung eines 512-Token-Prompts mit Qwen4-35B-A3B Q4_K_M von 3.283 auf 3.440 Tokens/s. Qwen3.8-27B und die auf Arc A770 geprüften Modelle zeigen dabei keinen klaren Vorteil. Die Tests laufen mit Mesa unter Linux; Windows und weitere Intel-GPUs wurden nicht geprüft.",
+      "source": "llama.cpp",
+      "url": "https://github.com/ggml-org/llama.cpp/pull/36411",
+      "category": "Entwicklertools",
+      "type": "Update",
+      "tags": [
+        "llama.cpp",
+        "Vulkan",
+        "Intel Arc",
+        "Qwen4",
+        "Prefill"
+      ],
+      "image": null
+    },
+    {
+      "id": "openclaw-2026-12-27",
+      "publishedAt": "2027-01-01",
+      "title": "OpenClaw 2026.12.27 stabilisiert geplante Agentenaufgaben und Ergebniszustellung",
+      "summary": "Geplante Aufgaben starten unabhängig vom Neuladen der Kanal-Plugins; abgeschlossene Agentenläufe liefern ihre Antwort auch nach Teilantworten oder gleichzeitig beendeten Hilfsagenten. Vorübergehende Modellanbieter-Überlast kann bei isolierten Aufgaben einen Wiederholungsversuch auslösen, sofern keine möglichen Seiteneffekte festgestellt wurden. Das stabile Update behebt außerdem Fehler beim Wiederverbinden und bei der Zuordnung von Telegram-Nachrichten.",
+      "source": "OpenClaw",
+      "url": "https://github.com/openclaw/openclaw/releases/tag/v2026.12.27",
+      "category": "Entwicklertools",
+      "type": "Update",
+      "tags": [
+        "OpenClaw",
+        "Agenten",
+        "Automatisierung",
+        "Telegram"
+      ],
+      "image": null
+    },
+    {
+      "id": "openclaw-2027-1-1-beta1",
+      "publishedAt": "2027-01-01",
+      "title": "OpenClaw 2027.1.1 Beta ergänzt Offline-Chats und Verwaltung von Chat-Automationen",
+      "summary": "Die Beta unterstützt das Puffern von Texten und Fotos auf dem iPhone bei fehlender Verbindung sowie das Fortsetzen unterstützter Modellanfragen nach Netzunterbrechungen. Beim Löschen oder Archivieren eines Chats lassen sich zugehörige Aufgaben prüfen beziehungsweise pausieren; für isolierte Läufe gibt es ein Tokenbudget. Gekoppelte Mac- und Linux-Rechner führen standardmäßig Chats aus, und die experimentelle neue Chat-Speicherung erschwert ein Downgrade ohne vorheriges Backup.",
+      "source": "OpenClaw",
+      "url": "https://github.com/openclaw/openclaw/releases/tag/v2027.1.1-beta.1",
+      "category": "Entwicklertools",
+      "type": "Vorschau",
+      "tags": [
+        "OpenClaw",
+        "Offline",
+        "Agenten",
+        "iPhone",
+        "Tokenbudget"
+      ],
+      "image": null
+    },
+    {
+      "id": "torch-qwen4-jetson-orin-20270101",
+      "publishedAt": "2027-01-01",
+      "title": "Torch: Qwen4-35B-A3B erreicht im Entwicklertest 77 Tokens/s bei Code-Reviews auf Jetson AGX Orin",
+      "summary": "Der Entwickler meldet auf einem Jetson AGX Orin mit 64 GB und Qwen4-35B-A3B UD-Q6_K_XL 77 statt 62 Tokens/s beim Code-Review sowie 1.171 Tokens/s bei der Prompt-Verarbeitung. Bei einer Dateibearbeitung mit vielen unveränderten Passagen erreicht Torch 355 Tokens/s und liefert 2.354 Ausgabetokens in 8,9 Sekunden einschließlich Prefill. Diese auf ausgewählte Aufgaben und deterministische Ausgabe bezogenen Messungen belegen keine allgemeine Leistung bei 262K tatsächlich gefülltem Kontext.",
+      "source": "Torch-Entwicklertest (r/LLMLocal)",
+      "url": "https://www.reddit.com/r/LLMLocal/comments/1yyo0py/qwen435ba3b_on_a_jetson_agx_orin_now_hits_77_toks/",
+      "category": "Hardware",
+      "type": "Praxistest",
+      "tags": [
+        "Torch",
+        "Jetson AGX Orin",
+        "Qwen4",
+        "MTP",
+        "Hermes Agent"
+      ],
+      "image": null
+    },
+    {
+      "id": "rtx3090-basalt-seppia-ninfer-20270101",
+      "publishedAt": "2027-01-01",
+      "title": "RTX 3090: Vergleich von Basalt-Ampere, Seppia und NInfer mit Mistral 5 Nano, Glimmer und Qwen4",
+      "summary": "Ein Anwender vergleicht neun Konfigurationen auf einer RTX 3090 mit 24 GB VRAM und 96 GB RAM anhand von 198 GPQA-Diamond-Fragen und 30 AIME-Aufgaben. Mistral 5 Nano 95B erreicht laut Bericht mit Basalt-Ampere 92,0 % im Mittel und benötigt 69 statt 156 Minuten mit NInfer; Muse Glimmer 1.5 kommt auf 91,3 % bei 110 Minuten. Qwen4-35B-A3B mit Seppia braucht 31 Minuten, wurde aber nicht mit Basalt-Ampere verglichen; unterschiedliche Konfigurationen und die begrenzte Aufgabenauswahl erlauben keine allgemeine Rangfolge.",
+      "source": "Anwendertest (r/LocalLLM)",
+      "url": "https://www.reddit.com/r/LocalLLM/comments/1yybt6a/full_local_benchmark_results_on_a_single_rtx_3090/",
+      "category": "Hardware",
+      "type": "Vergleich",
+      "tags": [
+        "RTX 3090",
+        "Basalt",
+        "Seppia",
+        "NInfer",
+        "Mistral 5 Nano",
+        "Muse Glimmer",
+        "Qwen4"
       ],
       "image": null
     }
