@@ -1,149 +1,7 @@
 {
   "schemaVersion": 1,
-  "updatedAt": "2026-12-31",
+  "updatedAt": "2027-01-01",
   "articles": [
-    {
-      "id": "stoker-public-alpha-20261227",
-      "publishedAt": "2026-12-27",
-      "title": "Stoker: lokale GGUF-Inferenz mit dynamischem Experten-Cache auf Radeon RX 7800 XT",
-      "summary": "Die MIT-lizenzierte Windows-Alpha nutzt Vulkan und passt bei MoE-Modellen die Auswahl der im VRAM gehaltenen Experten während der Ausgabe an. Auf einer RX 7800 XT (16 GB VRAM, 32 GB RAM) meldet der Entwickler für Qwen4 35B-A3B GSQ-RCO IQ3_XXS 144,3 gegenüber 48,7 Ausgabetokens/s mit llama.cpp; bei Inkling 2 Mini ist llama.cpp etwas schneller. Die historischen Werte stammen aus verschiedenen Builds mit jeweils besten getesteten Einstellungen und sind für die aktuelle Alpha nicht erneut gemessen.",
-      "source": "Stoker",
-      "url": "https://github.com/TimGasch/stoker",
-      "category": "Hardware",
-      "type": "Release",
-      "tags": [
-        "Stoker",
-        "Vulkan",
-        "AMD RDNA3",
-        "GGUF",
-        "MoE"
-      ],
-      "image": null
-    },
-    {
-      "id": "tessera-4b-verifier",
-      "publishedAt": "2026-12-27",
-      "title": "Tessera-4B-Verifier bewertet Lösungskandidaten für Gitterrätsel ohne Textgenerierung",
-      "summary": "Der 3,7-Milliarden-Parameter-Checkpoint bewertet Kandidaten mit einem einzigen Forward-Pass über die Logits für richtig und falsch. Im Entwicklertest steigert Mehrheitswahl mit Verifier als Stichentscheid die Erfolgsrate bei zwei Versuchen auf 150 unbekannten Rätseln von 8/150 auf 12/150; der Verifier allein erreicht nur 7/150. Das mit rsLoRA nachtrainierte Modell ist auf ein 16-Token-Gittervokabular spezialisiert und kein allgemeines Entscheidungsmodell.",
-      "source": "Send-Off / Hugging Face",
-      "url": "https://huggingface.co/Send-Off/Tessera-4B-Verifier",
-      "category": "Modelle",
-      "type": "Release",
-      "tags": [
-        "Tessera",
-        "Decision Model",
-        "Verifier",
-        "rsLoRA",
-        "ARC"
-      ],
-      "image": null
-    },
-    {
-      "id": "pascal-mini-base",
-      "publishedAt": "2026-12-27",
-      "title": "Pascal Mini Base nutzt vier MoE-Schichten in zwei Durchläufen",
-      "summary": "Aspas Labs veröffentlicht den FP32-Checkpoint eines von Grund auf trainierten brasilianisch-portugiesischen und englischen Basismodells mit 1,10 Milliarden Parametern. Vier der acht physischen Schichten werden zweimal mit gemeinsamen Gewichten und getrennten Routern angewendet; laut Model Card verschlechtert das Auslassen des zweiten Durchlaufs den Vorhersagefehler in allen untersuchten Bereichen. Das Modell benötigt die eigene Aspas-Laufzeit, ist nicht auf Anweisungen trainiert und schneidet bei neun Standardtests schlechter als die sechs Vergleichsmodelle ab.",
-      "source": "Aspas Labs",
-      "url": "https://huggingface.co/aspaslabs/pascal-mini-base",
-      "category": "Modelle",
-      "type": "Release",
-      "tags": [
-        "Pascal Mini",
-        "Looped Transformer",
-        "MoE",
-        "Basismodell"
-      ],
-      "image": null
-    },
-    {
-      "id": "llamacpp-b13731-batched-prefill",
-      "publishedAt": "2026-12-27",
-      "title": "llama.cpp b13731 beschleunigt parallelen Qwen4-Prefill auf CUDA",
-      "summary": "Die CUDA-Implementierung bündelt zuvor einzeln ausgeführte Matrixmultiplikationen für bestimmte Batch-Formen. Im Entwicklertest mit Qwen4-35B-A3B NVFP4 und 48 gleichzeitigen Sequenzen auf einer RTX PRO 6000 Blackwell steigt der aggregierte Prefill von 12.450 auf 22.250 Tokens/s; die Ausgaberate bleibt unverändert. Bei einer einzigen Sequenz greift diese Optimierung nicht.",
-      "source": "llama.cpp",
-      "url": "https://github.com/ggml-org/llama.cpp/pull/35989",
-      "category": "Hardware",
-      "type": "Update",
-      "tags": [
-        "llama.cpp",
-        "CUDA",
-        "Qwen4",
-        "RTX PRO 6000",
-        "Batch Prefill"
-      ],
-      "image": null
-    },
-    {
-      "id": "llamacpp-b13733-bf16-activations",
-      "publishedAt": "2026-12-27",
-      "title": "llama.cpp b13733 bietet BF16-Aktivierungen für unterstützte CUDA-Modelle",
-      "summary": "Die optionale Einstellung --act-type bf16 beschleunigt die Eingabeverarbeitung bei vollständig auf kompatiblen CUDA-GPUs geladenen Llama- und Qwen-Architekturen. Im Entwicklertest auf DGX Spark erreicht Qwen4-35B-A3B UD-Q4_K_M bei 8.192 Eingabetokens 3.595 statt 2.646 Tokens/s; die Ausgabe bleibt fast gleich. Die Option ist standardmäßig aus, nicht für CPU-Offload oder LoRA verfügbar und kann die numerischen Ergebnisse leicht verändern.",
-      "source": "llama.cpp",
-      "url": "https://github.com/ggml-org/llama.cpp/pull/33975",
-      "category": "Hardware",
-      "type": "Update",
-      "tags": [
-        "llama.cpp",
-        "BF16",
-        "CUDA",
-        "DGX Spark",
-        "Qwen4"
-      ],
-      "image": null
-    },
-    {
-      "id": "warpgrid-0-12-2",
-      "publishedAt": "2026-12-27",
-      "title": "WarpGrid 0.12.2 beschleunigt Muse Glimmer 1.5 und Qwen4 auf DGX Spark und Strix Halo",
-      "summary": "Die neue Version optimiert DFlash2 und Quantisierungs-Kernel. Für Muse Glimmer 1.5 30B NVFP4 meldet der Entwickler auf einem DGX Spark beim Coding-Test mit Greedy Decoding 60,58 statt 40,55 Ausgabetokens/s sowie auf Strix Halo 20,85 statt 15,81 Tokens/s; die Draft-Blocklängen unterscheiden sich. Qwen4-35B-A3B FITQ2 erreicht auf Spark im gleichen Release mit DFlash2 durchschnittlich 80,06 Tokens/s über Mathematik, Code und Prosa; unabhängige Messungen fehlen.",
-      "source": "WarpGrid",
-      "url": "https://github.com/cglab-public/warpgrid/releases/tag/v0.12.2",
-      "category": "Hardware",
-      "type": "Update",
-      "tags": [
-        "WarpGrid",
-        "DGX Spark",
-        "Strix Halo",
-        "DFlash2",
-        "Muse Glimmer 1.5",
-        "Qwen4"
-      ],
-      "image": null
-    },
-    {
-      "id": "youtube-kDTLv_aeJ-Y",
-      "publishedAt": "2026-12-27",
-      "title": "WorldofAI bespricht Ling 3.3 Flash und mögliche neue Gemini-, GPT- und Grok-Modelle",
-      "summary": "Upload-Hinweis: Die offizielle Beschreibung führt Ling 3.3 Flash, Hinweise auf Gemini 4 Neon und GPT-6.3 Luna sowie weitere KI-Meldungen auf. Neben bestätigten Veröffentlichungen enthält das Video Gerüchte und Werbung für ein Abonnement; die Inhalte wurden nicht unabhängig geprüft.",
-      "source": "WorldofAI",
-      "url": "https://www.youtube.com/watch?v=kDTLv_aeJ-Y",
-      "category": "Modelle",
-      "type": "Video",
-      "tags": [
-        "Ling 3.3 Flash",
-        "Gemini",
-        "GPT-6.3",
-        "Grok"
-      ],
-      "image": null
-    },
-    {
-      "id": "youtube-rWNlhVv4S3c",
-      "publishedAt": "2026-12-27",
-      "title": "Prompt Engineering ordnet Blood ein, eine Programmiersprache des OpenCode-Teams",
-      "summary": "Upload-Hinweis: Laut Beschreibung behandelt das Video die neue Sprache Blood, Beispiele für agentengenerierte Anwendungen, schnelle Rückmeldungen des Compilers und Vergleiche mit Rust. Die Kapitel nennen auch den Pre-Alpha-Status und Sicherheitslücken; der Videoinhalt wurde nicht weiter geprüft.",
-      "source": "Prompt Engineering",
-      "url": "https://www.youtube.com/watch?v=rWNlhVv4S3c",
-      "category": "Entwicklertools",
-      "type": "Video",
-      "tags": [
-        "Blood",
-        "OpenCode",
-        "Programmiersprachen",
-        "Coding Agents"
-      ],
-      "image": null
-    },
     {
       "id": "infernix-muse-glimmer-rtx5090-20261227",
       "publishedAt": "2026-12-27",
@@ -1723,6 +1581,146 @@
         "Basalt",
         "RTX 5070 Ti",
         "Offloading"
+      ],
+      "image": null
+    },
+    {
+      "id": "agnes-3-1-flash",
+      "publishedAt": "2026-12-31",
+      "title": "Agnes 3.1 Flash: BF16-Gewichte für ein multimodales MoE mit wiederholtem Schichtblock",
+      "summary": "Agnes AI veröffentlicht ein Modell mit 42 Milliarden Sprachmodellparametern (4,4 Milliarden aktiv), zusätzlicher 20-Milliarden-Embedding-Tabelle, Bild- und Videoeingabe sowie Tool-Aufrufen unter Apache 2.0. Ein Block aus vier Schichten wird dreimal angewendet; der Hersteller konfiguriert bis zu 1.048.576 Kontexttokens. Der BF16-Betrieb benötigt laut Model Card etwa 84 GB GPU-Speicher vor dem KV-Cache und 41 GB RAM für die Embeddings; die Benchmark-Ergebnisse stammen aus unterschiedlichen Testumgebungen.",
+      "source": "Agnes AI",
+      "url": "https://huggingface.co/Agnes-AI/Agnes-3.1-Flash",
+      "category": "Modelle",
+      "type": "Modellrelease",
+      "tags": [
+        "Agnes 3.1 Flash",
+        "MoE",
+        "Looped Transformer",
+        "Open Weights"
+      ],
+      "image": null
+    },
+    {
+      "id": "glimmer-qwen4-nemochonk-rtx5080-coding",
+      "publishedAt": "2026-12-31",
+      "title": "Muse Glimmer 1.5, Qwen4 und NemoChonk Nano: sieben Coding-Aufgaben auf RTX 5080",
+      "summary": "Ein Entwickler vergleicht drei lokale Modelle bei 262K Kontext auf einer RTX 5080 mit 16 GB VRAM und 32 GB RAM. Muse Glimmer 1.5 erreicht im eigenen Test 95/100 Punkte in 28 Minuten gegenüber Qwen4 mit 98/100 in 67 Minuten; NemoChonk Nano erreicht 86/100 in 317 Minuten einschließlich einer abgebrochenen Aufgabe. Die Laufzeiten gelten für unterschiedliche Quantisierungen und Engines; der Autor entwickelt zwei dieser Engines selbst.",
+      "source": "r/LocalLLaMA – Entwicklertest",
+      "url": "https://www.reddit.com/r/LocalLLaMA/comments/1yyh7zl/i_benchmarked_the_models_i_can_locally_run_on_my/",
+      "category": "Hardware",
+      "type": "Vergleich",
+      "tags": [
+        "Muse Glimmer 1.5",
+        "Qwen4",
+        "NemoChonk",
+        "RTX 5080",
+        "Coding Agents"
+      ],
+      "image": null
+    },
+    {
+      "id": "llamacpp-b13870-vulkan-moe",
+      "publishedAt": "2026-12-31",
+      "title": "llama.cpp b13870 verlagert MoE-Cache-Verwaltung in den Vulkan-GPU-Graphen",
+      "summary": "Die Vulkan-Implementierung übernimmt die Suche nach Experten und das Nachladen fehlender Gewichte im GPU-Graphen statt über separate Host-Aufrufe. Auf einer RTX PRO 6000 sinkt im Entwicklertest mit Qwen3.5-35B-A3B Q8_0 und 3.300 MiB Experten-Cache die Ausgabezeit von 32,10 auf 21,82 ms pro Token. Die GPU benötigt bestimmte Vulkan-Funktionen; Windows, MTP und Modelle auf GPUs anderer Hersteller wurden nicht getestet.",
+      "source": "llama.cpp",
+      "url": "https://github.com/ggml-org/llama.cpp/pull/34984",
+      "category": "Hardware",
+      "type": "Update",
+      "tags": [
+        "llama.cpp",
+        "Vulkan",
+        "MoE",
+        "RTX PRO 6000"
+      ],
+      "image": null
+    },
+    {
+      "id": "youtube-Tva4nvohT5I",
+      "publishedAt": "2026-12-31",
+      "title": "Alex Ziskind untersucht RAM-Bedarf paralleler KI-Agenten auf einem Threadripper",
+      "summary": "Upload-Hinweis: Laut öffentlicher Videobeschreibung testet Ziskind die gleichzeitige Ausführung von Agenten auf seinem Threadripper und ordnet eine AMD-Workstation mit bis zu 2 TB RAM ein. Die konkreten Messergebnisse wurden nicht geprüft.",
+      "source": "Alex Ziskind",
+      "url": "https://www.youtube.com/watch?v=Tva4nvohT5I",
+      "category": "Hardware",
+      "type": "Video",
+      "tags": [
+        "Threadripper",
+        "RAM",
+        "KI-Agenten"
+      ],
+      "image": null
+    },
+    {
+      "id": "warpgrid-1-0-0",
+      "publishedAt": "2027-01-01",
+      "title": "WarpGrid 1.0: persistenter SSD-Kontextcache und quantisierter KV-Cache für Muse Glimmer",
+      "summary": "WarpGrid erweitert die Speicherung wiederverwendbarer Kontextzustände auf NVMe für Muse Glimmer 1.5, NemoChonk und Hy4.1 Flash auf CUDA, ROCm und Metal. Für vier Muse-Glimmer-Kontexte mit je 262K Tokens nennt der Entwickler 14,52 GiB KV-Speicher mit BF16, 8,23 GiB mit FP8 und 5,08 GiB mit INT4-BMS. Ein kurzer Retrieval-Test blieb dabei unverändert; dies belegt noch keine gleichbleibende Qualität für alle langen Aufgaben.",
+      "source": "WarpGrid",
+      "url": "https://github.com/cglab-public/warpgrid/releases/tag/v1.0.0",
+      "category": "Hardware",
+      "type": "Release",
+      "tags": [
+        "WarpGrid",
+        "Muse Glimmer",
+        "KV-Cache",
+        "NVMe",
+        "Quantisierung"
+      ],
+      "image": null
+    },
+    {
+      "id": "llamacpp-b13877-adreno",
+      "publishedAt": "2027-01-01",
+      "title": "llama.cpp b13877 beschleunigt Qwen3-1.7B mit OpenCL auf Snapdragon-Smartphones",
+      "summary": "Die neue Flash-Attention-Variante unterstützt auch Modelle mit zwei Query-Heads pro KV-Head und nutzt dafür optimierte OpenCL-Kernel. Bei 4.096 Kontexttokens steigt Qwen3-1.7B Q4_0 mit Q8-KV-Cache im Entwicklertest auf dem Galaxy S25 von 6,7 auf 33,7 und auf dem Galaxy S26 Ultra von 10,7 auf 35,9 Ausgabetokens/s. Die kurzen 64-Token-Messungen zeigen keinen generellen Qualitätsnachweis; insbesondere Q4-KV-Ergebnisse reagieren empfindlich auf Rundung.",
+      "source": "llama.cpp",
+      "url": "https://github.com/ggml-org/llama.cpp/pull/36408",
+      "category": "Hardware",
+      "type": "Update",
+      "tags": [
+        "llama.cpp",
+        "OpenCL",
+        "Adreno",
+        "Android",
+        "Qwen3"
+      ],
+      "image": null
+    },
+    {
+      "id": "llamacpp-b13879-graph-arenas",
+      "publishedAt": "2027-01-01",
+      "title": "llama.cpp b13879 nutzt mehrere wiederverwendbare Berechnungsgraphen mit gemeinsamem Puffer",
+      "summary": "Die Laufzeit hält mehrere Graph-Varianten bereit, um bei spekulativer Dekodierung weniger Graphen neu aufzubauen. Der Entwickler misst auf einer RTX PRO 6000 bei Qwen3.5-9B Q4_K_M mit MTP 370–373 statt 339–341 Tokens/s in zwei Einzelmessungen vor der abschließenden Anpassung des Arena-Limits. Bei Qwen4-35B steigt der belegte Host-Speicher im 16-Slot-MTP-Test von 2,10 auf 2,79 GB; lokal wurden CPU und CUDA geprüft.",
+      "source": "llama.cpp",
+      "url": "https://github.com/ggml-org/llama.cpp/pull/31156",
+      "category": "Hardware",
+      "type": "Update",
+      "tags": [
+        "llama.cpp",
+        "CUDA",
+        "MTP",
+        "DFlash2",
+        "Graph Cache"
+      ],
+      "image": null
+    },
+    {
+      "id": "ninfer-agnes-3-1-pro",
+      "publishedAt": "2027-01-01",
+      "title": "NInfer: quantisiertes Agnes 3.1 Pro auf einer RTX 5000 Ada mit Host-Offload",
+      "summary": "NInfer dokumentiert die Konvertierung des 396-GB-BF16-Modells Agnes 3.1 Pro in ein 140,2-GB-Artefakt einschließlich FP8-Embedding-Tabelle. Auf einer RTX 5000 Ada mit 32 GB VRAM meldet der Entwickler 13,8 Ausgabetokens/s, 81 GB fixierten RAM für Experten und erfolgreiche Einzeltests mit bis zu 294.295 Eingabetokens. Ein Vergleich der Ausgabequalität mit dem Originalcode fehlt; Agnes Pro unterliegt der Qwen Community License.",
+      "source": "NInfer-all",
+      "url": "https://iamwavecut.github.io/ninfer-all/docs/qwen4-conversion.html#agnes-31-pro",
+      "category": "Hardware",
+      "type": "Praxistest",
+      "tags": [
+        "NInfer",
+        "Agnes 3.1 Pro",
+        "RTX 5000 Ada",
+        "Host Offload",
+        "Quantisierung"
       ],
       "image": null
     }
