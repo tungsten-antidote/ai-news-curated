@@ -3,143 +3,6 @@
   "updatedAt": "2027-01-02",
   "articles": [
     {
-      "id": "dt-ocr-1-0",
-      "publishedAt": "2026-12-28",
-      "title": "Ant Digital veröffentlicht DT-OCR-1.0 mit 0,8 Milliarden Parametern",
-      "summary": "Das auf Qwen3.5 feinabgestimmte OCR-Modell liest Drucktext, Tabellen und Formeln; mit PP-DocLayoutV4 exportiert es ganze Dokumente als Markdown oder JSON. Die Apache-2.0-Gewichte sind verfügbar; in Entwicklertests erreicht es 97,83 Punkte auf OmniDocBench v1.6 und 94,07 auf Real5, bei 4,09 Seiten/s auf einer A800 mit 160 parallelen Anfragen im Durchsatztest.",
-      "source": "Ant Digital / Hugging Face",
-      "url": "https://huggingface.co/inclusionAI/DT-OCR-1.0",
-      "category": "Modelle",
-      "type": "Modellrelease",
-      "tags": [
-        "OCR",
-        "Qwen3.5",
-        "Dokumente",
-        "Apache 2.0"
-      ],
-      "image": null
-    },
-    {
-      "id": "sandai-magi-2-weights",
-      "publishedAt": "2026-12-28",
-      "title": "Sand.ai veröffentlicht MAGI-2 mit 482 Milliarden Parametern für Video und Ton",
-      "summary": "MAGI-2 erzeugt synchron Video mit 540p oder 720p und Stereo-Ton aus Text, Bildern oder Medienreferenzen; rund 27 Milliarden Parameter sind je Token aktiv. Die BF16-Transformatorgewichte umfassen etwa 965 GB und das Originalsetup benötigt acht sehr große GPUs; vLLM-Omni unterstützt quantisierte Varianten mit Offloading. Die Lizenz erlaubt nichtkommerzielle Nutzung, kommerzielle Nutzung erfordert eine separate Genehmigung.",
-      "source": "Sand.ai / Hugging Face",
-      "url": "https://huggingface.co/sand-ai/MAGI-2",
-      "category": "Modelle",
-      "type": "Modellrelease",
-      "tags": [
-        "MAGI-2",
-        "Video",
-        "Audio",
-        "MoE"
-      ],
-      "image": null
-    },
-    {
-      "id": "youtube-1SV4AYubI6A",
-      "publishedAt": "2026-12-28",
-      "title": "Kai erläutert Anthropic Model 8 und GPU-Kernel-Optimierung",
-      "summary": "Laut offizieller Videobeschreibung bespricht Kai die zeitweilige Begrenzung von KI-Forschungsaufgaben für Model 8 und mögliche Auswirkungen schnellerer GPU-Kernels auf lokale Inferenz. Der Kanal weist darauf hin, dass er die angeführten Inferenztests nicht selbst durchgeführt hat; nur Metadaten und Beschreibung geprüft, kein Transkript.",
-      "source": "Kai Explains",
-      "url": "https://www.youtube.com/watch?v=1SV4AYubI6A",
-      "category": "Forschung",
-      "type": "Video",
-      "tags": [
-        "Anthropic",
-        "Model 8",
-        "GPU"
-      ],
-      "image": null
-    },
-    {
-      "id": "youtube-E1m-lg9q7Jo",
-      "publishedAt": "2026-12-28",
-      "title": "Sam Witteveen stellt Factory Workstreams mit lokalen und Cloud-Agenten vor",
-      "summary": "Die offizielle Videobeschreibung nennt die Auswahl eines Orchestrator-Modells und mehrerer Agentenmodelle, gemeinsame Aufgaben, Dateien und zusätzliche Aufgaben während der Ausführung. Das Video ist von Factory gesponsert; nur Metadaten und Beschreibung geprüft, kein Transkript oder unabhängiger Funktionsnachweis.",
-      "source": "Sam Witteveen",
-      "url": "https://www.youtube.com/watch?v=E1m-lg9q7Jo",
-      "category": "Entwicklertools",
-      "type": "Video",
-      "tags": [
-        "Factory Workstreams",
-        "Agenten",
-        "Lokale Inferenz"
-      ],
-      "image": null
-    },
-    {
-      "id": "youtube--z3Sc5utnh4",
-      "publishedAt": "2026-12-28",
-      "title": "Alex Ziskind vergleicht Mac Studio M5 Ultra mit 256 und 512 GB",
-      "summary": "Der öffentlich zugängliche Kurzclip fragt, ob die 256-GB-Variante des M5 Ultra schneller als die 512-GB-Variante ist. Aus den offiziellen Metadaten und der Beschreibung geht kein Messergebnis hervor; kein Transkript verfügbar.",
-      "source": "Alex Ziskind",
-      "url": "https://www.youtube.com/watch?v=-z3Sc5utnh4",
-      "category": "Hardware",
-      "type": "Video",
-      "tags": [
-        "M5 Ultra",
-        "Mac Studio",
-        "Unified Memory"
-      ],
-      "image": null
-    },
-    {
-      "id": "llada3-live",
-      "publishedAt": "2026-12-28",
-      "title": "LLaDA3.0-Live erlaubt gleichzeitiges Sprechen, Zuhören und Delegieren an Agent-Venus",
-      "summary": "Ant Group stellt Gewichte und Code für ein englisch- und chinesischsprachiges Full-Duplex-Modell bereit; der Thinker nutzt 7,9 Milliarden Parameter (1,3 Milliarden aktiv) und ein separater Talker erzeugt 24-kHz-Audio. Laufende Agentenaufträge können per Sprache ergänzt oder korrigiert werden. Die Modellkarte nennt im Unterbrechungstest durchschnittlich 600 ms bis zum Sprechstopp und 990 ms bis zur Antwort nach der Unterbrechung; eine Ein-GPU-Demo ist dokumentiert, konkrete VRAM-Messwerte fehlen dort.",
-      "source": "Inclusion AI / Hugging Face",
-      "url": "https://huggingface.co/inclusionAI/LLaDA3.0-Live",
-      "category": "Modelle",
-      "type": "Modellrelease",
-      "tags": [
-        "LLaDA3.0-Live",
-        "Full Duplex",
-        "Agent-Venus",
-        "Sprachassistenz"
-      ],
-      "image": null
-    },
-    {
-      "id": "warpgrid-0-13-0",
-      "publishedAt": "2026-12-29",
-      "title": "WarpGrid 0.13.0 unterstützt Dory 2.0 4B auf Metal, CUDA und ROCm",
-      "summary": "WarpGrid unterstützt NVIDIA Dory 2.0 4B mit ein bis vier Schleifendurchläufen, Self-Speculative Decoding und optionalem FP8-KV-Cache. Auf einem M4 Mac mini mit 16 GB meldet der Entwickler bei drei Schleifen 19,0–19,8 Ausgabetokens/s und 4,87 GiB Prozessspeicher bei konfiguriertem 262K-Kontext ohne Swap; bei 10–14K genutztem Kontext 16,3–16,8 Tokens/s. Vier Schleifen auf dem M5 Max erreichen bei 62K Kontext 37,7 Tokens/s mit FP8-KV gegenüber 32,6 mit BF16-KV; die Messungen belegen nicht die Lösungsqualität.",
-      "source": "WarpGrid",
-      "url": "https://github.com/cglab-public/warpgrid/releases/tag/v0.13.0",
-      "category": "Entwicklertools",
-      "type": "Release",
-      "tags": [
-        "Dory 2.0",
-        "Looped Transformer",
-        "WarpGrid",
-        "M4",
-        "M5 Max",
-        "CUDA",
-        "ROCm"
-      ],
-      "image": null
-    },
-    {
-      "id": "qwen-code-0-34-0",
-      "publishedAt": "2026-12-29",
-      "title": "Qwen Code 0.34.0 zeigt laufende Agentenaufgaben im System-Tray",
-      "summary": "Qwen Code Desktop zeigt im System-Tray den Daemon-Status, aktive Aufgaben und jüngste Sitzungen und warnt vor dem Beenden oder Aktualisieren während laufender Arbeit. Die CLI liefert bei Einzelaufträgen Ergebnis und Exit-Code, verlorene MCP-Verbindungen werden in serve- und ACP-Sitzungen wiederhergestellt. Neu sind außerdem verschiebbare Sitzungen zwischen verbundenen Daemons und die Möglichkeit, einen genehmigten Plan in einer frischen Untersitzung auszuführen.",
-      "source": "Qwen Code",
-      "url": "https://github.com/QwenLM/qwen-code/releases/tag/v0.34.0",
-      "category": "Entwicklertools",
-      "type": "Update",
-      "tags": [
-        "Qwen Code",
-        "Agenten",
-        "MCP",
-        "ACP",
-        "Hintergrundaufgaben"
-      ],
-      "image": null
-    },
-    {
       "id": "magnitude-0-3-58",
       "publishedAt": "2026-12-29",
       "title": "Magnitude 0.3.58 korrigiert Prefill-Blockaden und vereinheitlicht Sampling-Einstellungen",
@@ -1685,6 +1548,23 @@
       "image": null
     },
     {
+      "id": "arcee-neo-flash-lite-base",
+      "publishedAt": "2027-01-01",
+      "title": "Arcee veröffentlicht Neo-Flash-Base mit Layer-Loops und Neo-Lite-Base",
+      "summary": "Neo-Flash umfasst 426 Milliarden Parameter und nutzt 48 Schichten mit wiederholtem Mittelblock für 96 effektive Schichten; Neo-Lite aktiviert 4,07 von 206 Milliarden Parametern pro Token. Beide Basismodelle unterstützen 512K Kontext und sind noch nicht auf Anweisungen trainiert. Die vorgepackten Gewichte benötigen laut Modellkarten etwa 340 beziehungsweise 215 GB Speicherplatz; die Lizenz ist OpenMDW 1.1.",
+      "source": "Arcee AI / Hugging Face",
+      "url": "https://huggingface.co/arcee-ai/Neo-Flash-Base",
+      "category": "Modelle",
+      "type": "Modellrelease",
+      "tags": [
+        "Arcee",
+        "MoE",
+        "Looped Transformer",
+        "Open Weights"
+      ],
+      "image": null
+    },
+    {
       "id": "warpgrid-1-0-1",
       "publishedAt": "2027-01-02",
       "title": "WarpGrid 1.0.1 ergänzt blockweise sparse Attention und AMD Instinct MI350X",
@@ -1717,6 +1597,127 @@
         "llama.cpp",
         "DFlash",
         "Parallelität"
+      ],
+      "image": null
+    },
+    {
+      "id": "qwen-code-0-36-1",
+      "publishedAt": "2027-01-02",
+      "title": "Qwen Code 0.36.1 unterstützt mehrere isolierte Arbeitsbereiche pro externem Worker",
+      "summary": "Ein externer Worker kann mehrere unabhängige Arbeitsbereiche mit getrennten Zugriffsrechten, Prozessen, MCP-Verbindungen und Terminals bedienen. Die Version ergänzt explizit aktivierbare Delegation zwischen Arbeitsbereichen und isolierte Git-Worktrees, die auf einer bestätigten Lieferung einer anderen Sitzung aufsetzen können. Die Web Shell zeigt ausstehende Bestätigungen und unterbrochene Sitzungen zentral an.",
+      "source": "Qwen Code / GitHub",
+      "url": "https://github.com/QwenLM/qwen-code/releases/tag/v0.36.1",
+      "category": "Entwicklertools",
+      "type": "Release",
+      "tags": [
+        "Qwen Code",
+        "Agenten",
+        "Worktrees",
+        "MCP"
+      ],
+      "image": null
+    },
+    {
+      "id": "warpgrid-1-0-2-3",
+      "publishedAt": "2027-01-02",
+      "title": "WarpGrid 1.0.2–1.0.3 ergänzt DeepSeek-4.1-Bildverarbeitung auf AMD und beschleunigt parallele Inferenz",
+      "summary": "WarpGrid unterstützt den Bildencoder von DeepSeek-V4.1-Flash nun auch über ROCm. Auf einer AMD MI325X mit 256 GB meldet der Entwickler für Muse-Glimmer-1.5-30B NVFP4 mit INT2-KV-Cache bei 64 parallelen Anfragen 1.453,6 statt 650 Ausgabetokens/s insgesamt; bei einer Anfrage sind es 115,7 statt 111,9. Die Messungen sind Entwicklertests, keine unabhängigen Vergleichswerte.",
+      "source": "WarpGrid / GitHub",
+      "url": "https://github.com/cglab-public/warpgrid/releases/tag/v1.0.3",
+      "category": "Entwicklertools",
+      "type": "Update",
+      "tags": [
+        "ROCm",
+        "DeepSeek",
+        "Muse Glimmer",
+        "MI325X",
+        "Parallelität"
+      ],
+      "image": null
+    },
+    {
+      "id": "nefon-0-7-33",
+      "publishedAt": "2027-01-02",
+      "title": "Nefon 0.7.33 verbessert DFlash-2 bei langen Muse-Glimmer-Kontexten auf AMD",
+      "summary": "Der Inferenzserver verzögert den Rückfall von spekulativer auf gewöhnliche Dekodierung, wenn kurzzeitig zu wenige Entwurfstokens akzeptiert werden. Auf einer RX 7900 XTX meldet der Entwickler mit Muse Glimmer IQ3_XXS bei 64K bis 512K Kontext 99–110 statt rund 54–59 Ausgabetokens/s. Außerdem passt die Version die Erkennung von Wiederholungsschleifen an, damit Code und Tool-Aufrufe weniger häufig vorzeitig abgeschnitten werden.",
+      "source": "Nefon / GitHub",
+      "url": "https://github.com/catonooka/nefon/releases/tag/v0.7.33",
+      "category": "Entwicklertools",
+      "type": "Update",
+      "tags": [
+        "Nefon",
+        "AMD",
+        "DFlash-2",
+        "Muse Glimmer"
+      ],
+      "image": null
+    },
+    {
+      "id": "micrinf-glimmer-trellis-25-cuda",
+      "publishedAt": "2027-01-02",
+      "title": "Micrinf quantisiert Muse Glimmer 1.5 auf 2,5 Bit für eine RTX 3080 mit 10 GB",
+      "summary": "Die Textgewichte belegen rund 8,8 GB; mit DFlash-2 meldet der Anbieter bei 24K Kontext und 512 Ausgabetokens einen VRAM-Spitzenbedarf von 9.815 MiB. Auf einer RTX 3080 unter Linux erreicht der Entwicklertest bei englischen Texten mit Sampling 142–151 Tokens/s und bei Code 170–180 Tokens/s. Die Quantisierung erreicht 87,6 Prozent Top-1-Übereinstimmung mit BF16; das ist kein Nachweis gleichwertiger Aufgabenqualität.",
+      "source": "Micrinf / Hugging Face",
+      "url": "https://huggingface.co/Micrinf/Muse-Glimmer-1.5-30B-Trellis-2.5bit-Cuda",
+      "category": "Modelle",
+      "type": "Benchmark",
+      "tags": [
+        "Muse Glimmer",
+        "Quantisierung",
+        "RTX 3080",
+        "DFlash-2"
+      ],
+      "image": null
+    },
+    {
+      "id": "sthiti-qwen35-jepa",
+      "publishedAt": "2027-01-02",
+      "title": "Sthiti testet dauerhaftes Faktenlernen mit Qwen3.5-0.8B und einem JEPA-Modul",
+      "summary": "Der experimentelle Checkpoint ergänzt Qwen3.5-0.8B um ein latentes JEPA-Modul und zusätzliche Neuronen, die einzelne gelernte Fakten ohne dauerhaft gespeicherten KV-Cache repräsentieren sollen. In den kleinen Entwicklertests gelangen acht von acht direkten oder umformulierten Abfragen nach vier Textabschnitten und zwei von drei Abfragen nach einem unbekannten langen Text. Die Apache-2.0-Datei ist verfügbar; belastbare Aussagen zur Skalierbarkeit und allgemeinen Modellqualität fehlen.",
+      "source": "Sthiti / Hugging Face",
+      "url": "https://huggingface.co/nandakishorm/sthiti-qwen3.5-0.8b-jepa",
+      "category": "Forschung",
+      "type": "Praxistest",
+      "tags": [
+        "JEPA",
+        "Qwen3.5",
+        "Continual Learning",
+        "KV-Cache"
+      ],
+      "image": null
+    },
+    {
+      "id": "youtube-ItivNVKXi3E",
+      "publishedAt": "2027-01-02",
+      "title": "Prompt Engineering: Claude Opus 5.5 erstellt einen Film über KI-Prognosen für 2027",
+      "summary": "Laut Videobeschreibung erzeugte Claude Opus 5.5 mit maximalem Reasoning-Aufwand aus einem Prompt Handlung, Skript, Bildgestaltung und Sprechertext. Öffentlicher Upload-Hinweis anhand offizieller Metadaten; die Prognosen und der tatsächliche Herstellungsablauf wurden nicht unabhängig überprüft.",
+      "source": "Prompt Engineering / YouTube",
+      "url": "https://www.youtube.com/watch?v=ItivNVKXi3E",
+      "category": "Anwendungen",
+      "type": "Video",
+      "tags": [
+        "YouTube",
+        "Claude",
+        "Video",
+        "KI-Prognosen"
+      ],
+      "image": null
+    },
+    {
+      "id": "youtube-2nia96m7-c0",
+      "publishedAt": "2027-01-02",
+      "title": "World of AI: Grok 5 im Vergleich mit Claude Opus 5.6 und GPT-6.3 Astra",
+      "summary": "Die Videobeschreibung nennt Benchmarks, Kosten, Kontextlänge und Coding-Demos, etwa zur Erzeugung von 3D-Spielen und Frontends. Öffentlicher Upload-Hinweis anhand der offiziellen Beschreibung; die behauptete Überlegenheit und die Resultate wurden nicht anhand eines Transkripts überprüft.",
+      "source": "World of AI / YouTube",
+      "url": "https://www.youtube.com/watch?v=2nia96m7-c0",
+      "category": "Modelle",
+      "type": "Video",
+      "tags": [
+        "YouTube",
+        "Grok 5",
+        "Claude",
+        "GPT",
+        "Coding"
       ],
       "image": null
     }

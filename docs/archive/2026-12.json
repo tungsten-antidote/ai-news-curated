@@ -3169,6 +3169,143 @@
         "llama.cpp"
       ],
       "image": null
+    },
+    {
+      "id": "dt-ocr-1-0",
+      "publishedAt": "2026-12-28",
+      "title": "Ant Digital veröffentlicht DT-OCR-1.0 mit 0,8 Milliarden Parametern",
+      "summary": "Das auf Qwen3.5 feinabgestimmte OCR-Modell liest Drucktext, Tabellen und Formeln; mit PP-DocLayoutV4 exportiert es ganze Dokumente als Markdown oder JSON. Die Apache-2.0-Gewichte sind verfügbar; in Entwicklertests erreicht es 97,83 Punkte auf OmniDocBench v1.6 und 94,07 auf Real5, bei 4,09 Seiten/s auf einer A800 mit 160 parallelen Anfragen im Durchsatztest.",
+      "source": "Ant Digital / Hugging Face",
+      "url": "https://huggingface.co/inclusionAI/DT-OCR-1.0",
+      "category": "Modelle",
+      "type": "Modellrelease",
+      "tags": [
+        "OCR",
+        "Qwen3.5",
+        "Dokumente",
+        "Apache 2.0"
+      ],
+      "image": null
+    },
+    {
+      "id": "sandai-magi-2-weights",
+      "publishedAt": "2026-12-28",
+      "title": "Sand.ai veröffentlicht MAGI-2 mit 482 Milliarden Parametern für Video und Ton",
+      "summary": "MAGI-2 erzeugt synchron Video mit 540p oder 720p und Stereo-Ton aus Text, Bildern oder Medienreferenzen; rund 27 Milliarden Parameter sind je Token aktiv. Die BF16-Transformatorgewichte umfassen etwa 965 GB und das Originalsetup benötigt acht sehr große GPUs; vLLM-Omni unterstützt quantisierte Varianten mit Offloading. Die Lizenz erlaubt nichtkommerzielle Nutzung, kommerzielle Nutzung erfordert eine separate Genehmigung.",
+      "source": "Sand.ai / Hugging Face",
+      "url": "https://huggingface.co/sand-ai/MAGI-2",
+      "category": "Modelle",
+      "type": "Modellrelease",
+      "tags": [
+        "MAGI-2",
+        "Video",
+        "Audio",
+        "MoE"
+      ],
+      "image": null
+    },
+    {
+      "id": "youtube-1SV4AYubI6A",
+      "publishedAt": "2026-12-28",
+      "title": "Kai erläutert Anthropic Model 8 und GPU-Kernel-Optimierung",
+      "summary": "Laut offizieller Videobeschreibung bespricht Kai die zeitweilige Begrenzung von KI-Forschungsaufgaben für Model 8 und mögliche Auswirkungen schnellerer GPU-Kernels auf lokale Inferenz. Der Kanal weist darauf hin, dass er die angeführten Inferenztests nicht selbst durchgeführt hat; nur Metadaten und Beschreibung geprüft, kein Transkript.",
+      "source": "Kai Explains",
+      "url": "https://www.youtube.com/watch?v=1SV4AYubI6A",
+      "category": "Forschung",
+      "type": "Video",
+      "tags": [
+        "Anthropic",
+        "Model 8",
+        "GPU"
+      ],
+      "image": null
+    },
+    {
+      "id": "youtube-E1m-lg9q7Jo",
+      "publishedAt": "2026-12-28",
+      "title": "Sam Witteveen stellt Factory Workstreams mit lokalen und Cloud-Agenten vor",
+      "summary": "Die offizielle Videobeschreibung nennt die Auswahl eines Orchestrator-Modells und mehrerer Agentenmodelle, gemeinsame Aufgaben, Dateien und zusätzliche Aufgaben während der Ausführung. Das Video ist von Factory gesponsert; nur Metadaten und Beschreibung geprüft, kein Transkript oder unabhängiger Funktionsnachweis.",
+      "source": "Sam Witteveen",
+      "url": "https://www.youtube.com/watch?v=E1m-lg9q7Jo",
+      "category": "Entwicklertools",
+      "type": "Video",
+      "tags": [
+        "Factory Workstreams",
+        "Agenten",
+        "Lokale Inferenz"
+      ],
+      "image": null
+    },
+    {
+      "id": "youtube--z3Sc5utnh4",
+      "publishedAt": "2026-12-28",
+      "title": "Alex Ziskind vergleicht Mac Studio M5 Ultra mit 256 und 512 GB",
+      "summary": "Der öffentlich zugängliche Kurzclip fragt, ob die 256-GB-Variante des M5 Ultra schneller als die 512-GB-Variante ist. Aus den offiziellen Metadaten und der Beschreibung geht kein Messergebnis hervor; kein Transkript verfügbar.",
+      "source": "Alex Ziskind",
+      "url": "https://www.youtube.com/watch?v=-z3Sc5utnh4",
+      "category": "Hardware",
+      "type": "Video",
+      "tags": [
+        "M5 Ultra",
+        "Mac Studio",
+        "Unified Memory"
+      ],
+      "image": null
+    },
+    {
+      "id": "llada3-live",
+      "publishedAt": "2026-12-28",
+      "title": "LLaDA3.0-Live erlaubt gleichzeitiges Sprechen, Zuhören und Delegieren an Agent-Venus",
+      "summary": "Ant Group stellt Gewichte und Code für ein englisch- und chinesischsprachiges Full-Duplex-Modell bereit; der Thinker nutzt 7,9 Milliarden Parameter (1,3 Milliarden aktiv) und ein separater Talker erzeugt 24-kHz-Audio. Laufende Agentenaufträge können per Sprache ergänzt oder korrigiert werden. Die Modellkarte nennt im Unterbrechungstest durchschnittlich 600 ms bis zum Sprechstopp und 990 ms bis zur Antwort nach der Unterbrechung; eine Ein-GPU-Demo ist dokumentiert, konkrete VRAM-Messwerte fehlen dort.",
+      "source": "Inclusion AI / Hugging Face",
+      "url": "https://huggingface.co/inclusionAI/LLaDA3.0-Live",
+      "category": "Modelle",
+      "type": "Modellrelease",
+      "tags": [
+        "LLaDA3.0-Live",
+        "Full Duplex",
+        "Agent-Venus",
+        "Sprachassistenz"
+      ],
+      "image": null
+    },
+    {
+      "id": "warpgrid-0-13-0",
+      "publishedAt": "2026-12-29",
+      "title": "WarpGrid 0.13.0 unterstützt Dory 2.0 4B auf Metal, CUDA und ROCm",
+      "summary": "WarpGrid unterstützt NVIDIA Dory 2.0 4B mit ein bis vier Schleifendurchläufen, Self-Speculative Decoding und optionalem FP8-KV-Cache. Auf einem M4 Mac mini mit 16 GB meldet der Entwickler bei drei Schleifen 19,0–19,8 Ausgabetokens/s und 4,87 GiB Prozessspeicher bei konfiguriertem 262K-Kontext ohne Swap; bei 10–14K genutztem Kontext 16,3–16,8 Tokens/s. Vier Schleifen auf dem M5 Max erreichen bei 62K Kontext 37,7 Tokens/s mit FP8-KV gegenüber 32,6 mit BF16-KV; die Messungen belegen nicht die Lösungsqualität.",
+      "source": "WarpGrid",
+      "url": "https://github.com/cglab-public/warpgrid/releases/tag/v0.13.0",
+      "category": "Entwicklertools",
+      "type": "Release",
+      "tags": [
+        "Dory 2.0",
+        "Looped Transformer",
+        "WarpGrid",
+        "M4",
+        "M5 Max",
+        "CUDA",
+        "ROCm"
+      ],
+      "image": null
+    },
+    {
+      "id": "qwen-code-0-34-0",
+      "publishedAt": "2026-12-29",
+      "title": "Qwen Code 0.34.0 zeigt laufende Agentenaufgaben im System-Tray",
+      "summary": "Qwen Code Desktop zeigt im System-Tray den Daemon-Status, aktive Aufgaben und jüngste Sitzungen und warnt vor dem Beenden oder Aktualisieren während laufender Arbeit. Die CLI liefert bei Einzelaufträgen Ergebnis und Exit-Code, verlorene MCP-Verbindungen werden in serve- und ACP-Sitzungen wiederhergestellt. Neu sind außerdem verschiebbare Sitzungen zwischen verbundenen Daemons und die Möglichkeit, einen genehmigten Plan in einer frischen Untersitzung auszuführen.",
+      "source": "Qwen Code",
+      "url": "https://github.com/QwenLM/qwen-code/releases/tag/v0.34.0",
+      "category": "Entwicklertools",
+      "type": "Update",
+      "tags": [
+        "Qwen Code",
+        "Agenten",
+        "MCP",
+        "ACP",
+        "Hintergrundaufgaben"
+      ],
+      "image": null
     }
   ]
 }
